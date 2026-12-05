@@ -1,5 +1,158 @@
 [
   {
+    "date": "2026-12-05",
+    "kind": "release",
+    "title": "SMRPG Recomp brings the Super Mario RPG remake to PC, built on LASRecomp",
+    "body": "A static recompilation of Nintendo's 2023 Switch remake of Super Mario RPG, built on the runtime of the Link's Awakening recomp LASRecomp, is in beta for Windows and Linux. It offers internal resolutions up to 8K, up to 240 fps, DLSS and FSR with frame generation, ultrawide screens and RomFS mods. Setup builds the game's code from the player's own extracted 1.0.0 or 1.0.1 files, which takes 10 to 20 minutes.",
+    "source": "https://github.com/ElKiro1311/smrpg-recompiled/releases",
+    "projects": [
+      "smrpg-recomp",
+      "las-recomp"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "release",
+    "title": "Tears of the Kingdom recomp 0.5.2 fixes low-memory slowdowns",
+    "body": "0.5.1 on 27 November made the next frame while the GPU draws the last one, which the developer measured at 6 to 14 percent more frames per second. 0.5.2 on 5 December fixes sessions that stayed at a fraction of their frame rate when Windows ran short of memory, reduces device-lost crashes and can be installed and started from RecompLauncher. The game is built on the player's PC from their own dump of the base game and a supported update.",
+    "source": "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.2",
+    "projects": [
+      "totk-recomp"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "release",
+    "title": "Both GameCube Rogue Squadron games now run natively on PC",
+    "body": "Red Three, a fork of the Rogue Leader recomp Red Two, makes Star Wars Rogue Squadron III: Rebel Strike playable from start to finish on Windows and Linux, with two-player co-op and split-screen versus in widescreen, up to 4K and Dolphin-format texture packs; missions run at 60 fps and its developers list known visual glitches. Red Two reached v1.5 the same day, with Windows, Linux, Apple Silicon Mac and experimental Android builds. Both need your own disc image, and their release builds carry the game's code in recompiled form.",
+    "source": "https://github.com/TypingTurtle/red_three/releases/tag/v0.3.1",
+    "projects": [
+      "red-two",
+      "red-three"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "release",
+    "title": "Sonic Adventure decomp's first release candidate is an enhanced Dreamcast build",
+    "body": "reshaped's decompilation of the Japanese Dreamcast release (v1.007) rebuilds all 247 binaries byte for byte, including the linked Katana SDK code. Its first release candidate, built from the same source, adds a 60 fps mode, 16:9 widescreen, cutscene skips, retail bug fixes and an on-screen crash reporter, and is meant for testing on real Dreamcast hardware. No game assets are included: you build it from your own disc.",
+    "source": "https://github.com/reshaped/sonic-adventure/releases/tag/v0.1.0-rc.1",
+    "projects": [
+      "sonic-adventure-decomp"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "release",
+    "title": "ReXGlue SDK 0.13.0, the third release in three weeks",
+    "body": "The Xbox 360 recompilation SDK behind many recent ports released 0.11.0 on 14 November, 0.12.0 on 28 November and 0.13.0 on 4 December. 0.13.0 has breaking changes with migration notes, a settings system that warns instead of halting on bad values, and fixes across the kernel, XAM, GPU and macOS code. Bandai Namco's 3 December Tekken 6 notice singled out the SDK's built-in executable decryption.",
+    "source": "https://github.com/rexglue/rexglue-sdk/releases/tag/v0.13.0",
+    "projects": [
+      "rexglue"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "industry",
+    "title": "Bandai Namco has GitHub remove Tekken 6, Ace Combat and Rage Racer recomps",
+    "body": "GitHub published two Bandai Namco DMCA notices on 3 December. One disabled the Xbox 360 Ace Combat 6 recomp, the PSP Ace Combat X recompilation and khasinski's Rage Racer PC port, 41 repositories in all counting forks, and the developer then deleted their Rage Racer decompilation; the other names four Tekken 6 projects, among them Tekken6 Native Online, an Xbox 360 recomp with rollback netcode whose developers took it down the same day. Besides copyright, the Tekken notice argues that ReXGlue's built-in Xbox 360 executable decryption, and a modified RPCS3 used to decrypt the PS3 version, break US anti-circumvention law. Other Bandai Namco recomps, including Ace Combat 5 and Soulcalibur II, were still online on 5 December.",
+    "source": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-bandai-namco-2.md",
+    "projects": [
+      "ac6-recomp",
+      "ace-combat-x-recomp",
+      "rage-racer-decomp",
+      "rexglue"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "release",
+    "title": "Marathon Recompiled: Sonic '06 is out for PC, Mac and Linux",
+    "body": "The static recompilation of the Xbox 360 Sonic the Hedgehog (2006) reached 1.0 on 14 November, with builds for Windows (x64 and ARM64), Apple Silicon Macs and Linux as a Flatpak that also covers the Steam Deck. The first update, 1.0.1 on 3 December, adds surround sound on macOS, fixes a hang when loading DLC and several crashes, and decodes video with FFmpeg, which also lets modders replace the game's videos. You install it from your own copy of the game.",
+    "source": "https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.1",
+    "projects": [
+      "marathon-recompiled"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "release",
+    "title": "Ninja Gaiden Black Recompiled reaches 1.0, with Android out of experimental",
+    "body": "The static recompilation of the 2005 Xbox game reached 1.0 on 25 November: its Android build is no longer marked experimental and gains touch controls laid out for the game, and the in-game Ninja Gaiden arcade machines now work. 1.1.0 on 3 December adds separate music, effects and voice volumes, a field-of-view setting and 4:3 menus on wide screens. Builds cover Linux, Windows and Android and install from your own copy of the game.",
+    "source": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.0",
+    "projects": [
+      "ngbrecomp"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "industry",
+    "title": "Take-Two has nearly 14,000 more GTA VI repositories removed",
+    "body": "GitHub published 21 more Take-Two notices on 1 and 3 December, taking down VIctory, XCL, ScarlettPort, a continuation of Leonida and their forks, nearly 14,000 repositories in all since 24 November. The notices say leaked Xbox and PS5 builds are being turned into a PC version \"prior to Take-Two's commercial release\"; Rockstar still has not announced one. Fake GTA VI ports and KytyPS5 builds carrying malware have spread on GitHub at the same time. Our GTA 6 on PC page has the full timeline.",
+    "source": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md",
+    "projects": []
+  },
+  {
+    "date": "2026-12-02",
+    "kind": "release",
+    "title": "Regaliant runs the PS5 Demon's Souls remake on Windows",
+    "body": "Regaliant loads the game's own x86-64 program from the player's copy, supplies Windows versions of the PS5 system libraries and translates the graphics to Vulkan, so no CPU emulation is involved. It appeared on 23 November and has had eleven releases since; 0.1.10 adds the US release alongside the European one and cuts shader stutter and memory use. Players need version 1.07 with the executable and libraries already decrypted, and online features do not work.",
+    "source": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.1.10",
+    "projects": [
+      "regaliant"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "kind": "release",
+    "title": "Skate 3 Recomp 2.1.0 is a community stability update",
+    "body": "The first release since July folds in fixes from contributors and downstream forks such as skate3recomp-plus, for Windows, Linux and an experimental Apple Silicon macOS build. It ends the sign-in loop when a controller sits in slots 2 to 4, and fixes AMD Direct3D 12 device hangs and crashes in long sessions. Saves, settings and installed game files from earlier 2.x releases carry over.",
+    "source": "https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0",
+    "projects": [
+      "skate3recomp"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "release",
+    "title": "Stunt Race FX Builder 1.0 turns a cartridge dump into a native game",
+    "body": "The byte-exact decompilation of the 1994 Super FX racer now ships a 1.0 builder that makes a native game for Windows, Linux, Mac, or iPhone and iPad from the player's own ROM, with all drawing done on the GPU. 1.0 adds every camera view from the cartridge plus an overhead one, a remappable controls list and perspective-correct textures. The ROM is checked by MD5 and is not needed once the build is done.",
+    "source": "https://github.com/jeff-strutb/stuntracefx/releases/tag/v1.0",
+    "projects": [
+      "stunt-race-fx-decomp"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "release",
+    "title": "Soulcalibur II Recomp 1.0 leaves beta, with Link and Heihachi from your own discs",
+    "body": "tmcleroy's native port of the Xbox version has builds for Apple Silicon Macs, Linux and the Steam Deck, Android, and Windows, which the developer marks untested. 1.0 adds a tabbed in-game menu, 5.1 surround and Direct3D 11 on Windows; the GameCube and PS2 guest fighters, Link and Heihachi, are built from the player's own discs of those versions. 1.1.0 followed on 4 December with CRT output and fixes for online matches that would not connect.",
+    "source": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/tag/v1.0.0",
+    "projects": [
+      "soulcalibur2-recomp"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "release",
+    "title": "Twin Snakes Recomp 1.0: Metal Gear Solid's GameCube remake on PC",
+    "body": "gminustwo, who made the Rogue Leader recomp Red Two, released a static recompilation of Metal Gear Solid: The Twin Snakes for Windows, Linux and Steam Deck and Apple Silicon Macs, with an experimental Android build. It changes discs by itself, widens the view for 16:9 to 32:9 screens and defaults to the MGS2 Master Collection control layout, with mouse and gyro aiming. You need your own US disc images; the downloads contain the game's code in recompiled form but none of its data.",
+    "source": "https://github.com/gminustwo/mgs-snakes/releases/tag/v1.0.0",
+    "projects": [
+      "twin-snakes-recomp"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "kind": "release",
+    "title": "DKB Recomp 0.5.3 adds amiibo, two-player co-op and DLSS frame generation",
+    "body": "The Donkey Kong Bananza static recompilation now reads amiibo from the player's own tag files, supports a second controller for co-op, offers DLSS Frame Generation and a low-spec profile for integrated GPUs, and stalls less on shaders. Four more 0.5.x releases followed by 2 December. It is still experimental and builds the game from the player's own 1.0.0 or 3.2.0 dump.",
+    "source": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.5.3",
+    "projects": [
+      "dkb-recomp"
+    ]
+  },
+  {
     "date": "2026-11-26",
     "kind": "release",
     "title": "nv-rs 1.0: Fallout: New Vegas rebuilt in Rust is playable start to finish",
@@ -17,6 +170,16 @@
     "source": "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
   },
   {
+    "date": "2026-11-20",
+    "kind": "release",
+    "title": "Hookshot is back, on a new account, with mods and a save editor",
+    "body": "The Switch 2 Ocarina of Time recomp that disappeared from GitHub on 13 November returned under the ItsNotRexed account, with its downloads served from the developer's own server, git.notrexed.dev. Versions 2.3.0 to 3.0.2 went up on 20 and 21 November; 3.0 adds a mods page that sets load order, supports ExeFS code patches and Atmosphère cheats, and a save editor in the builder. As before, the builder compiles the game for Windows or Linux on the player's PC from their own dump.",
+    "source": "https://github.com/ItsNotRexed/Hookshot/releases/tag/v3.0.0",
+    "projects": [
+      "hookshot"
+    ]
+  },
+  {
     "date": "2026-11-19",
     "kind": "industry",
     "title": "GTA VI is out on PS5 and Xbox Series, with no PC version announced",
@@ -31,6 +194,17 @@
     "source": "https://torrentfreak.com/take-two-targets-hundreds-of-gta-v-mobile-ports-on-github-ahead-of-gta-vi-launch/",
     "projects": [
       "gtav-recomp"
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "industry",
+    "title": "Activision and MGame take down Call of Duty 4 and Knight Online projects",
+    "body": "GitHub disabled KisakCOD, a buildable reconstruction of Call of Duty 4's multiplayer program, on 13 November after an Activision notice calling it an unauthorised decompilation; the notice also targets two Demonware server tools whose addresses GitHub did not publish. The day before, Knight Online developer MGame had OpenKO and its network of 248 repositories disabled, along with ko4life-net's client, asset and database repositories; its notice also names the LibreKO reimplementation, which is no longer on GitHub. OpenKO's README said it started from the game's leaked source. KisakBlack, the same team's Black Ops project, was still online on 5 December.",
+    "source": "https://github.com/github/dmca/blob/master/2026/11/2026-11-12-activision-publishing.md",
+    "projects": [
+      "kisakcod",
+      "openko"
     ]
   },
   {

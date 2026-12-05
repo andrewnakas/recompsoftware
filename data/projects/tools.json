@@ -512,7 +512,7 @@
     "originalPlatform": "Multi",
     "originalYear": null,
     "method": "tool",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -533,15 +533,17 @@
     ],
     "needsOriginal": false,
     "playable": null,
-    "summary": "Progress-tracking website and GitHub bot that charts how much of each participating decomp project is matched.",
+    "summary": "Progress-tracking website and GitHub bot that charts how much of each participating decomp project is matched. Its author began sunsetting the site in October 2026, saying AI tools had broken the community side of decompilation: the public index and new projects were switched off while existing project pages stay up, and the GitHub repository has been offline since about 15 October 2026.",
     "tags": [
       "web",
       "progress"
     ],
     "sources": [
-      "https://github.com/encounter/decomp.dev"
+      "https://github.com/encounter/decomp.dev",
+      "https://decomp.dev/",
+      "https://404media.co/video-game-reverse-engineering-community-shuts-down-because-ai-has-made-it-too-easy"
     ],
-    "checked": "2026-10-13"
+    "checked": "2026-12-05"
   },
   {
     "slug": "m2c",
@@ -3638,7 +3640,7 @@
     "originalPlatform": "Multi",
     "originalYear": null,
     "method": "tool",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -3674,7 +3676,7 @@
       "https://github.com/Karib0u/kernagent",
       "https://github.com/Karib0u/kernagent/releases"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-05"
   },
   {
     "slug": "windfish",
@@ -5938,7 +5940,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2017,
     "method": "tool",
-    "status": "wip",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -5969,7 +5971,7 @@
     "sources": [
       "https://github.com/CaptainSwag101/DRV3-Sharp"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-05"
   },
   {
     "slug": "gba-recomp",
@@ -14633,7 +14635,7 @@
     "provenance": "ai-assisted",
     "provenanceNote": "CLAUDE.md and AGENTS.md present in repo root, indicating AI agent workflow (GitHub)",
     "licence": "Apache-2.0",
-    "repo": "https://github.com/h5i-dev/e5r",
+    "repo": "https://github.com/h5i-dev/NoCompiler",
     "website": null,
     "discord": null,
     "subreddit": null,
@@ -14658,7 +14660,7 @@
       "rust"
     ],
     "sources": [
-      "https://github.com/h5i-dev/e5r"
+      "https://github.com/h5i-dev/NoCompiler"
     ],
     "checked": "2026-10-14"
   },
@@ -14670,7 +14672,7 @@
     "originalPlatform": "Multi",
     "originalYear": null,
     "method": "tool",
-    "status": "wip",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -14700,7 +14702,7 @@
     "sources": [
       "https://github.com/BlackLineInteractive/NWiiRecomp"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-05"
   },
   {
     "slug": "bytecode-viewer",
@@ -21118,7 +21120,7 @@
     "originalPlatform": "PlayStation Portable",
     "originalYear": null,
     "method": "tool",
-    "status": "stalled",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -21150,7 +21152,7 @@
       "https://github.com/xan1242/ehppack",
       "https://github.com/xan1242/ehppack/releases"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-05"
   },
   {
     "slug": "pakinspector-arma-reforger",
@@ -22114,7 +22116,7 @@
     "provenance": "unknown",
     "provenanceNote": null,
     "licence": "MIT",
-    "repo": "https://github.com/retrofoundry/helix",
+    "repo": "https://github.com/retrofoundry/reality64",
     "website": "https://retrofoundry.github.io/helix/dev",
     "discord": null,
     "subreddit": null,
@@ -22138,7 +22140,7 @@
       "porting"
     ],
     "sources": [
-      "https://github.com/retrofoundry/helix"
+      "https://github.com/retrofoundry/reality64"
     ],
     "checked": "2026-10-17"
   },
@@ -22674,7 +22676,7 @@
     "originalPlatform": "Multi",
     "originalYear": null,
     "method": "tool",
-    "status": "stalled",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -22706,7 +22708,7 @@
     "sources": [
       "https://github.com/i12bp8/decomp.wtf"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-05"
   },
   {
     "slug": "recompcore",
@@ -22760,7 +22762,7 @@
     "originalPlatform": "Wii U",
     "originalYear": null,
     "method": "tool",
-    "status": "wip",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -22791,7 +22793,7 @@
     "sources": [
       "https://github.com/BlackLineInteractive/nWiiURecomp"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-05"
   },
   {
     "slug": "n64-decomp-workbench",
@@ -23293,7 +23295,7 @@
     "originalPlatform": "Multi",
     "originalYear": null,
     "method": "tool",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -23319,7 +23321,7 @@
     ],
     "needsOriginal": false,
     "playable": null,
-    "summary": "Python toolkit around Ghidra: a warm read-only Ghidra daemon with caching, a filter that turns decompiler output into compilable C, MSVC RTTI/MFC and Objective-C class recovery, Mach-O fixup decoding, binary diffing and an MCP server for agents.",
+    "summary": "Python toolkit around Ghidra: a warm read-only Ghidra daemon with caching, a filter that turns decompiler output into compilable C, MSVC RTTI/MFC and Objective-C class recovery, Mach-O fixup decoding, binary diffing and an MCP server for agents. The GitHub repository and its owner's account have been offline since about 7 November 2026.",
     "tags": [
       "ghidra",
       "mcp",
@@ -23330,7 +23332,7 @@
       "https://github.com/yuatemycat/SuperGhidra",
       "https://github.com/yuatemycat/SuperGhidra/releases"
     ],
-    "checked": "2026-11-04"
+    "checked": "2026-12-05"
   },
   {
     "slug": "ps2-native-recomp",
@@ -23625,7 +23627,7 @@
     "provenance": "ai-assisted",
     "provenanceNote": "AGENTS.md in tree and commits carry Claude co-author trailers (github.com/azmasm/switch2mac).",
     "licence": "MIT",
-    "repo": "https://github.com/azmasm/switch2mac",
+    "repo": "https://github.com/azmasm/hermit",
     "website": null,
     "discord": null,
     "subreddit": null,
@@ -23653,8 +23655,8 @@
       "tool"
     ],
     "sources": [
-      "https://github.com/azmasm/switch2mac",
-      "https://github.com/azmasm/switch2mac/releases"
+      "https://github.com/azmasm/hermit",
+      "https://github.com/azmasm/hermit/releases"
     ],
     "checked": "2026-11-11"
   },
@@ -23927,5 +23929,191 @@
       "https://github.com/ps4star/XRC"
     ],
     "checked": "2026-11-27"
+  },
+  {
+    "slug": "fast-decomp",
+    "name": "fast-decomp",
+    "category": "tools",
+    "subject": "x86-64 PE and ELF executables",
+    "originalPlatform": "Multi",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Most recent commits carry Co-Authored-By: Claude trailers, and docs/guide/agents.md describes AI agents as the tool's main user (github.com/DimitriFourny/fast-decomp).",
+    "licence": "MIT",
+    "repo": "https://github.com/DimitriFourny/fast-decomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "DimitriFourny"
+    ],
+    "started": "2026-11",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Linux"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Experimental static decompiler in Rust that turns every function of an x86-64 PE or ELF program from MSVC, gcc, clang or mingw into C-like pseudocode, quickly enough to cover whole games in seconds. It recovers C++ classes and vtables, recognises statically linked runtime functions, and keeps names and types in a plain-text project that agents can drive over JSON or MCP.",
+    "tags": [
+      "decompiler",
+      "x86-64",
+      "rust",
+      "mcp"
+    ],
+    "sources": [
+      "https://github.com/DimitriFourny/fast-decomp"
+    ],
+    "checked": "2026-12-05"
+  },
+  {
+    "slug": "rewind-il2cpp",
+    "name": "Rewind",
+    "category": "tools",
+    "subject": "Unity IL2CPP games",
+    "originalPlatform": "Multi",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude co-author trailers on commits (github.com/ratman-bit/Rewind-IL2CPP-Decompiler).",
+    "licence": "Apache-2.0",
+    "repo": "https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "ratman-bit"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.1.274",
+      "date": "2026-12-03"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Decompiler for Unity IL2CPP builds that lifts the native x64 or ARM64 code back into method bodies and writes .NET assemblies plus C# source, matching Unity runtime functions with per-version signature libraries. It ships as a Windows app and command-line tool and does no decryption, memory dumping or anti-cheat bypassing.",
+    "tags": [
+      "unity",
+      "il2cpp",
+      "decompiler",
+      "csharp"
+    ],
+    "sources": [
+      "https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler",
+      "https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler/releases"
+    ],
+    "checked": "2026-12-05"
+  },
+  {
+    "slug": "anyps5",
+    "name": "AnyPS5",
+    "category": "tools",
+    "subject": "PS5 executables (decrypted ELF programs and their modules)",
+    "originalPlatform": "PlayStation 5",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md in the repo, an AI-assisted field in its pull request rules, and Claude co-author trailers and codex/ branch merges in commits (github.com/boykopovar/AnyPS5).",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/boykopovar/AnyPS5",
+    "website": "https://boykopovar.github.io/AnyPS5/",
+    "discord": "https://discord.gg/x9naWVzC6A",
+    "subreddit": null,
+    "team": [
+      "boykopovar",
+      "oneandonlydean"
+    ],
+    "started": "2026-08",
+    "firstRelease": "2026-09",
+    "latestRelease": {
+      "version": "v0.1.5",
+      "date": "2026-11-11"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Web"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Relinker that rewrites a decrypted PS5 executable and its modules into a native Linux or Windows program, which loads the project's own reimplementations of PS5 system libraries and an RDNA shader recompiler that outputs SPIR-V for Vulkan. It does not emulate a CPU or decrypt anything; per-game status is tracked in the repository's discussions.",
+    "tags": [
+      "ps5",
+      "relinker",
+      "hle",
+      "vulkan",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/boykopovar/AnyPS5",
+      "https://github.com/boykopovar/AnyPS5/releases"
+    ],
+    "checked": "2026-12-05"
+  },
+  {
+    "slug": "peanuts-native",
+    "name": "Peanuts Native",
+    "category": "tools",
+    "subject": "Nintendo Switch games (Android builds)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md, CLAUDE.md and docs/agents/ in the repo; AGENTS.md describes the work as AI-assisted and forbids AI commit trailers (github.com/igawa6/peanuts-native).",
+    "licence": "MIT",
+    "repo": "https://github.com/igawa6/peanuts-native",
+    "website": null,
+    "discord": "https://discord.gg/r6vBWKAqCK",
+    "subreddit": null,
+    "team": [
+      "igawa6",
+      "davdxpx",
+      "intermission88",
+      "tapionallanaire"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.1.11-1",
+      "date": "2026-12-03"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Android app that turns the player's own Switch dump, keys and firmware into a native build on the phone: the game's ARM64 code is patched to run directly on the CPU, NVN graphics go through Vulkan and shaders are translated on the device. A fork of moceure's Banana Native, it carries per-game profiles for about 150 titles.",
+    "tags": [
+      "switch",
+      "android",
+      "nxnative",
+      "dual-screen",
+      "vulkan",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/igawa6/peanuts-native",
+      "https://github.com/igawa6/peanuts-native/releases"
+    ],
+    "checked": "2026-12-05"
   }
 ]
