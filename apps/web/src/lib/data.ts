@@ -224,7 +224,7 @@ export const platformHref = (name: string) => {
 
 /** The short name people search with ("N64 recomp", "PS2 decomp"). */
 export const PLATFORM_SHORT: Record<string, string> = {
-  'Nintendo 64': 'N64', PlayStation: 'PS1', 'PlayStation 2': 'PS2', 'PlayStation 3': 'PS3', 'PlayStation 4': 'PS4',
+  'Nintendo 64': 'N64', PlayStation: 'PS1', 'PlayStation 2': 'PS2', 'PlayStation 3': 'PS3', 'PlayStation 4': 'PS4', 'PlayStation 5': 'PS5',
   'PlayStation Portable': 'PSP', 'Game Boy Advance': 'GBA', 'Game Boy Color': 'GBC', 'Nintendo DS': 'DS', 'Nintendo 3DS': '3DS',
   'Nintendo Switch': 'Switch', 'MS-DOS': 'DOS',
 };
