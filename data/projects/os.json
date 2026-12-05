@@ -3451,7 +3451,7 @@
     "originalPlatform": "NES",
     "originalYear": 1983,
     "method": "rewrite",
-    "status": "stalled",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -3481,7 +3481,7 @@
     "sources": [
       "https://github.com/workhorsy/SaltyNES"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-05"
   },
   {
     "slug": "panda3ds",
@@ -4925,7 +4925,7 @@
     "provenance": "unknown",
     "provenanceNote": null,
     "licence": "none",
-    "repo": "https://github.com/gabryboy12-ai/coreinit-nx",
+    "repo": "https://github.com/TheGabr0-AI/coreinit-nx",
     "website": null,
     "discord": null,
     "subreddit": null,
@@ -4948,7 +4948,7 @@
       "recomp"
     ],
     "sources": [
-      "https://github.com/gabryboy12-ai/coreinit-nx"
+      "https://github.com/TheGabr0-AI/coreinit-nx"
     ],
     "checked": "2026-10-17"
   },

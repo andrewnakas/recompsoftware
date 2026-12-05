@@ -269,5 +269,317 @@
       "rexglue"
     ],
     "relation": "uses-tool"
+  },
+  {
+    "slug": "rogue-squadron-64-recomp",
+    "parents": [
+      "n64recomp",
+      "rt64"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "ttyd-llcoolt",
+    "parents": [
+      "ttyd"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "gow-ascension-recomp",
+    "parents": [
+      "ps3recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "age-of-calamity-recomp",
+    "parents": [
+      "totk-recomp",
+      "las-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "spr-recomp",
+    "parents": [
+      "dkb-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "sonic-adventure-2-decomp",
+    "parents": [
+      "sonic-adventure-decomp"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "sly1-decomp-openthievius",
+    "parents": [
+      "rac3-decomp"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "sons-of-sparta-pc",
+    "parents": [
+      "spartanport"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "lcs-ps2-recomp",
+    "parents": [
+      "ps2recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "lcs-ps2-recomp",
+    "parents": [
+      "gta-vcs-recomp"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "shiningsource",
+    "parents": [
+      "ss2decomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "super-odyssey-pc-recomp",
+    "parents": [
+      "las-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "uprising-recompiled",
+    "parents": [
+      "zakuro",
+      "3dsrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "liftoff-orbitals-recomp",
+    "parents": [
+      "switch2recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "hotel-luigi",
+    "parents": [
+      "witch-time"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "project-grand-tourer-advanced",
+    "parents": [
+      "ps3recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "ff9-recomp-android",
+    "parents": [
+      "ff7-recomp-android"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "citrowaker",
+    "parents": [
+      "tww-decomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "re4wii-android",
+    "parents": [
+      "wiicompiled"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "re4wii-android",
+    "parents": [
+      "kartpad"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "xenosaga-trilogy-port",
+    "parents": [
+      "xenosaga-i-decomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "saros-recomp",
+    "parents": [
+      "anyps5"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "project-relink",
+    "parents": [
+      "hookshot"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "ps5-longshot",
+    "parents": [
+      "hookshot"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "infamous2-recomp-bhuiyah",
+    "parents": [
+      "ps3recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "lm2-recomp",
+    "parents": [
+      "las-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "age-of-decomp",
+    "parents": [
+      "hwaoi-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "red-three",
+    "parents": [
+      "red-two"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "twin-snakes-recomp",
+    "parents": [
+      "red-two"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "primerecomp",
+    "parents": [
+      "las-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "3dnew-world",
+    "parents": [
+      "primerecomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "bros35",
+    "parents": [
+      "primerecomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "smrpg-recomp",
+    "parents": [
+      "las-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "dkb-ps5-recomp",
+    "parents": [
+      "dkb-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "openthievius",
+    "parents": [
+      "sly1-decomp-openthievius"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "xd-decomp-huckleberry",
+    "parents": [
+      "pkmn-colosseum"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "pokemon-xd-pc-port",
+    "parents": [
+      "xd-decomp-huckleberry"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "xc2-ns2-recomp",
+    "parents": [
+      "nxrecomp",
+      "fefw-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "super3d",
+    "parents": [
+      "totk-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "otherm-recomp",
+    "parents": [
+      "wiicompiled"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "diablo3-recomp",
+    "parents": [
+      "las-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "spelunkomp",
+    "parents": [
+      "cps2-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "mailcraft",
+    "parents": [
+      "wordcraft"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "3dnew-world",
+    "parents": [
+      "super3d"
+    ],
+    "relation": "inspired-by"
   }
 ]

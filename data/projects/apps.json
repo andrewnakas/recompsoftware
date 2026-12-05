@@ -2272,7 +2272,7 @@
     "provenance": "ai-assisted",
     "provenanceNote": "README mentions Claude/Codex agents in its workflow (GitHub)",
     "licence": "Apache-2.0",
-    "repo": "https://github.com/michaelshimeles/paper-rs",
+    "repo": "https://github.com/michaelshimeles/sketch",
     "website": null,
     "discord": null,
     "subreddit": null,
@@ -2297,7 +2297,7 @@
       "egui"
     ],
     "sources": [
-      "https://github.com/michaelshimeles/paper-rs"
+      "https://github.com/michaelshimeles/sketch"
     ],
     "checked": "2026-10-14"
   },
@@ -3190,7 +3190,7 @@
     "provenance": "unknown",
     "provenanceNote": null,
     "licence": "AGPL-3.0",
-    "repo": "https://github.com/artcraft-android/capcraft-android",
+    "repo": "https://github.com/bearcraft-studios/capcraft-android",
     "website": null,
     "discord": null,
     "subreddit": null,
@@ -3215,8 +3215,8 @@
       "reimplementation"
     ],
     "sources": [
-      "https://github.com/artcraft-android/capcraft-android",
-      "https://github.com/artcraft-android/capcraft-android/releases"
+      "https://github.com/bearcraft-studios/capcraft-android",
+      "https://github.com/bearcraft-studios/capcraft-android/releases"
     ],
     "checked": "2026-10-19"
   },
@@ -3448,5 +3448,57 @@
       "https://github.com/daijro/honeydew/releases"
     ],
     "checked": "2026-11-11"
+  },
+  {
+    "slug": "mailcraft",
+    "name": "MailCraft",
+    "category": "apps",
+    "subject": "Microsoft Outlook",
+    "originalPlatform": "Windows/macOS",
+    "originalYear": 1997,
+    "method": "clean-room",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md and CLAUDE.md in the repo; contributor commits marked 'Human-reviewed, AI-assisted' (github.com/UCSLabs/mailcraft).",
+    "licence": "MIT OR Apache-2.0",
+    "repo": "https://github.com/UCSLabs/mailcraft",
+    "website": "https://mailcraft.work",
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "UCSLabs",
+      "benandez"
+    ],
+    "started": "2026-10",
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.16.0",
+      "date": "2026-11-30"
+    },
+    "targets": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "FreeBSD",
+      "Web"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Rust mail, calendar, contacts and tasks program modelled on Outlook's ribbon, folder pane and reading pane, written from public mail and calendar standards. It speaks IMAP/SMTP, JMAP and Exchange Web Services, reads .pst archives, and builds for desktop and the browser; it follows the Craft apps' architecture but is run by UCS Labs.",
+    "tags": [
+      "rust",
+      "wasm",
+      "craft-apps",
+      "email",
+      "calendar",
+      "outlook"
+    ],
+    "sources": [
+      "https://github.com/UCSLabs/mailcraft",
+      "https://github.com/UCSLabs/mailcraft/releases"
+    ],
+    "checked": "2026-12-05"
   }
 ]

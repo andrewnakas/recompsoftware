@@ -1665,7 +1665,7 @@
     "provenance": "unknown",
     "provenanceNote": null,
     "licence": "AGPL-3.0",
-    "repo": "https://github.com/luskaner/ageLANServer",
+    "repo": "https://github.com/luskaner/ageServer",
     "website": null,
     "discord": null,
     "subreddit": null,
@@ -1693,8 +1693,8 @@
       "lan"
     ],
     "sources": [
-      "https://github.com/luskaner/ageLANServer",
-      "https://github.com/luskaner/ageLANServer/releases"
+      "https://github.com/luskaner/ageServer",
+      "https://github.com/luskaner/ageServer/releases"
     ],
     "checked": "2026-10-14"
   },
@@ -2006,7 +2006,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2004,
     "method": "rewrite",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -2030,7 +2030,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Free Infantry server emulator for the online team shooter Infantry Online.",
+    "summary": "Free Infantry server emulator for the online team shooter Infantry Online. The GitHub repository and its owner's account have been offline since about 28 November 2026.",
     "tags": [
       "infantry",
       "server",
@@ -2041,7 +2041,7 @@
       "https://github.com/InfantryOnline/Infantry-Online-Server",
       "https://github.com/InfantryOnline/Infantry-Online-Server/releases"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-05"
   },
   {
     "slug": "holocore",
@@ -2743,7 +2743,7 @@
     "provenance": "human-led",
     "provenanceNote": "Repo created 2022, predates AI coding tools (GitHub)",
     "licence": "GPL-2.0",
-    "repo": "https://github.com/OpenFeral/Centuria",
+    "repo": "https://github.com/OpenFeral/centuria-server",
     "website": null,
     "discord": null,
     "subreddit": null,
@@ -2767,7 +2767,7 @@
       "java"
     ],
     "sources": [
-      "https://github.com/OpenFeral/Centuria"
+      "https://github.com/OpenFeral/centuria-server"
     ],
     "checked": "2026-10-14"
   },
@@ -3807,7 +3807,7 @@
     "originalPlatform": "Windows",
     "originalYear": null,
     "method": "rewrite",
-    "status": "wip",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -3828,7 +3828,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Preservation project providing local VERSION, AUTH, DIR, ROLE and ZONE server emulation for the online shooter Assault Fire PH.",
+    "summary": "Preservation project providing local VERSION, AUTH, DIR, ROLE and ZONE server emulation for the online shooter Assault Fire PH. The GitHub repository has been offline since about 21 October 2026.",
     "tags": [
       "server-emulator",
       "fps",
@@ -3837,7 +3837,7 @@
     "sources": [
       "https://github.com/armangido/af-emulator"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-05"
   },
   {
     "slug": "flashprivateserver",
@@ -6322,7 +6322,7 @@
     "provenance": "unknown",
     "provenanceNote": null,
     "licence": "GPL-3.0",
-    "repo": "https://github.com/GrzybDev/BFBC2_MasterServer",
+    "repo": "https://github.com/GrzybDev/OpenFESL",
     "website": "https://bfbc2.grzyb.app",
     "discord": null,
     "subreddit": null,
@@ -6345,7 +6345,7 @@
       "multiplayer"
     ],
     "sources": [
-      "https://github.com/GrzybDev/BFBC2_MasterServer"
+      "https://github.com/GrzybDev/OpenFESL"
     ],
     "checked": "2026-10-17"
   },
@@ -8591,7 +8591,7 @@
     "originalPlatform": "Web",
     "originalYear": null,
     "method": "rewrite",
-    "status": "stalled",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -8610,7 +8610,7 @@
     "targets": [],
     "needsOriginal": false,
     "playable": null,
-    "summary": "TypeScript server implementation for Box Critters with multiplayer, a small REST API for accounts and early plugin support.",
+    "summary": "TypeScript server implementation for Box Critters with multiplayer, a small REST API for accounts and early plugin support. The GitHub repository has been offline since about 1 December 2026.",
     "tags": [
       "box-critters",
       "server",
@@ -8619,7 +8619,7 @@
     "sources": [
       "https://github.com/Sxip/critters"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-05"
   },
   {
     "slug": "mgmse",
@@ -8795,7 +8795,7 @@
     "subject": "Horse Isle: The Secret Land of Horses",
     "originalPlatform": "Web (Flash)",
     "originalYear": 2007,
-    "method": "clean-room",
+    "method": "rewrite",
     "status": "released",
     "progress": null,
     "progressSource": null,
@@ -8812,8 +8812,8 @@
     "started": "2020-09",
     "firstRelease": null,
     "latestRelease": {
-      "version": "v2.5",
-      "date": "2026-06-22"
+      "version": "v2.6.1",
+      "date": "2026-11-16"
     },
     "targets": [
       "Windows",
@@ -8821,7 +8821,7 @@
     ],
     "needsOriginal": false,
     "playable": null,
-    "summary": "Server emulator for the Flash MMORPG Horse Isle, implementing login, chat, moderation and most in-game systems.",
+    "summary": "Server emulator for the Flash MMORPG Horse Isle, implementing login, chat, moderation and most in-game systems. Its author built it by studying the client's network traffic and decompiled client code and by scraping the original site and server, since the official server code was never available.",
     "tags": [
       "horse-isle",
       "server-emulator",
@@ -8830,9 +8830,10 @@
     ],
     "sources": [
       "https://github.com/islehorse/HISP",
-      "https://github.com/islehorse/HISP/releases"
+      "https://github.com/islehorse/HISP/releases",
+      "https://github.com/andrewnakas/recompsoftware/issues/62"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-05"
   },
   {
     "slug": "garlemald-server",
@@ -9206,5 +9207,53 @@
       "https://github.com/andrewnakas/recompsoftware/issues/34"
     ],
     "checked": "2026-11-11"
+  },
+  {
+    "slug": "uox3",
+    "name": "UOX3",
+    "category": "preservation",
+    "subject": "Ultima Online",
+    "originalPlatform": "Windows",
+    "originalYear": 1997,
+    "method": "rewrite",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "human-led",
+    "provenanceNote": "Repo created 2018, predates AI coding tools (GitHub).",
+    "licence": "GPL-2.0-or-later",
+    "repo": "https://github.com/UOX3DevTeam/UOX3",
+    "website": "https://www.uox3.org",
+    "discord": "https://discord.gg/uBAXxhF",
+    "subreddit": null,
+    "team": [
+      "UOX3DevTeam",
+      "Xoduz"
+    ],
+    "started": "1997",
+    "firstRelease": null,
+    "latestRelease": {
+      "version": "v0.99.7a-release",
+      "date": "2025-07-29"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "FreeBSD"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Ultima Offline eXperiment 3, a C++ Ultima Online server emulator whose lineage goes back to 1997, with SpiderMonkey JavaScript for game scripting and data-driven DFN definitions. It serves client versions from about 4.0 to 7.0 and still gets regular commits.",
+    "tags": [
+      "ultima-online",
+      "server-emulator",
+      "mmorpg"
+    ],
+    "sources": [
+      "https://github.com/UOX3DevTeam/UOX3",
+      "https://github.com/UOX3DevTeam/UOX3/releases"
+    ],
+    "checked": "2026-12-05"
   }
 ]
