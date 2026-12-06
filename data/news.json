@@ -203,8 +203,7 @@
     "body": "GitHub disabled KisakCOD, a buildable reconstruction of Call of Duty 4's multiplayer program, on 13 November after an Activision notice calling it an unauthorised decompilation; the notice also targets two Demonware server tools whose addresses GitHub did not publish. The day before, Knight Online developer MGame had OpenKO and its network of 248 repositories disabled, along with ko4life-net's client, asset and database repositories; its notice also names the LibreKO reimplementation, which is no longer on GitHub. OpenKO's README said it started from the game's leaked source. KisakBlack, the same team's Black Ops project, was still online on 5 December.",
     "source": "https://github.com/github/dmca/blob/master/2026/11/2026-11-12-activision-publishing.md",
     "projects": [
-      "kisakcod",
-      "openko"
+      "kisakcod"
     ]
   },
   {

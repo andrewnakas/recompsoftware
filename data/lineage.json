@@ -286,21 +286,6 @@
     "relation": "fork-of"
   },
   {
-    "slug": "gow-ascension-recomp",
-    "parents": [
-      "ps3recomp"
-    ],
-    "relation": "uses-tool"
-  },
-  {
-    "slug": "age-of-calamity-recomp",
-    "parents": [
-      "totk-recomp",
-      "las-recomp"
-    ],
-    "relation": "uses-tool"
-  },
-  {
     "slug": "spr-recomp",
     "parents": [
       "dkb-recomp"
