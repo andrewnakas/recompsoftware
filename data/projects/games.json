@@ -66513,6 +66513,50 @@
     "checked": "2026-11-11"
   },
   {
+    "slug": "shadowgreat",
+    "name": "Shadowgreat",
+    "category": "games",
+    "subject": "Shadowgate",
+    "originalPlatform": "NES",
+    "originalYear": 1989,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Co-authored-by: Claude trailers on 5 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/CorrieDivitt/ShadowGreat",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "CorrieDivitt"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.1.1",
+      "date": "2026-12-15"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the NES Shadowgate made with mstan's nesrecomp and recomp-ui; a launcher checks the player's ROM (USA, Europe, Sweden, France or Germany) and builds the game locally. It adds mouse and analog-stick pointing, a torch tracker and an optional offline narrator voice.",
+    "tags": [
+      "nes",
+      "nesrecomp",
+      "adventure"
+    ],
+    "sources": [
+      "https://github.com/CorrieDivitt/ShadowGreat",
+      "https://github.com/CorrieDivitt/ShadowGreat/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
     "slug": "neots2",
     "name": "NeoTS2",
     "category": "games",
