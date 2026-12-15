@@ -53,9 +53,9 @@ const ago = (d: string) => { const n = Math.floor((Date.parse(statsDate() ?? d) 
       <a class="tk-since" href="/this-week/" data-track="since_click" hidden></a>
       <div class="tk-viewport">
         <ul class="tk-track">
-          {[0, 1].map((copy) => ticker.map((p) => (
-            <li aria-hidden={copy ? 'true' : undefined} data-date={copy ? undefined : releaseOf(p)!.date}><a href={`/p/${p.slug}/`} tabindex={copy ? -1 : undefined}><strong>{p.name}</strong> <span class="v">{releaseOf(p)!.version}</span> <span class="meta">{ago(releaseOf(p)!.date)}</span></a></li>
-          )))}
+          {ticker.map((p) => (
+            <li data-date={releaseOf(p)!.date}><a href={`/p/${p.slug}/`}><strong>{p.name}</strong> <span class="v">{releaseOf(p)!.version}</span> <span class="meta">{ago(releaseOf(p)!.date)}</span></a></li>
+          ))}
         </ul>
       </div>
     </section>
@@ -129,6 +129,18 @@ const ago = (d: string) => { const n = Math.floor((Date.parse(statsDate() ?? d) 
   </section>
 </Base>
 <script>
+  // The ticker scrolls by half its width, so it needs a second copy of the list to loop seamlessly.
+  // The copy is added here rather than in the HTML so the page source lists each release once.
+  const track = document.querySelector<HTMLElement>('.tk-track');
+  if (track) {
+    for (const li of [...track.children]) {
+      const copy = li.cloneNode(true) as HTMLElement;
+      copy.removeAttribute('data-date');
+      copy.setAttribute('aria-hidden', 'true');
+      copy.querySelector('a')?.setAttribute('tabindex', '-1');
+      track.append(copy);
+    }
+  }
   // Returning visitors: count releases since their last visit. The date stays in this browser only.
   const since = document.querySelector<HTMLAnchorElement>('.tk-since');
   let last: string | null = null;
