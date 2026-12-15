@@ -1106,5 +1106,26 @@
       "bloodborne-recomp"
     ],
     "relation": "uses-tool"
+  },
+  {
+    "slug": "kirby-triple-deluxe-recompiled",
+    "parents": [
+      "clockwork"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "chibi-robo-zip-lash-recompiled",
+    "parents": [
+      "clockwork"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "dreamcomp",
+    "parents": [
+      "dream-recomp"
+    ],
+    "relation": "built-on"
   }
 ]

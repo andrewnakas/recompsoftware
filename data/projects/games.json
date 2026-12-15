@@ -77393,5 +77393,99 @@
       "https://github.com/bloodborne-native/bloodborne-runtime"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "kirby-triple-deluxe-recompiled",
+    "name": "Kirby: Triple Deluxe Recompiled",
+    "category": "games",
+    "subject": "Kirby: Triple Deluxe",
+    "originalPlatform": "Nintendo 3DS",
+    "originalYear": 2014,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/Okxmir/kirby-triple-deluxe-recompiled",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Okxmir"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.0.3",
+      "date": "2026-11-17"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows x64 and Linux port of the European 3DS Kirby: Triple Deluxe: the build checks the player's decrypted cartridge image, translates its ARM code to C with a pinned copy of the Clockwork recompiler and compiles it locally.",
+    "tags": [
+      "3ds",
+      "kirby",
+      "nintendo",
+      "static-recomp",
+      "clockwork"
+    ],
+    "sources": [
+      "https://github.com/Okxmir/kirby-triple-deluxe-recompiled",
+      "https://github.com/Okxmir/kirby-triple-deluxe-recompiled/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "chibi-robo-zip-lash-recompiled",
+    "name": "Chibi-Robo! Zip Lash Recompiled",
+    "category": "games",
+    "subject": "Chibi-Robo! Zip Lash",
+    "originalPlatform": "Nintendo 3DS",
+    "originalYear": 2015,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/Okxmir/chibi-robo-zip-lash-recompiled",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Okxmir"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.0.0",
+      "date": "2026-11-15"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows x64 and Linux port of the European 3DS Chibi-Robo! Zip Lash whose build translates the ARM and Thumb code of the player's decrypted cartridge image to C with a pinned copy of the Clockwork recompiler and compiles it on their PC.",
+    "tags": [
+      "3ds",
+      "chibi-robo",
+      "nintendo",
+      "static-recomp",
+      "clockwork"
+    ],
+    "sources": [
+      "https://github.com/Okxmir/chibi-robo-zip-lash-recompiled",
+      "https://github.com/Okxmir/chibi-robo-zip-lash-recompiled/releases"
+    ],
+    "checked": "2026-12-15"
   }
 ]

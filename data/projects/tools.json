@@ -24478,5 +24478,48 @@
       "https://github.com/pakompom/x3kc-rs"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "dream-recomp",
+    "name": "dream-recomp",
+    "category": "tools",
+    "subject": "Sega Dreamcast SH-4 games (Katana SDK titles)",
+    "originalPlatform": "Dreamcast",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude co-author trailers on 59 of the 74 commits, .claude/skills and an autonomous decision log (docs/autonomous-log.md) in the repo (github.com/phobos665/dream-recomp).",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/phobos665/dream-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "phobos665"
+    ],
+    "started": "2026-09",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Static recompiler that reads the boot executable from a Dreamcast disc image the player supplies and turns its SH-4 code into C++ at build time, linked against emulated PowerVR2 graphics on Vulkan and AICA sound running the game's own ARM7 driver, while BIOS and GD-ROM filesystem calls are answered natively so no BIOS dump is needed.",
+    "tags": [
+      "dreamcast",
+      "sh4",
+      "static-recomp",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/phobos665/dream-recomp"
+    ],
+    "checked": "2026-12-15"
   }
 ]
