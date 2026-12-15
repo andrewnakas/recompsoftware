@@ -8529,48 +8529,6 @@
     "checked": "2026-10-14"
   },
   {
-    "slug": "dbz-buus-fury-recomp",
-    "name": "Dragon Ball Z: Buu's Fury Recomp",
-    "category": "games",
-    "subject": "Dragon Ball Z: Buu's Fury",
-    "originalPlatform": "Game Boy Advance",
-    "originalYear": 2004,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "CLAUDE.md present in the repo root (GitHub)",
-    "licence": "unknown",
-    "repo": "https://github.com/mstan/DragonBallZBuusFuryRecomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "mstan"
-    ],
-    "started": "2026-08",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.0.3",
-      "date": "2026-09-12"
-    },
-    "targets": [],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Experimental static recompilation of the GBA game with adaptive widescreen, produced as a proving ground for the author's reusable gbarecomp framework.",
-    "tags": [
-      "gba",
-      "dragon-ball",
-      "recompilation"
-    ],
-    "sources": [
-      "https://github.com/mstan/DragonBallZBuusFuryRecomp",
-      "https://github.com/mstan/DragonBallZBuusFuryRecomp/releases"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
     "slug": "trx",
     "name": "TRX",
     "category": "games",
@@ -8977,48 +8935,6 @@
     "sources": [
       "https://github.com/DCNick3/shin",
       "https://github.com/DCNick3/shin/releases"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
-    "slug": "megaman-x2-recomp",
-    "name": "Mega Man X2 Recomp",
-    "category": "games",
-    "subject": "Mega Man X2",
-    "originalPlatform": "SNES",
-    "originalYear": 1994,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "unknown",
-    "repo": "https://github.com/mstan/MegaManX2Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "mstan"
-    ],
-    "started": "2026-07",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.1.3",
-      "date": "2026-10-03"
-    },
-    "targets": [],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the US Mega Man X2 built on the snesrecomp framework, with a shared pre-boot launcher; the user supplies their own ROM.",
-    "tags": [
-      "snes",
-      "mega-man",
-      "recompilation"
-    ],
-    "sources": [
-      "https://github.com/mstan/MegaManX2Recomp",
-      "https://github.com/mstan/MegaManX2Recomp/releases"
     ],
     "checked": "2026-10-14"
   },
@@ -11756,51 +11672,6 @@
     "checked": "2026-10-14"
   },
   {
-    "slug": "bloodyroar2recomp",
-    "name": "Bloody Roar II Recompiled",
-    "category": "games",
-    "subject": "Bloody Roar II",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1999,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "MIT",
-    "repo": "https://github.com/novapowers0/BloodyRoar2Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "novapowers0"
-    ],
-    "started": "2026-08",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.7.1",
-      "date": "2026-09-26"
-    },
-    "targets": [
-      "Windows",
-      "Linux"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the PlayStation fighter Bloody Roar II into a native PC executable, with builds for the European and US releases. Requires the user's own disc.",
-    "tags": [
-      "playstation",
-      "fighting",
-      "recompilation"
-    ],
-    "sources": [
-      "https://github.com/novapowers0/BloodyRoar2Recomp",
-      "https://github.com/novapowers0/BloodyRoar2Recomp/releases"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
     "slug": "project-2099",
     "name": "Project 2099",
     "category": "games",
@@ -12264,50 +12135,6 @@
     ],
     "sources": [
       "https://github.com/Drahsid/mischief-makers"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
-    "slug": "mario-kart-super-circuit-recomp",
-    "name": "Mario Kart: Super Circuit Recomp",
-    "category": "games",
-    "subject": "Mario Kart: Super Circuit",
-    "originalPlatform": "Game Boy Advance",
-    "originalYear": 2001,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "unknown",
-    "repo": "https://github.com/mstan/MarioKartSuperCircuitRecomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "mstan"
-    ],
-    "started": "2026-07",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.1.4",
-      "date": "2026-10-04"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of Mario Kart: Super Circuit with optional 60 FPS and adaptive widescreen. A by-product of the gbarecomp framework.",
-    "tags": [
-      "gba",
-      "mario-kart",
-      "gbarecomp"
-    ],
-    "sources": [
-      "https://github.com/mstan/MarioKartSuperCircuitRecomp",
-      "https://github.com/mstan/MarioKartSuperCircuitRecomp/releases"
     ],
     "checked": "2026-10-14"
   },
@@ -13573,50 +13400,6 @@
     ],
     "sources": [
       "https://github.com/openairlinetycoon/OpenATDeluxe"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
-    "slug": "dkc3recomp",
-    "name": "DKC3Recomp",
-    "category": "games",
-    "subject": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
-    "originalPlatform": "SNES",
-    "originalYear": 1996,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "AGENTS.md present in repo root (GitHub)",
-    "licence": "MIT",
-    "repo": "https://github.com/elliotttate/DKC3Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "elliotttate"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.0.6",
-      "date": "2026-09-13"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Native recompilation of Donkey Kong Country 3 (US, English and French) built on snesrecomp, following the approach used for DKC2Recomp.",
-    "tags": [
-      "snes",
-      "donkey-kong",
-      "snesrecomp"
-    ],
-    "sources": [
-      "https://github.com/elliotttate/DKC3Recomp",
-      "https://github.com/elliotttate/DKC3Recomp/releases"
     ],
     "checked": "2026-10-14"
   },
@@ -19389,46 +19172,6 @@
     "aboutChecked": "2026-11-13"
   },
   {
-    "slug": "xenogears-recomp",
-    "name": "XenogearsRecomp",
-    "category": "games",
-    "subject": "Xenogears",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1998,
-    "method": "static-recomp",
-    "status": "wip",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "README states the project is AI-assisted (GitHub)",
-    "licence": "unknown",
-    "repo": "https://github.com/OpokXeno/xenogears-recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "OpokXeno"
-    ],
-    "started": "2026-07",
-    "firstRelease": null,
-    "latestRelease": null,
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the US release of Xenogears built on the PSXRecomp MIPS-to-C framework, working with OpenBIOS or a retail BIOS.",
-    "tags": [
-      "ps1",
-      "xenogears",
-      "recomp"
-    ],
-    "sources": [
-      "https://github.com/OpokXeno/xenogears-recomp"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
     "slug": "openrayman",
     "name": "OpenRayman",
     "category": "games",
@@ -24842,51 +24585,6 @@
     "checked": "2026-10-14"
   },
   {
-    "slug": "theft4",
-    "name": "Theft4",
-    "category": "games",
-    "subject": "Grand Theft Auto IV",
-    "originalPlatform": "Xbox 360",
-    "originalYear": 2008,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "GPL-3.0",
-    "repo": "https://github.com/KoreanSeats1/Theft4",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "KoreanSeats1"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.3.1",
-      "date": "2026-10-09"
-    },
-    "targets": [
-      "iOS"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Experimental ahead-of-time recompilation of the Xbox 360 build of GTA IV to ARM64 for iOS and iPadOS.",
-    "tags": [
-      "xbox360",
-      "gta",
-      "ios",
-      "static-recomp"
-    ],
-    "sources": [
-      "https://github.com/KoreanSeats1/Theft4",
-      "https://github.com/KoreanSeats1/Theft4/releases"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
     "slug": "chupathingyce",
     "name": "ChupathingyCE",
     "category": "games",
@@ -27724,50 +27422,6 @@
     "sources": [
       "https://github.com/Mikompilation/Himuro",
       "https://github.com/Mikompilation/Himuro/releases"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
-    "slug": "valkyrie-recomp",
-    "name": "ValkyrieRecomp",
-    "category": "games",
-    "subject": "Valkyrie Profile",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1999,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "README states the project is AI-assisted (https://github.com/Ed1z19/ValkyrieRecomp)",
-    "licence": "none",
-    "repo": "https://github.com/Ed1z19/ValkyrieRecomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "Ed1z19"
-    ],
-    "started": "2026-08",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v1.0.1",
-      "date": "2026-09-04"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Native PC recompilation of Valkyrie Profile built on PSXRecomp, with two-disc support and optional widescreen.",
-    "tags": [
-      "ps1",
-      "recomp",
-      "jrpg"
-    ],
-    "sources": [
-      "https://github.com/Ed1z19/ValkyrieRecomp",
-      "https://github.com/Ed1z19/ValkyrieRecomp/releases"
     ],
     "checked": "2026-10-14"
   },
@@ -30686,51 +30340,6 @@
     "sources": [
       "https://github.com/OpenReliant/openreliant",
       "https://github.com/OpenReliant/openreliant/releases"
-    ],
-    "checked": "2026-10-14"
-  },
-  {
-    "slug": "db-final-bout-recomp",
-    "name": "Dragon Ball GT: Final Bout Recompiled",
-    "category": "games",
-    "subject": "Dragon Ball GT: Final Bout",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1997,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "AGENTS.md present in repo root, indicating AI agent workflow (GitHub)",
-    "licence": "MIT",
-    "repo": "https://github.com/novapowers0/DB-Final-Bout-Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "novapowers0"
-    ],
-    "started": "2026-08",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.1.1",
-      "date": "2026-09-26"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the PlayStation fighter for Windows with Vulkan rendering, stretched widescreen and LAN or direct-IP netplay.",
-    "tags": [
-      "ps1",
-      "dragon-ball",
-      "fighting",
-      "netplay"
-    ],
-    "sources": [
-      "https://github.com/novapowers0/DB-Final-Bout-Recomp",
-      "https://github.com/novapowers0/DB-Final-Bout-Recomp/releases"
     ],
     "checked": "2026-10-14"
   },
@@ -35887,48 +35496,6 @@
     "checked": "2026-10-14"
   },
   {
-    "slug": "tekken3recompiled",
-    "name": "Tekken 3 Recompiled",
-    "category": "games",
-    "subject": "Tekken 3",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1997,
-    "method": "static-recomp",
-    "status": "wip",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "unknown",
-    "repo": "https://github.com/FishB0nes98/Tekken3Recompiled",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "FishB0nes98"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": null,
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Hybrid recompilation preview of Tekken 3 with widescreen and custom skins, importing the user's own game image.",
-    "tags": [
-      "tekken",
-      "ps1",
-      "recompilation"
-    ],
-    "sources": [
-      "https://github.com/FishB0nes98/Tekken3Recompiled"
-    ],
-    "checked": "2026-10-14",
-    "about": "Tekken 3 Recompiled is a preview project for the US PlayStation release of Tekken 3, SLUS-00402, built on the psxrecomp toolkit and its recomp-ui launcher. The repository holds two things. The main download is a hybrid recompilation that turns the PlayStation code into a Windows program and is kept as a reference for how the game behaves and renders. Alongside it the author is building a separate host-native port that draws the game directly at the window's real aspect ratio; the project calls that an early playable slice, not yet content-complete.\n\nYou need your own CUE/BIN image of the US disc. The easy-setup package downloads pinned build tools on first run, generates the game code locally and needs at least 4 GB of working space. The headline addition, Jun Kazama as a playable character, also requires two specific arcade sets from Tekken Tag Tournament and Tekken 3 that you supply yourself. Other additions include a true 16:9 widescreen mode, extra costumes, separate music and effects volume, a mods manager and tools for extracting and re-importing the game's textures.\n\nAll releases so far are pre-releases from September 2026. v0.1.4 fixed Jun's first-time arcade import; v0.1.3 the same day fixed most Jun bugs, gave her three costumes and her own stage, and added a new launcher with key mapping and a disc library. Remaining problems the author lists include broken Jun portraits in some screens, Jin's music on her stage and Jin's moves in her move list. Open issues report audio lagging behind video, the launcher not saving master volume, conversion errors and discs that are not accepted. It is the only Tekken 3 project on this site.",
-    "aboutChecked": "2026-11-13"
-  },
-  {
     "slug": "flatout-2-decomp",
     "name": "FlatOut 2 Decomp",
     "category": "games",
@@ -36734,51 +36301,6 @@
     ],
     "sources": [
       "https://github.com/OpenTrac/tmb_Re-Arc"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
-    "slug": "reshadowtower",
-    "name": "ReShadowTower",
-    "category": "games",
-    "subject": "Shadow Tower",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1998,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "MIT",
-    "repo": "https://github.com/JFryy/reshadowtower",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "JFryy"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.2.0",
-      "date": "2026-10-05"
-    },
-    "targets": [
-      "Windows",
-      "Linux"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Experimental recompiled native port of the PS1 game Shadow Tower for Linux and Windows with mouse look, WASD controls and upscaled rendering.",
-    "tags": [
-      "ps1",
-      "fromsoftware",
-      "static-recomp"
-    ],
-    "sources": [
-      "https://github.com/JFryy/reshadowtower",
-      "https://github.com/JFryy/reshadowtower/releases"
     ],
     "checked": "2026-10-17"
   },
@@ -37858,53 +37380,6 @@
     "checked": "2026-10-17"
   },
   {
-    "slug": "ddr-1st-recomp",
-    "name": "Dance Dance Revolution 1st Mix Recompiled",
-    "category": "games",
-    "subject": "Dance Dance Revolution (1st Mix, PS1)",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1998,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "none",
-    "repo": "https://github.com/bmbelo87/ddr-1st-recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "bmbelo87"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "ddr-1st-recomp-0.4.0",
-      "date": "2026-09-15"
-    },
-    "targets": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the Japanese PS1 Dance Dance Revolution built on PSXRecomp; the repo holds only configuration and tooling.",
-    "tags": [
-      "ps1",
-      "ddr",
-      "psxrecomp",
-      "static-recomp"
-    ],
-    "sources": [
-      "https://github.com/bmbelo87/ddr-1st-recomp",
-      "https://github.com/bmbelo87/ddr-1st-recomp/releases"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
     "slug": "brave-frontier-decomp",
     "name": "Brave Frontier decompilation",
     "category": "games",
@@ -38698,53 +38173,6 @@
     "checked": "2026-10-17"
   },
   {
-    "slug": "nightmare-creatures-2-recomp",
-    "name": "Nightmare Creatures II",
-    "category": "games",
-    "subject": "Nightmare Creatures II",
-    "originalPlatform": "PlayStation",
-    "originalYear": 2000,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "README cites a codex/ work branch and the R.A.I.D. (Retro AI Development) community",
-    "licence": "GPL-3.0",
-    "repo": "https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "alexbeavs-ps1-ports"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.1.0",
-      "date": "2026-09-14"
-    },
-    "targets": [
-      "Windows",
-      "Linux",
-      "macOS"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of Nightmare Creatures II built on psxrecomp and recomp-ui; first-run setup generates and compiles the game from the user's own disc and BIOS.",
-    "tags": [
-      "ps1",
-      "recomp",
-      "psxrecomp",
-      "horror"
-    ],
-    "sources": [
-      "https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp",
-      "https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp/releases"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
     "slug": "konami-viper-recomp",
     "name": "Konami Viper static recompilation",
     "category": "games",
@@ -39150,46 +38578,6 @@
     "sources": [
       "https://github.com/ff-on-anything/xi-on-anything",
       "https://github.com/ff-on-anything/xi-on-anything/releases"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
-    "slug": "super-mario-advance-2-recomp",
-    "name": "Super Mario Advance 2 Recomp",
-    "category": "games",
-    "subject": "Super Mario Advance 2: Super Mario World",
-    "originalPlatform": "Game Boy Advance",
-    "originalYear": 2001,
-    "method": "static-recomp",
-    "status": "wip",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "README links the author's \"Recomp + AI\" write-up and the R.A.I.D. (Retro AI Development) community",
-    "licence": "unknown",
-    "repo": "https://github.com/mstan/SuperMarioAdvance2Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "mstan"
-    ],
-    "started": "2026-07",
-    "firstRelease": null,
-    "latestRelease": null,
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Experimental static recompilation of Super Mario Advance 2 for Windows, produced while developing the gbarecomp framework.",
-    "tags": [
-      "gba",
-      "mario",
-      "gbarecomp"
-    ],
-    "sources": [
-      "https://github.com/mstan/SuperMarioAdvance2Recomp"
     ],
     "checked": "2026-10-17"
   },
@@ -42400,52 +41788,6 @@
     "checked": "2026-10-17"
   },
   {
-    "slug": "ffta-recomp",
-    "name": "Final Fantasy Tactics Advance Recomp",
-    "category": "games",
-    "subject": "Final Fantasy Tactics Advance",
-    "originalPlatform": "Game Boy Advance",
-    "originalYear": 2003,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "AGENTS.md in repo root (GitHub)",
-    "licence": "unknown",
-    "repo": "https://github.com/james2doyle/ffta-recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "james2doyle"
-    ],
-    "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v1.6",
-      "date": "2026-10-12"
-    },
-    "targets": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Experimental native static recompilation of Final Fantasy Tactics Advance built on the gbarecomp framework, with Linux, Windows and Android builds.",
-    "tags": [
-      "gba",
-      "final-fantasy",
-      "static-recomp"
-    ],
-    "sources": [
-      "https://github.com/james2doyle/ffta-recomp",
-      "https://github.com/james2doyle/ffta-recomp/releases"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
     "slug": "tapan-kaikki-4",
     "name": "Tapan Kaikki 4: Bloodshed",
     "category": "games",
@@ -43584,51 +42926,6 @@
     ],
     "sources": [
       "https://github.com/Zackmon/lunar2-psx-decomp"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
-    "slug": "project-re-visited-re3",
-    "name": "Project RE: Visited - Resident Evil 3",
-    "category": "games",
-    "subject": "Resident Evil 3: Nemesis",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1999,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "none",
-    "repo": "https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "BrazilianHobbyist"
-    ],
-    "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v1.4.4",
-      "date": "2026-10-17"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Native Windows port of the PlayStation Resident Evil 3: Nemesis made by statically recompiling the original executable; game data is extracted from the user's own disc.",
-    "tags": [
-      "psx",
-      "resident-evil",
-      "recomp",
-      "pc-port"
-    ],
-    "sources": [
-      "https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3",
-      "https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3/releases"
     ],
     "checked": "2026-10-17"
   },
@@ -47482,52 +46779,6 @@
     "checked": "2026-10-17"
   },
   {
-    "slug": "battle-arena-toshinden-recomp",
-    "name": "Battle Arena Toshinden Recompiled",
-    "category": "games",
-    "subject": "Battle Arena Toshinden",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1995,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "unknown",
-    "repo": "https://github.com/mstan/BattleArenaToshindenRecomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "mstan"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.1.3",
-      "date": "2026-09-08"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the US PlayStation release of Battle Arena Toshinden using psxrecomp, adding optional widescreen, extra-roster mods and two-player rollback netplay.",
-    "tags": [
-      "ps1",
-      "psxrecomp",
-      "recomp",
-      "fighting",
-      "netplay"
-    ],
-    "sources": [
-      "https://github.com/mstan/BattleArenaToshindenRecomp",
-      "https://github.com/mstan/BattleArenaToshindenRecomp/releases"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
     "slug": "genewars-reimpl",
     "name": "Genewars engine re-implementation",
     "category": "games",
@@ -50124,51 +49375,6 @@
     "checked": "2026-10-17"
   },
   {
-    "slug": "sfex2plus-recomp",
-    "name": "Street Fighter EX2 Plus Recompiled",
-    "category": "games",
-    "subject": "Street Fighter EX2 Plus",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1999,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "none",
-    "repo": "https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "strider973"
-    ],
-    "started": "2026-08",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.1.0",
-      "date": "2026-08-29"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the US PS1 release of Street Fighter EX2 Plus built on psxrecomp; needs the user's disc and a retail BIOS.",
-    "tags": [
-      "ps1",
-      "street-fighter",
-      "psxrecomp",
-      "static-recomp"
-    ],
-    "sources": [
-      "https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled",
-      "https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled/releases"
-    ],
-    "checked": "2026-10-17"
-  },
-  {
     "slug": "chips-exe-disasm",
     "name": "CHIPS.EXE",
     "category": "games",
@@ -51420,52 +50626,6 @@
     "checked": "2026-10-18"
   },
   {
-    "slug": "rekhcom",
-    "name": "ReKHCoM",
-    "category": "games",
-    "subject": "Kingdom Hearts: Chain of Memories",
-    "originalPlatform": "Game Boy Advance",
-    "originalYear": 2004,
-    "method": "source-port",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "CC0-1.0",
-    "repo": "https://github.com/MatyMeatBoy/ReKHCoM",
-    "website": "https://matymeatboy.github.io/ReKHCoM/",
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "MatyMeatBoy"
-    ],
-    "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v1.9",
-      "date": "2026-10-17"
-    },
-    "targets": [
-      "Windows",
-      "Web"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "PC and browser port of the GBA Kingdom Hearts: Chain of Memories built on the khcom matching decompilation, with its own renderer, audio, widescreen and EU/US/JP support. Needs your own cartridge dump.",
-    "tags": [
-      "gba",
-      "kingdom-hearts",
-      "port",
-      "web"
-    ],
-    "sources": [
-      "https://github.com/MatyMeatBoy/ReKHCoM",
-      "https://github.com/MatyMeatBoy/ReKHCoM/releases"
-    ],
-    "checked": "2026-10-18"
-  },
-  {
     "slug": "tobiichi-port",
     "name": "God of War Tobiichi Port",
     "category": "games",
@@ -51737,52 +50897,6 @@
     "checked": "2026-10-18"
   },
   {
-    "slug": "mother3-recomp",
-    "name": "MOTHER 3 Recomp",
-    "category": "games",
-    "subject": "Mother 3",
-    "originalPlatform": "Game Boy Advance",
-    "originalYear": 2006,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "unknown",
-    "repo": "https://github.com/josiahg2502-glitch/Mother3Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "josiahg2502-glitch"
-    ],
-    "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v1.0.6",
-      "date": "2026-10-16"
-    },
-    "targets": [
-      "Windows",
-      "Linux",
-      "Android"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilation of the GBA Mother 3 built with gbarecomp and recomp-ui, with support for fan translation patches. Needs your own copy of the game.",
-    "tags": [
-      "gba",
-      "recompilation",
-      "mother"
-    ],
-    "sources": [
-      "https://github.com/josiahg2502-glitch/Mother3Recomp",
-      "https://github.com/josiahg2502-glitch/Mother3Recomp/releases"
-    ],
-    "checked": "2026-10-18"
-  },
-  {
     "slug": "mlb-power-pros-2008-recomp",
     "name": "MLB Power Pros 2008 Recomp",
     "category": "games",
@@ -52048,50 +51162,6 @@
     "sources": [
       "https://github.com/gage-marshall/lp-engine",
       "https://github.com/gage-marshall/lp-engine/releases"
-    ],
-    "checked": "2026-10-18"
-  },
-  {
-    "slug": "twisted-metal-1234-recomp",
-    "name": "TwistedMetal1234Recomp",
-    "category": "games",
-    "subject": "Twisted Metal, Twisted Metal 2, III and 4",
-    "originalPlatform": "PlayStation",
-    "originalYear": 1995,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "unknown",
-    "repo": "https://github.com/jcoker85/TwistedMetal1234Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "jcoker85"
-    ],
-    "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v1.0.0",
-      "date": "2026-10-13"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Static recompilations of the four PlayStation Twisted Metal games as native Windows programs on psxrecomp and recomp-ui, with a shared launcher, widescreen and frame-rate options. Needs your own USA discs.",
-    "tags": [
-      "ps1",
-      "psxrecomp",
-      "twisted-metal"
-    ],
-    "sources": [
-      "https://github.com/jcoker85/TwistedMetal1234Recomp",
-      "https://github.com/jcoker85/TwistedMetal1234Recomp/releases"
     ],
     "checked": "2026-10-18"
   },
@@ -53378,46 +52448,6 @@
     ],
     "sources": [
       "https://github.com/sergiomanzur/issd-native"
-    ],
-    "checked": "2026-10-19"
-  },
-  {
-    "slug": "mother3recomp-gbarecomp",
-    "name": "Mother3Recomp (gbarecomp)",
-    "category": "games",
-    "subject": "MOTHER 3",
-    "originalPlatform": "Game Boy Advance",
-    "originalYear": 2006,
-    "method": "static-recomp",
-    "status": "wip",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "ai-assisted",
-    "provenanceNote": "CLAUDE.md in repo root",
-    "licence": "unknown",
-    "repo": "https://github.com/agray0425/Mother3Recomp",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "agray0425"
-    ],
-    "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": null,
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "A second MOTHER 3 static recompilation, built on the gbarecomp framework and aiming for low latency and a widescreen presentation.",
-    "tags": [
-      "gba",
-      "recompilation",
-      "gbarecomp"
-    ],
-    "sources": [
-      "https://github.com/agray0425/Mother3Recomp"
     ],
     "checked": "2026-10-19"
   },
@@ -56856,52 +55886,6 @@
     ],
     "sources": [
       "https://github.com/jeff-strutb/stuntracefx"
-    ],
-    "checked": "2026-10-23"
-  },
-  {
-    "slug": "brally-decomp",
-    "name": "Boss Rally / Top Gear Rally decompilation",
-    "category": "games",
-    "subject": "Top Gear Rally / Boss Rally",
-    "originalPlatform": "Multi",
-    "originalYear": 1997,
-    "method": "matching-decomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "CC0-1.0",
-    "repo": "https://github.com/jeff-strutb/brally",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "jeff-strutb"
-    ],
-    "started": "2026-08",
-    "firstRelease": null,
-    "latestRelease": {
-      "version": "v0.89",
-      "date": "2026-10-22"
-    },
-    "targets": [
-      "Windows",
-      "macOS"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Byte-exact decompilation of the N64 Top Gear Rally and its PC sibling Boss Rally, with a Rally Builder app that makes native builds from your own copy.",
-    "tags": [
-      "n64",
-      "windows",
-      "racing",
-      "port"
-    ],
-    "sources": [
-      "https://github.com/jeff-strutb/brally",
-      "https://github.com/jeff-strutb/brally/releases"
     ],
     "checked": "2026-10-23"
   },
@@ -62179,51 +61163,6 @@
     "checked": "2026-12-05"
   },
   {
-    "slug": "skyrim-android",
-    "name": "Skyrim (2011) for Android",
-    "category": "games",
-    "subject": "The Elder Scrolls V: Skyrim",
-    "originalPlatform": "Windows",
-    "originalYear": 2011,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "none",
-    "repo": "https://github.com/ttom795/Skyrim_Android",
-    "website": null,
-    "discord": "http://discord.gg/df3cK2JCqs",
-    "subreddit": null,
-    "team": [
-      "ttom795"
-    ],
-    "started": "2026-10",
-    "firstRelease": "2026-10",
-    "latestRelease": {
-      "version": "0.27.6",
-      "date": "2026-11-01"
-    },
-    "targets": [
-      "Android"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Recompiles the 32-bit x86 code of the 2011 PC Skyrim (final Steam patch, DRM stripped) plus its d3dx9, Bink and X3DAudio DLLs into C for arm64 Android, with D3D9 translated by a patched dxvk-native. Released APKs hold the recompiled code; players copy their own executable, DLLs and Data folder to the phone.",
-    "tags": [
-      "windows",
-      "bethesda",
-      "skyrim",
-      "android"
-    ],
-    "sources": [
-      "https://github.com/ttom795/Skyrim_Android",
-      "https://github.com/ttom795/Skyrim_Android/releases"
-    ],
-    "checked": "2026-11-04"
-  },
-  {
     "slug": "witch-time",
     "name": "Witch Time",
     "category": "games",
@@ -62735,52 +61674,6 @@
     "sources": [
       "https://github.com/n64hub/mario-party-2-recomp",
       "https://github.com/n64hub/mario-party-2-recomp/releases"
-    ],
-    "checked": "2026-11-04"
-  },
-  {
-    "slug": "lego-marvel-android",
-    "name": "LEGO Marvel Super Heroes for Android",
-    "category": "games",
-    "subject": "LEGO Marvel Super Heroes (PC)",
-    "originalPlatform": "Windows",
-    "originalYear": 2013,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "none",
-    "repo": "https://github.com/ttom795/LMS_Android",
-    "website": null,
-    "discord": "http://discord.gg/df3cK2JCqs",
-    "subreddit": null,
-    "team": [
-      "ttom795"
-    ],
-    "started": "2026-10",
-    "firstRelease": "2026-10",
-    "latestRelease": {
-      "version": "0.3.4",
-      "date": "2026-10-27"
-    },
-    "targets": [
-      "Android"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Lifts the 32-bit PC executable of LEGO Marvel Super Heroes (and the DirectX shader compiler it uses) to C for arm64 Android, with a patched dxvk-native for D3D9-to-Vulkan and SDL2 for input and audio. The player copies their own PC install to the phone.",
-    "tags": [
-      "windows",
-      "android",
-      "lego",
-      "tt-games",
-      "dxvk"
-    ],
-    "sources": [
-      "https://github.com/ttom795/LMS_Android",
-      "https://github.com/ttom795/LMS_Android/releases"
     ],
     "checked": "2026-11-04"
   },
@@ -67616,50 +66509,6 @@
     "sources": [
       "https://github.com/erikomis/infamous2-recomp",
       "https://github.com/erikomis/infamous2-recomp/releases"
-    ],
-    "checked": "2026-11-11"
-  },
-  {
-    "slug": "shadowgreat",
-    "name": "Shadowgreat",
-    "category": "games",
-    "subject": "Shadowgate",
-    "originalPlatform": "NES",
-    "originalYear": 1989,
-    "method": "static-recomp",
-    "status": "released",
-    "progress": null,
-    "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
-    "licence": "MIT",
-    "repo": "https://github.com/CorrieDivitt/ShadowGreat",
-    "website": null,
-    "discord": null,
-    "subreddit": null,
-    "team": [
-      "CorrieDivitt"
-    ],
-    "started": "2026-11",
-    "firstRelease": "2026-11",
-    "latestRelease": {
-      "version": "v1.0.0",
-      "date": "2026-11-09"
-    },
-    "targets": [
-      "Windows"
-    ],
-    "needsOriginal": true,
-    "playable": null,
-    "summary": "Windows port of the NES Shadowgate made with mstan's nesrecomp and recomp-ui; a launcher checks the player's USA ROM and builds the game locally. It adds mouse and analog-stick pointing, a torch tracker and an optional offline narrator voice.",
-    "tags": [
-      "nes",
-      "nesrecomp",
-      "adventure"
-    ],
-    "sources": [
-      "https://github.com/CorrieDivitt/ShadowGreat",
-      "https://github.com/CorrieDivitt/ShadowGreat/releases"
     ],
     "checked": "2026-11-11"
   },
