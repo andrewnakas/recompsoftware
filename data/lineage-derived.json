@@ -2177,13 +2177,6 @@
   "relation": "built-with"
  },
  {
-  "slug": "theft4",
-  "parents": [
-   "rexglue"
-  ],
-  "relation": "built-with"
- },
- {
   "slug": "tip-recomp",
   "parents": [
    "rexglue"
