@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-15",
+    "kind": "release",
+    "title": "Ounce2NX runs Switch 2 games natively on the original Switch",
+    "body": "Released on 6 December, Ounce2NX turns the player's own dump of a Switch 2 game into an installable package for a modded Switch 1: the game's code runs directly on the older console, with the missing system parts filled in and its shaders converted for the Switch 1 GPU. Pokémon Pokopia, Mario Tennis Fever and FAST Fusion are supported, and 0.1.5 on 15 December added Donkey Kong Bananza as an experimental game that needs overclocking. Building each game takes a Linux PC or Windows with WSL2 and the console's own keys, and the Switch needs Atmosphère with signature patches.",
+    "source": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5",
+    "projects": [
+      "ounce2nx"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "milestone",
+    "title": "Jet Set Radio is fully decompiled, with a widescreen Dreamcast port",
+    "body": "reshaped, who earlier completed matching decompilations of Sonic Adventure and Sonic Adventure 2, published one for Jet Set Radio on 14 December: the US, Japanese and European Dreamcast releases all rebuild byte for byte from source, and 99.2 percent of the US program's code is in C. A second build of the same source with a modern GCC toolchain adds a 16:9 mode and an experimental adaptive frame rate, and is made to run on real Dreamcast hardware through an optical drive emulator. No game data is included: the build reads and checks your own disc image.",
+    "source": "https://github.com/reshaped/jet-set-radio",
+    "projects": [
+      "jet-set-radio-decomp"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "release",
+    "title": "Tears of the Kingdom recomp 0.5.3 runs up to 21 percent faster on a test laptop",
+    "body": "The developer measured 9 to 21 percent more frames per second than 0.5.2 on a laptop with a GeForce GTX 1050 Ti, mostly from cheaper draw preparation on the render thread, along with fewer hitches when the camera turns or new areas stream in. The game now tells players about new releases and can update itself from inside, and its 60 MB pipeline cache, which was rewritten every 30 seconds and could cause several gigabytes of disk writes an hour, is now saved at exit and every 30 minutes. As before, the installer builds the game on the player's PC from their own dump of the base game and a supported update.",
+    "source": "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.3",
+    "projects": [
+      "totk-recomp"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "release",
+    "title": "Regaliant 0.2 draws Demon's Souls with a new native renderer",
+    "body": "The PS5 Demon's Souls port no longer translates the console's graphics commands one by one: since 0.2.0 on 13 December its new renderer prepares the game's shaders ahead of time from the game's own files, a one-time step of about 20 minutes on a fast PC. DLSS, FSR and XeSS were rebuilt for it, with DLSS Frame Generation on RTX 40 and 50 cards and FSR Frame Generation on others, and 0.2.1 on 14 December fixes frame generation and startup problems on some older cards. Players still need the 1.07 release with the executable and its two libraries decrypted.",
+    "source": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.2.0",
+    "projects": [
+      "regaliant"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "kind": "release",
+    "title": "OpenTDU 0.2 brings back Test Drive Unlimited's online modes",
+    "body": "The open-source client for the PC version of Test Drive Unlimited, which runs on the data of the player's own install, adds online free roam, clubs, instant and drive-in challenges, leaderboards and the eTrade car market, with experimental 32-player lobbies and a Linux server build for hosting. It also reads the Xbox 360 DLC and the TDU Platinum mod directly, adds a custom race mode and walk-mode interactions, and ships Vulkan builds for Windows (including Windows 7), Linux and macOS.",
+    "source": "https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited/releases/tag/v0.2",
+    "projects": [
+      "opentdu"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "kind": "release",
+    "title": "THPSource2 1.0 adds an Arcade Mode with the first game's levels",
+    "body": "The function-by-function reconstruction of Tony Hawk's Pro Skater 2's PC program, rebuilt as a native 64-bit game, reached 1.0 on 13 December. A new Arcade Mode and split screen can use all nine levels of the first Tony Hawk's Pro Skater with their goals, whose files shipped unused in THPS2's own data, and the release adds a redesigned launcher with a progress page and glow, mist and film grain effects. You still need your own PC copy of THPS2.",
+    "source": "https://github.com/afcurtis/THPSource2/releases/tag/v1.0.0",
+    "projects": [
+      "thpsource2"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "kind": "release",
+    "title": "SuperTreasure recompiles Captain Toad: Treasure Tracker, Wii U courses included",
+    "body": "vfjoo888, who made the Super Mario 3D World port Super3D, released a static recompilation of the Switch version of Captain Toad: Treasure Tracker for Windows and Linux on 9 December, with frame rates up to 240 fps, HDR, ultrawide screens, two-player co-op and both DLC packs. 0.2.0 on 13 December can import the four Super Mario 3D World courses from the player's own Wii U copy into the Bonus Book. The game itself is built from the player's own dump of version 1.4.2.",
+    "source": "https://github.com/vfjoo888/SuperTreasure/releases/tag/v0.2.0",
+    "projects": [
+      "supertreasure"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "kind": "milestone",
+    "title": "Redivivus: every Diablo II 1.14d function now compiles to the shipped bytes",
+    "body": "jaenster's reconstruction of Diablo II: Lord of Destruction 1.14d reports that all 14,887 functions in Game.exe, about 2.6 MB of code, compile with Blizzard's own compiler, Visual C++ 2005 SP1, to the same bytes as the retail program. The statically linked C runtime, compiler stubs and the prebuilt PKWARE library are left out, and the executable as a whole is not identical, so the match is per function. The game plays single player from the player's own 1.14 install, a full playthrough has been completed, and no builds are distributed.",
+    "source": "https://github.com/jaenster/redivivus/releases/tag/v0.1.0",
+    "projects": [
+      "redivivus"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "kind": "release",
+    "title": "Xenoblade Chronicles 1 and 3 Switch 2 Editions follow XC2 as PC recomps",
+    "body": "MorpheusCode117 has carried the XC2 NS2 Recomp runtime over to the Switch 2 Editions of Xenoblade Chronicles: Definitive Edition and Xenoblade Chronicles 3, with first builds on 8 December and 0.0.3 of each on 12 December. Both run on Windows with Vulkan at a 60 fps target but are early milestones, the first reaching its title menu and the third playing its opening, and their packages hold only the launcher, runtime and toolchain: the game code is lifted from the player's own dump on their PC. XC2 NS2 Recomp itself reached 0.4.0 on 11 December with optional PBR lighting and volumetrics, live resolution switching and a wardrobe menu.",
+    "source": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
+    "projects": [
+      "xc1de-ns2-recomp",
+      "xc3-ns2-recomp-morpheuscode117",
+      "xc2-ns2-recomp"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "kind": "release",
+    "title": "TTYDRecomp brings the Switch Paper Mario: The Thousand-Year Door to PC and Mac",
+    "body": "gminustwo's TTYDRecomp, built on LAS Recomp, runs the 2024 Switch remake natively on Windows, Linux and Steam Deck and Apple Silicon Macs, compiled on the player's PC from their own dump of version 1.0.1. The first release on 6 December built in Fl4sh's 60 fps and resolution mods, with up to 144 fps, ultrawide and Steam Deck presets and shaders compiled before play; later builds added cutscene skipping, achievements and, on 12 December, HDR. RomFS mods made for Switch emulators work, and saves can be imported from them.",
+    "source": "https://github.com/gminustwo/ttydrecomp/releases",
+    "projects": [
+      "ttydrecomp"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "industry",
+    "title": "COGBox moves to GitLab after its developer's GitHub account is suspended",
+    "body": "COGBox, Shagg88's static recompilations of Gears of War 2, 3 and Judgment, went offline on GitHub around 10 December together with the developer's account and Athelas, their Lord of the Rings launcher. COGBox 0.7.5.1, released on GitLab on 11 December, says the GitHub account is suspended and points the launcher's updates at GitLab, where Athelas's releases are also hosted. No notice naming either project has appeared in GitHub's public DMCA archive.",
+    "source": "https://gitlab.com/shagg88/cogbox/-/releases/0.7.5.1",
+    "projects": [
+      "cogbox",
+      "athelas"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "industry",
+    "title": "Bandai Namco has an Ace Combat 04 PC port taken down",
+    "body": "GitHub disabled ProjectStonehenge, a native x86-64 port of the PS2's Ace Combat 04: Shattered Skies that needed the player's own US disc, on 10 December after a Bandai Namco notice dated 8 December. It follows the publisher's 3 December notices against Ace Combat 6, Ace Combat X, Rage Racer and Tekken 6 projects. Fukami, a PS2Recomp-built Ridge Racer V port, also left GitHub without a published notice; its developer now offers Kamata, a rewrite that ships no recompiled code. Smaller Ace Combat 04 ports and the Ace Combat 5 recompilation were still online on 15 December.",
+    "source": "https://github.com/github/dmca/blob/master/2026/12/2026-12-08-ace-combat.md",
+    "projects": [
+      "fukami",
+      "ace-combat-5-recomp"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "kind": "release",
     "title": "SMRPG Recomp brings the Super Mario RPG remake to PC, built on LASRecomp",

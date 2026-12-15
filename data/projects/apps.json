@@ -3500,5 +3500,51 @@
       "https://github.com/UCSLabs/mailcraft/releases"
     ],
     "checked": "2026-12-05"
+  },
+  {
+    "slug": "projectcraft",
+    "name": "ProjectCraft",
+    "category": "apps",
+    "subject": "Microsoft Project",
+    "originalPlatform": "Windows",
+    "originalYear": 1990,
+    "method": "clean-room",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md and CLAUDE.md in the repo; recent commits carry Co-authored-by: Claude trailers (github.com/UCSLabs/projectcraft).",
+    "licence": "MIT OR Apache-2.0",
+    "repo": "https://github.com/UCSLabs/projectcraft",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "UCSLabs",
+      "benandez"
+    ],
+    "started": "2026-10",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Pre-alpha Rust project scheduler modelled on Microsoft Project's task sheet and Gantt Chart, written from public descriptions of scheduling rather than Microsoft's code. Task links with lag, working-time calendars, critical-path scheduling, undo, a command line and Microsoft Project XML and CSV exchange are in place; it follows the Craft apps' architecture and has no builds yet.",
+    "tags": [
+      "rust",
+      "wasm",
+      "craft-apps",
+      "project-management",
+      "gantt"
+    ],
+    "sources": [
+      "https://github.com/UCSLabs/projectcraft"
+    ],
+    "checked": "2026-12-15"
   }
 ]

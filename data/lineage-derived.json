@@ -119,6 +119,13 @@
   "relation": "uses"
  },
  {
+  "slug": "clash-of-ninja-recomp",
+  "parents": [
+   "decomp-toolkit"
+  ],
+  "relation": "uses"
+ },
+ {
   "slug": "dolsdk2001",
   "parents": [
    "decomp-toolkit"
@@ -189,6 +196,13 @@
   "relation": "uses"
  },
  {
+  "slug": "sonic-adventure-2-battle-decomp",
+  "parents": [
+   "decomp-toolkit"
+  ],
+  "relation": "uses"
+ },
+ {
   "slug": "the-last-story-decomp",
   "parents": [
    "decomp-toolkit"
@@ -204,6 +218,13 @@
  },
  {
   "slug": "wii-play-decomp",
+  "parents": [
+   "decomp-toolkit"
+  ],
+  "relation": "uses"
+ },
+ {
+  "slug": "xd-decomp-huckleberry",
   "parents": [
    "decomp-toolkit"
   ],
@@ -245,6 +266,13 @@
   "relation": "uses"
  },
  {
+  "slug": "d2decomped",
+  "parents": [
+   "ghidra"
+  ],
+  "relation": "uses"
+ },
+ {
   "slug": "dx-ball-reconstruction",
   "parents": [
    "ghidra"
@@ -253,6 +281,13 @@
  },
  {
   "slug": "flatout-2-decomp",
+  "parents": [
+   "ghidra"
+  ],
+  "relation": "uses"
+ },
+ {
+  "slug": "hornet",
   "parents": [
    "ghidra"
   ],
@@ -329,6 +364,20 @@
   "relation": "uses"
  },
  {
+  "slug": "re-sacredgold",
+  "parents": [
+   "ghidra"
+  ],
+  "relation": "uses"
+ },
+ {
+  "slug": "redivivus",
+  "parents": [
+   "ghidra"
+  ],
+  "relation": "uses"
+ },
+ {
   "slug": "redriver2",
   "parents": [
    "ghidra"
@@ -350,7 +399,21 @@
   "relation": "uses"
  },
  {
+  "slug": "stratos",
+  "parents": [
+   "ghidra"
+  ],
+  "relation": "uses"
+ },
+ {
   "slug": "summit-wow-server",
+  "parents": [
+   "ghidra"
+  ],
+  "relation": "uses"
+ },
+ {
+  "slug": "tenchu-port",
   "parents": [
    "ghidra"
   ],
@@ -588,7 +651,35 @@
   "relation": "built-with"
  },
  {
+  "slug": "mario-party-2-recompiled",
+  "parents": [
+   "n64modernruntime"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mario-party-recompiled",
+  "parents": [
+   "n64modernruntime"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mission-impossible-recomp",
+  "parents": [
+   "n64modernruntime"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "paxdino",
+  "parents": [
+   "n64modernruntime"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "rogue-squadron-64-recomp",
   "parents": [
    "n64modernruntime"
   ],
@@ -644,6 +735,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "blast-corps-recompiled",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "body-harvest-recompiled",
   "parents": [
    "n64recomp"
@@ -673,6 +771,13 @@
  },
  {
   "slug": "conkerbfdreloaded",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "cvlod-recomp",
   "parents": [
    "n64recomp"
   ],
@@ -742,6 +847,27 @@
   "relation": "built-with"
  },
  {
+  "slug": "jet-force-capricorn",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mario-party-2-recompiled",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mario-party-recompiled",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "mariokart64recomp",
   "parents": [
    "n64recomp"
@@ -750,6 +876,13 @@
  },
  {
   "slug": "megaman64-recompiled",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mission-impossible-recomp",
   "parents": [
    "n64recomp"
   ],
@@ -854,6 +987,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "snp-recomp",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "sote-recomp",
   "parents": [
    "n64recomp"
@@ -896,6 +1036,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "winback-recompiled",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "wwf-no-mercy-recomp",
   "parents": [
    "n64recomp"
@@ -904,6 +1051,13 @@
  },
  {
   "slug": "wwf-wrestlemania-2000-recomp",
+  "parents": [
+   "n64recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "yoshis-story-recomp",
   "parents": [
    "n64recomp"
   ],
@@ -925,6 +1079,13 @@
  },
  {
   "slug": "dc3-decomp",
+  "parents": [
+   "objdiff"
+  ],
+  "relation": "uses"
+ },
+ {
+  "slug": "decomp-anything",
   "parents": [
    "objdiff"
   ],
@@ -1037,13 +1198,6 @@
  },
  {
   "slug": "pbg-decomp",
-  "parents": [
-   "objdiff"
-  ],
-  "relation": "uses"
- },
- {
-  "slug": "pbr-decomp",
   "parents": [
    "objdiff"
   ],
@@ -1176,6 +1330,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "battle-stadium-don-recomp",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "bt3-recomp",
   "parents": [
    "ps2recomp"
@@ -1204,7 +1365,35 @@
   "relation": "built-with"
  },
  {
+  "slug": "gow-native-pc",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "gow-pc-port",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "gta-vcs-recomp",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "killzone-recomp",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "killzone-recomp-extended",
   "parents": [
    "ps2recomp"
   ],
@@ -1221,6 +1410,55 @@
   "slug": "road-trip-recomp",
   "parents": [
    "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "rogue-galaxy-recompiled",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "sotc-linux-recomp",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "tmb-recomp",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "ts2-ps2-linux-recomp",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "zoe-recompiled",
+  "parents": [
+   "ps2recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "ascension-r",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "demons-souls-recomp",
+  "parents": [
+   "ps3recomp"
   ],
   "relation": "built-with"
  },
@@ -1246,6 +1484,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "gow-ascension-pc",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "infamous-2-recomp",
   "parents": [
    "ps3recomp"
@@ -1253,7 +1498,63 @@
   "relation": "built-with"
  },
  {
+  "slug": "infamous2-recomp-macos",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "macross30-recomp",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "project-helghast",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "project-pyrrhus",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "psprecomp-sp00nznet",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "ratchet-tod-recomp",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "soleanna-sonic06-recomp",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "soulbrandt",
+  "parents": [
+   "ps3recomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "tourline-prologue",
   "parents": [
    "ps3recomp"
   ],
@@ -1268,6 +1569,13 @@
  },
  {
   "slug": "ac6recomp-rapidsamphire",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "angry-birds-re-hatched",
   "parents": [
    "rexglue"
   ],
@@ -1309,6 +1617,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "bourne-conspiracy-x360-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "burnout-crash-recomp",
   "parents": [
    "rexglue"
@@ -1317,6 +1632,13 @@
  },
  {
   "slug": "condemned2recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "cosmic-recomp",
   "parents": [
    "rexglue"
   ],
@@ -1372,6 +1694,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "enchantedarmspc",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "estacado-darkness-recomp",
   "parents": [
    "rexglue"
@@ -1380,6 +1709,20 @@
  },
  {
   "slug": "eternal-sonata-reprise",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "fabledroid",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "fear360-recomp",
   "parents": [
    "rexglue"
   ],
@@ -1407,6 +1750,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "fracture-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "gears-of-war-2-pc-port",
   "parents": [
    "rexglue"
@@ -1414,7 +1764,42 @@
   "relation": "built-with"
  },
  {
+  "slug": "gears-of-war-3-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "gears2-nx",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "geometry-wars-retro-evolved-2-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "ghwor-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "glue2gpu",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "gtav-recomp",
   "parents": [
    "rexglue"
   ],
@@ -1435,6 +1820,20 @@
   "relation": "built-with"
  },
  {
+  "slug": "incredible-hulk-recompiled",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "izunarecomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "kameo-repowered",
   "parents": [
    "rexglue"
@@ -1449,7 +1848,21 @@
   "relation": "built-with"
  },
  {
+  "slug": "mc-la-recompiled",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "mcla-4ios",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mgr-nx-deko",
   "parents": [
    "rexglue"
   ],
@@ -1477,7 +1890,28 @@
   "relation": "built-with"
  },
  {
+  "slug": "nfsmw-nx",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "nfsmw-recompiled",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "ng2recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "nhl-2k8-recompiled",
   "parents": [
    "rexglue"
   ],
@@ -1512,6 +1946,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "openng2",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "perfect-dark-remaster-recomp",
   "parents": [
    "rexglue"
@@ -1519,7 +1960,28 @@
   "relation": "built-with"
  },
  {
+  "slug": "perfect-dark-xbla-pc-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "perfect-dark-zero-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "pgr4-native",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "pirates-at-worlds-end-recomp",
   "parents": [
    "rexglue"
   ],
@@ -1582,7 +2044,21 @@
   "relation": "built-with"
  },
  {
+  "slug": "regh2-native",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "renut",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "rerevved",
   "parents": [
    "rexglue"
   ],
@@ -1597,6 +2073,13 @@
  },
  {
   "slug": "saintsrow-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "saw2recomp",
   "parents": [
    "rexglue"
   ],
@@ -1645,7 +2128,28 @@
   "relation": "built-with"
  },
  {
+  "slug": "superman-returns-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "svr2011-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "table-tennis-linux",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "table-tennis-rockstar-pc",
   "parents": [
    "rexglue"
   ],
@@ -1687,6 +2191,20 @@
   "relation": "built-with"
  },
  {
+  "slug": "trials-hd-recompiled",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "ufc3rex",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "vig8-recomp",
   "parents": [
    "rexglue"
@@ -1695,6 +2213,20 @@
  },
  {
   "slug": "wet-recomp",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "wet-recomp-supermedo",
+  "parents": [
+   "rexglue"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "whopping-recompilation-collection",
   "parents": [
    "rexglue"
   ],
@@ -1792,6 +2324,27 @@
   "relation": "built-with"
  },
  {
+  "slug": "mario-party-2-recompiled",
+  "parents": [
+   "rt64"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mario-party-recompiled",
+  "parents": [
+   "rt64"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "mission-impossible-recomp",
+  "parents": [
+   "rt64"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "paxdino",
   "parents": [
    "rt64"
@@ -1834,6 +2387,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "winback-recompiled",
+  "parents": [
+   "rt64"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "wwf-no-mercy-recomp",
   "parents": [
    "rt64"
@@ -1842,6 +2402,13 @@
  },
  {
   "slug": "wwf-wrestlemania-2000-recomp",
+  "parents": [
+   "rt64"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "yoshis-story-recomp",
   "parents": [
    "rt64"
   ],
@@ -1939,7 +2506,21 @@
   "relation": "uses"
  },
  {
+  "slug": "hwtr-decomp",
+  "parents": [
+   "splat"
+  ],
+  "relation": "uses"
+ },
+ {
   "slug": "indiana-jones-infernal-machine-n64-decomp",
+  "parents": [
+   "splat"
+  ],
+  "relation": "uses"
+ },
+ {
+  "slug": "inkypaint",
   "parents": [
    "splat"
   ],
@@ -2002,7 +2583,21 @@
   "relation": "uses"
  },
  {
+  "slug": "sotc-decomp-therealestnwah",
+  "parents": [
+   "splat"
+  ],
+  "relation": "uses"
+ },
+ {
   "slug": "spimdisasm",
+  "parents": [
+   "splat"
+  ],
+  "relation": "uses"
+ },
+ {
+  "slug": "spr-recomp",
   "parents": [
    "splat"
   ],
@@ -2044,6 +2639,13 @@
   "relation": "uses"
  },
  {
+  "slug": "ng2recomp",
+  "parents": [
+   "unleashed-recompiled"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "unleashedrecomp-android",
   "parents": [
    "unleashed-recompiled"
@@ -2079,6 +2681,13 @@
   "relation": "built-with"
  },
  {
+  "slug": "forza-motorsport-2-regpu",
+  "parents": [
+   "xenonrecomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "free-riders-recompiled",
   "parents": [
    "xenonrecomp"
@@ -2093,7 +2702,28 @@
   "relation": "built-with"
  },
  {
+  "slug": "pgr4-regpu",
+  "parents": [
+   "xenonrecomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "recarbon",
+  "parents": [
+   "xenonrecomp"
+  ],
+  "relation": "built-with"
+ },
+ {
   "slug": "recompone",
+  "parents": [
+   "xenonrecomp"
+  ],
+  "relation": "built-with"
+ },
+ {
+  "slug": "regpu",
   "parents": [
    "xenonrecomp"
   ],

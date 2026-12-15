@@ -6647,5 +6647,99 @@
       "https://github.com/whovian64/pocket-native/releases"
     ],
     "checked": "2026-10-18"
+  },
+  {
+    "slug": "nes-classic-edition-port",
+    "name": "nes-classic-edition-port",
+    "category": "os",
+    "subject": "NES Classic Edition home menu",
+    "originalPlatform": "NES",
+    "originalYear": 2016,
+    "method": "rewrite",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Every commit carries a Co-Authored-By: Claude trailer (github.com/ravensclawx/nes-classic-edition-port).",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/ravensclawx/nes-classic-edition-port",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "ravensclawx"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.0",
+      "date": "2026-12-08"
+    },
+    "targets": [
+      "Linux",
+      "Nintendo Switch (homebrew)"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "C++ and SDL2 rewrite of the runtime behind the NES Classic Edition's home menu, which loads the console's own menu scripts, scenes, fonts and sounds from a dump of the player's firmware. Suspend points, demos, display modes and play time work, and the games themselves run through a libretro core (FCEUmm in the Switch homebrew build).",
+    "tags": [
+      "nes-classic",
+      "nintendo",
+      "menu",
+      "libretro",
+      "switch-homebrew"
+    ],
+    "sources": [
+      "https://github.com/ravensclawx/nes-classic-edition-port",
+      "https://github.com/ravensclawx/nes-classic-edition-port/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "snes-classic-edition-port",
+    "name": "snes-classic-edition-port",
+    "category": "os",
+    "subject": "Super NES Classic Edition home menu",
+    "originalPlatform": "SNES",
+    "originalYear": 2017,
+    "method": "rewrite",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Every commit carries a Co-Authored-By: Claude trailer (github.com/ravensclawx/snes-classic-edition-port).",
+    "licence": "MIT",
+    "repo": "https://github.com/ravensclawx/snes-classic-edition-port",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "ravensclawx"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.0",
+      "date": "2026-12-09"
+    },
+    "targets": [
+      "Linux",
+      "Nintendo Switch (homebrew)"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Super NES Classic counterpart of the same developer's NES Classic menu runtime: a C++/SDL2 rewrite that runs the console's own menu from the player's firmware dump, with snes9x (or any libretro SNES core) standing in for Nintendo's emulator. It recreates the console's rewind screen and puts the sound samples the console stores separately back into its game images on the player's machine.",
+    "tags": [
+      "snes-classic",
+      "nintendo",
+      "menu",
+      "libretro",
+      "switch-homebrew"
+    ],
+    "sources": [
+      "https://github.com/ravensclawx/snes-classic-edition-port",
+      "https://github.com/ravensclawx/snes-classic-edition-port/releases"
+    ],
+    "checked": "2026-12-15"
   }
 ]
