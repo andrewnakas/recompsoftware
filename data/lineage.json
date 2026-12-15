@@ -1169,5 +1169,33 @@
       "rexglue"
     ],
     "relation": "uses-tool"
+  },
+  {
+    "slug": "fm4-static-recomp",
+    "parents": [
+      "pinyon-shift"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "fm4-static-recomp",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "fm4-static-recomp-android",
+    "parents": [
+      "fm4-static-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "fm4-recomp-retronative",
+    "parents": [
+      "fm4-static-recomp"
+    ],
+    "relation": "built-on"
   }
 ]

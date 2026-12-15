@@ -76771,5 +76771,57 @@
       "https://git.magicbean.dev/MagicBeanDev/Longshot/releases"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "fm4-static-recomp",
+    "name": "FM4 Static Recomp",
+    "category": "games",
+    "subject": "Forza Motorsport 4",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2011,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README 'AI use' line says the code, scripts, documentation and reverse engineering of the game binary are AI-assisted; Claude Co-Authored-By trailers on 3 of the last 100 commits.",
+    "licence": "BSD-3-Clause",
+    "repo": "https://github.com/i2kiselev/fm4-static-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "i2kiselev",
+      "DarthMDev",
+      "waterbiscuit5",
+      "FugaziScript",
+      "barbo500"
+    ],
+    "started": "2026-10",
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.3.3",
+      "date": "2026-11-15"
+    },
+    "targets": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of the Xbox 360 Forza Motorsport 4 (1.0 and Rev 1 Disc 1), with Apple Silicon and Linux builds in preview. Built on Pinyon Shift's renderer and a ShiftGlue SDK fork, its launcher translates the game on the player's PC from their own disc, and it adds DLSS/FSR, up to 240 fps, keyboard and mouse, Disc 2 and DLC installs.",
+    "tags": [
+      "xbox360",
+      "forza",
+      "rexglue",
+      "racing",
+      "mods"
+    ],
+    "sources": [
+      "https://github.com/i2kiselev/fm4-static-recomp",
+      "https://github.com/i2kiselev/fm4-static-recomp/releases"
+    ],
+    "checked": "2026-12-15"
   }
 ]
