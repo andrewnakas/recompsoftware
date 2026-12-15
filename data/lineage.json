@@ -1071,5 +1071,40 @@
       "nsmb2-recompiled"
     ],
     "relation": "inspired-by"
+  },
+  {
+    "slug": "aw-nx",
+    "parents": [
+      "mw2-recompiled"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "aw-nx",
+    "parents": [
+      "xenonrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "superstarsrecomp",
+    "parents": [
+      "super-mario-wonder-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "bloodborne-ios",
+    "parents": [
+      "bbport"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "bloodborne-ios",
+    "parents": [
+      "bloodborne-recomp"
+    ],
+    "relation": "uses-tool"
   }
 ]

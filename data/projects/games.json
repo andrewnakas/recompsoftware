@@ -77053,5 +77053,345 @@
       "https://github.com/flyngmt/Nookery/releases"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "mhrise-recomp-iamwilmar",
+    "name": "MH Rise port",
+    "category": "games",
+    "subject": "Monster Hunter Rise (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2021,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "16 of the repo's 17 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/mhrise-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/mhrise-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.7.0",
+      "date": "2026-11-21"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Android app for the Retroid Pocket 5 and Flip 2 (Snapdragon 865) that runs the Switch Monster Hunter Rise at update 16.0.1, with Sunbreak and other DLC optional, by executing the game's ARM64 code directly on the CPU over a from-scratch NN SDK layer and NVN on Vulkan using Eden's shader recompiler; it holds 30 fps through dynamic resolution and FSR 1 upscaling.",
+    "tags": [
+      "switch",
+      "android",
+      "monster-hunter",
+      "capcom",
+      "nvn",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/mhrise-recomp",
+      "https://github.com/IamWilmar/mhrise-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "xenoblade-recomp-iamwilmar",
+    "name": "Xenoblade DE port",
+    "category": "games",
+    "subject": "Xenoblade Chronicles: Definitive Edition (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2020,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "15 of the repo's 17 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/xenoblade-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/xenoblade-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.16.1",
+      "date": "2026-11-22"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Android app for the Retroid Pocket 5 and Flip 2 that runs the Switch Xenoblade Chronicles: Definitive Edition (update 1.1.2) by executing its ARM64 code natively over a reimplemented NN SDK and an NVN-on-Vulkan layer tuned for the Adreno 650; Colony 9, the open field and battles run at 30 fps with the game's own dynamic resolution and FSR 1.",
+    "tags": [
+      "switch",
+      "android",
+      "xenoblade",
+      "monolith-soft",
+      "nvn",
+      "vulkan",
+      "rpg"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/xenoblade-recomp",
+      "https://github.com/IamWilmar/xenoblade-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "castlevania-recomp-iamwilmar",
+    "name": "Castlevania: Belmont's Curse port",
+    "category": "games",
+    "subject": "Castlevania: Belmont's Curse (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2026,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "10 of the repo's 10 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/castlevania-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/castlevania-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.6.0",
+      "date": "2026-12-02"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Early Android port of the Switch release of Castlevania: Belmont's Curse for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code on the device over the same reimplemented NN SDK and NVN-on-Vulkan layer as the author's Monster Hunter Rise port.",
+    "tags": [
+      "switch",
+      "android",
+      "castlevania",
+      "konami",
+      "nvn",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/castlevania-recomp",
+      "https://github.com/IamWilmar/castlevania-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "resonance-recomp-iamwilmar",
+    "name": "Final Fantasy Resonance port",
+    "category": "games",
+    "subject": "Final Fantasy Resonance (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2026,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "7 of the repo's 7 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/resonance-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/resonance-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.4.0",
+      "date": "2026-11-19"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Early Android port of the Switch release of Final Fantasy Resonance for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code natively over the author's reimplemented NN SDK and NVN-on-Vulkan layer. Testing so far covers the opening street and first battle at 30 fps with FSR 1 upscaling; the CI-built APK holds no game files and reads the player's own dumped ExeFS and RomFS.",
+    "tags": [
+      "switch",
+      "android",
+      "final-fantasy",
+      "square-enix",
+      "nvn",
+      "vulkan",
+      "jrpg"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/resonance-recomp",
+      "https://github.com/IamWilmar/resonance-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "aw-nx",
+    "name": "aw-nx",
+    "category": "games",
+    "subject": "Call of Duty: Advanced Warfare",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2014,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "138 of the repo's 1,048 commits carry Claude (Co-Authored-By or Claude-Session), Codebuff or arena-agent trailers (github.com/yassinsolim/aw-nx/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/yassinsolim/aw-nx",
+    "website": null,
+    "discord": "https://yassin.app/discord",
+    "subreddit": null,
+    "team": [
+      "yassinsolim"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.3.4",
+      "date": "2026-12-12"
+    },
+    "targets": [
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of the Xbox 360 Call of Duty: Advanced Warfare for modded Switch consoles, made with XenonRecomp from the player's own Game and Install Disc images and drawn through Mesa's NVK: the campaign, multiplayer (the disc's and title update 17's map packs) and Exo Zombies start from one Homebrew Menu entry, with notes for a Switch 2 build under kaiHEN.",
+    "tags": [
+      "xbox360",
+      "call-of-duty",
+      "activision",
+      "switch",
+      "switch2",
+      "xenonrecomp",
+      "homebrew",
+      "fps"
+    ],
+    "sources": [
+      "https://github.com/yassinsolim/aw-nx",
+      "https://github.com/yassinsolim/aw-nx/releases",
+      "https://github.com/yassinsolim/aw-nx/blob/main/README-switch2.md"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "superstarsrecomp",
+    "name": "SuperstarsRecomp",
+    "category": "games",
+    "subject": "Mario Party Superstars",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2021,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/Buguinha0202/SuperstarsRecomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Buguinha0202"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.6.3",
+      "date": "2026-12-14"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "Steam Deck"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of the Switch Mario Party Superstars (1.0.0, 1.1.0 or 1.1.1) to native x86-64, built on the Vulkan NVN runtime of vfjoo888's Super Mario Bros. Wonder recomp, SuperWonders.",
+    "tags": [
+      "switch",
+      "nx-recomp",
+      "mario-party",
+      "nintendo",
+      "party",
+      "vulkan",
+      "steam-deck"
+    ],
+    "sources": [
+      "https://github.com/Buguinha0202/SuperstarsRecomp",
+      "https://github.com/Buguinha0202/SuperstarsRecomp/releases",
+      "https://github.com/vfjoo888/SuperWonders"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "bloodborne-ios",
+    "name": "bloodborne-ios",
+    "category": "games",
+    "subject": "Bloodborne",
+    "originalPlatform": "PlayStation 4",
+    "originalYear": 2015,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "CLAUDE.md in the repo; 28 of its 29 commits carry 'Co-Authored-By: Claude' trailers (github.com/bloodborne-native/bloodborne-ios).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/bloodborne-native/bloodborne-ios",
+    "website": null,
+    "discord": "https://discord.gg/QS6vHz45xA",
+    "subreddit": null,
+    "team": [
+      "bloodborne-native",
+      "PabloVSouza"
+    ],
+    "started": "2026-10",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "iOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Proof-of-concept iPhone app from the bloodborne-native group that links their shared bbport- and shadPS4-derived runtime into the launcher's iOS app; since iOS allows no JIT, the game (CUSA03173, update 1.09) runs only as the native library their recompiler builds on the player's Mac from their own dump.",
+    "tags": [
+      "ps4",
+      "bloodborne",
+      "bbport",
+      "shadps4",
+      "fromsoftware",
+      "ios",
+      "apple"
+    ],
+    "sources": [
+      "https://github.com/bloodborne-native/bloodborne-ios",
+      "https://github.com/bloodborne-native/bloodborne-ios/releases",
+      "https://github.com/bloodborne-native/bloodborne-ios/blob/main/docs/FINDINGS.md",
+      "https://github.com/bloodborne-native/bloodborne-runtime"
+    ],
+    "checked": "2026-12-15"
   }
 ]
