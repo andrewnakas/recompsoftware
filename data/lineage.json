@@ -415,14 +415,14 @@
   {
     "slug": "project-relink",
     "parents": [
-      "hookshot"
+      "longshot"
     ],
     "relation": "fork-of"
   },
   {
     "slug": "ps5-longshot",
     "parents": [
-      "hookshot"
+      "longshot"
     ],
     "relation": "fork-of"
   },
@@ -566,5 +566,608 @@
       "super3d"
     ],
     "relation": "inspired-by"
+  },
+  {
+    "slug": "riddick-recompiled",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "path-of-neo-recomp",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "splashdown-recompiled",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "warrior-within-recompiled",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "thug2-recompiled",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "two-thrones-recomp",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "iblis-codex",
+    "parents": [
+      "d2moo"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "xc1de-ns2-recomp",
+    "parents": [
+      "xc2-ns2-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "xc3-ns2-recomp-morpheuscode117",
+    "parents": [
+      "xc1de-ns2-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "xc3-ns2-recomp-oakosb",
+    "parents": [
+      "xc2-ns2-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "xc3n2-ps5-recomp",
+    "parents": [
+      "xc3-ns2-recomp-oakosb",
+      "dkb-ps5-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "supertreasure",
+    "parents": [
+      "super3d"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "captainrecomp",
+    "parents": [
+      "super-odyssey-pc-recomp",
+      "las-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "fastrmx-recomp",
+    "parents": [
+      "las-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "fastfusion-recomp",
+    "parents": [
+      "las-recomp",
+      "fastrmx-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "fzfr",
+    "parents": [
+      "mkw-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "reliberty",
+    "parents": [
+      "xenonrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "iron-man-recomp",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "sr2-recomp",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "sr2-recomp",
+    "parents": [
+      "saintsrow-recomp"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "nyc-reedux",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "sonic4-recomp",
+    "parents": [
+      "ps3recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "nfs-mw-u-zen",
+    "parents": [
+      "tekken-tag-2-ultimate-edition"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "ge3-recomp",
+    "parents": [
+      "mhs2-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "native-ios-ports-ibuhs",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "re2-recomp-retrowave64",
+    "parents": [
+      "re3-recomp-retrowave64"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "assassins-creed-revelations-android",
+    "parents": [
+      "assassins-creed-brotherhood-android"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "dorgenark",
+    "parents": [
+      "rogue-galaxy-recompiled"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "dorgenark",
+    "parents": [
+      "ps2recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "tokyo-jungle-recomp",
+    "parents": [
+      "ps3recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "good-job-recomp",
+    "parents": [
+      "mpsrecomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "bloodborne-recomp",
+    "parents": [
+      "bbport"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "gta-sa-ps2-recompiled",
+    "parents": [
+      "gta-vcs-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "gta-sa-ps2-recompiled",
+    "parents": [
+      "ps2recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "xg2-decomp",
+    "parents": [
+      "libultraship"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "orpheus",
+    "parents": [
+      "persona4-decomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "the-towers-rebuilt",
+    "parents": [
+      "two-towers-recompiled"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "vampire-night-recomp",
+    "parents": [
+      "ps2recomp",
+      "killzone-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "robot-vs-exmbo",
+    "parents": [
+      "knack-pc"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "vf4-recomp",
+    "parents": [
+      "vf3-recomp"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "sh4-xbox-recomp",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "rdr-xbe-recomp",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "tenchuz-recomp",
+    "parents": [
+      "xenonrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "subahibi-mobile-port",
+    "parents": [
+      "openbgi"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "ra2-decomp",
+    "parents": [
+      "gagarin"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "projectcraft",
+    "parents": [
+      "mailcraft"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "snes-classic-edition-port",
+    "parents": [
+      "nes-classic-edition-port"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "mdk-sdl",
+    "parents": [
+      "mdk-godot"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "stratos",
+    "parents": [
+      "fukami"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "hornet",
+    "parents": [
+      "stratos",
+      "fukami"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "msr2ds",
+    "parents": [
+      "woohoo-flight-school"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "sonic-adventure-2-battle-decomp",
+    "parents": [
+      "sa2b-decomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "tenchu-port",
+    "parents": [
+      "redriver2"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "ttydrecomp",
+    "parents": [
+      "primerecomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "xbox360-xex-recomp",
+    "parents": [
+      "xenonrecomp"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "project-blacklist-360",
+    "parents": [
+      "xenonrecomp",
+      "xenosrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "watchdogs-nx",
+    "parents": [
+      "rexglue",
+      "renut"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "rexglue-ports",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "mpsrecomp",
+    "parents": [
+      "smm2recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "bloodborne-mac",
+    "parents": [
+      "bbport"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "bloodborne-mac",
+    "parents": [
+      "bloodborne-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "nfs-carbon-android",
+    "parents": [
+      "speedbreaker-carbon"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "nfs-carbon-android",
+    "parents": [
+      "xenonrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "nsmb2-recompiled",
+    "parents": [
+      "clockwork"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "p3fes-decomp",
+    "parents": [
+      "persona3-fes-decomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "izanagi",
+    "parents": [
+      "persona4-decomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "x3kc-rs",
+    "parents": [
+      "x3-reconstruction"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "orpheus",
+    "parents": [
+      "p3fes-decomp",
+      "izanagi"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "zeptar",
+    "parents": [
+      "shadow-tower-decomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "nsmb2-x360",
+    "parents": [
+      "clockwork"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "nsmb2-x360",
+    "parents": [
+      "nsmb2-recompiled"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "aw-nx",
+    "parents": [
+      "mw2-recompiled"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "aw-nx",
+    "parents": [
+      "xenonrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "superstarsrecomp",
+    "parents": [
+      "superwonders"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "bloodborne-ios",
+    "parents": [
+      "bbport"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "bloodborne-ios",
+    "parents": [
+      "bloodborne-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "kirby-triple-deluxe-recompiled",
+    "parents": [
+      "clockwork"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "chibi-robo-zip-lash-recompiled",
+    "parents": [
+      "clockwork"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "dreamcomp",
+    "parents": [
+      "dream-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "superwonders",
+    "parents": [
+      "super-mario-wonder-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "mhs2-recomp",
+    "parents": [
+      "mhs2-recomp-iamwilmar"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "longshot",
+    "parents": [
+      "hookshot"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "wondershot",
+    "parents": [
+      "longshot"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "fm4-static-recomp-android",
+    "parents": [
+      "pinyon-shift"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "fm4-static-recomp-android",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
   }
 ]

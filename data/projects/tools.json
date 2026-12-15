@@ -16566,7 +16566,7 @@
     "originalPlatform": "Windows",
     "originalYear": null,
     "method": "tool",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -16597,7 +16597,7 @@
       "https://github.com/AITYunivers/NebulaFD",
       "https://github.com/AITYunivers/NebulaFD/releases"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-15"
   },
   {
     "slug": "skoolkit",
@@ -23938,7 +23938,7 @@
     "originalPlatform": "Multi",
     "originalYear": null,
     "method": "tool",
-    "status": "wip",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -23959,7 +23959,7 @@
     ],
     "needsOriginal": false,
     "playable": null,
-    "summary": "Experimental static decompiler in Rust that turns every function of an x86-64 PE or ELF program from MSVC, gcc, clang or mingw into C-like pseudocode, quickly enough to cover whole games in seconds. It recovers C++ classes and vtables, recognises statically linked runtime functions, and keeps names and types in a plain-text project that agents can drive over JSON or MCP.",
+    "summary": "Experimental static decompiler in Rust that turns every function of an x86-64 PE or ELF program into C-like pseudocode in seconds, recovering C++ classes and vtables and keeping names and types in a plain-text project that agents can drive over JSON or MCP. The GitHub repository has been offline since about 10 December 2026.",
     "tags": [
       "decompiler",
       "x86-64",
@@ -23969,7 +23969,7 @@
     "sources": [
       "https://github.com/DimitriFourny/fast-decomp"
     ],
-    "checked": "2026-12-05"
+    "checked": "2026-12-15"
   },
   {
     "slug": "rewind-il2cpp",
@@ -24115,5 +24115,411 @@
       "https://github.com/igawa6/peanuts-native/releases"
     ],
     "checked": "2026-12-05"
+  },
+  {
+    "slug": "bloodborne-recomp",
+    "name": "bloodborne-recomp",
+    "category": "tools",
+    "subject": "Bloodborne's PS4 executable (CUSA03173, update 1.09)",
+    "originalPlatform": "PlayStation 4",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "CLAUDE.md and AGENTS.md in the repo; Claude co-author trailers on most commits (github.com/bloodborne-native/bloodborne-recomp).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/bloodborne-native/bloodborne-recomp",
+    "website": null,
+    "discord": "https://discord.gg/QS6vHz45xA",
+    "subreddit": null,
+    "team": [
+      "bloodborne-native",
+      "PabloVSouza"
+    ],
+    "started": "2026-10",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompiler that writes the functions of the player's own Bloodborne PS4 executable out as C and builds them into a native library, which the bloodborne-native runtime can load in place of its x86-64 translator. It covers about 96% of the game's instructions so far, and the group's macOS app runs it from its launcher.",
+    "tags": [
+      "ps4",
+      "bloodborne",
+      "fromsoftware",
+      "static-recomp",
+      "apple-silicon"
+    ],
+    "sources": [
+      "https://github.com/bloodborne-native/bloodborne-recomp",
+      "https://github.com/bloodborne-native/bloodborne-recomp/releases",
+      "https://github.com/bloodborne-native/bloodborne-recomp/blob/main/docs/CREDITS.md"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "typepatch",
+    "name": "TypePatch",
+    "category": "tools",
+    "subject": "Stripped native binaries in Ghidra (x86, x64, ARM, MIPS32, PowerPC32, RISC-V)",
+    "originalPlatform": "Multi",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": ".agents/ folder in the repo and a commit authored by Antigravity (github.com/Elfonie/TypePatchLLM).",
+    "licence": "MIT",
+    "repo": "https://github.com/Elfonie/TypePatchLLM",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Elfonie"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v2.1.0",
+      "date": "2026-12-14"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Ghidra extension backed by a local 1.7B language model, fine-tuned from LiquidAI's LFM3, that infers C and C++ structs, pointer fields and vtables for functions in stripped binaries across x86, x64, ARM, MIPS32, PowerPC32 and RISC-V. Inference runs offline through llama.cpp, and an MCP server lets coding agents query the recovered types.",
+    "tags": [
+      "ghidra",
+      "type-recovery",
+      "llm",
+      "mcp"
+    ],
+    "sources": [
+      "https://github.com/Elfonie/TypePatchLLM",
+      "https://github.com/Elfonie/TypePatchLLM/releases",
+      "https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v2"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "retrokit",
+    "name": "retro-kit",
+    "category": "tools",
+    "subject": "32-bit DOS (LE/LX) and Win32 game executables",
+    "originalPlatform": "MS-DOS / Windows",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-generated",
+    "provenanceNote": "README section 'How it's made' says most of the code and documentation is written by Claude under the maintainer's direction; AGENTS.md and Claude co-author trailers in commits (github.com/nautilusbits/retrokit).",
+    "licence": "Apache-2.0",
+    "repo": "https://github.com/nautilusbits/retrokit",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "nautilusbits"
+    ],
+    "started": "2026-10",
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.2.1",
+      "date": "2026-10-28"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Python toolkit that drives headless Ghidra to decompile 1990s and 2000s PC games, with its own loader for Watcom-built DOS LE/LX executables, Watcom calling conventions, signatures for common runtime libraries and typed DirectX COM calls. It writes a searchable workspace of the whole program and includes an MCP server through which AI agents can browse it and propose names.",
+    "tags": [
+      "ghidra",
+      "dos",
+      "watcom",
+      "decompiler",
+      "mcp",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/nautilusbits/retrokit",
+      "https://github.com/nautilusbits/retrokit/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "ounce2nx",
+    "name": "Ounce2NX",
+    "category": "tools",
+    "subject": "Nintendo Switch 2 games (Switch 1 builds)",
+    "originalPlatform": "Nintendo Switch 2",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/traumzip/Ounce2NX",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "traumzip",
+      "P4rfa1t"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.5",
+      "date": "2026-12-15"
+    },
+    "targets": [
+      "Nintendo Switch"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Linux desktop app and Switch homebrew that turn the player's own Switch 2 dump into an installable package for a Switch 1, running the game's ARM64 code directly over a runtime for missing system services and NVN graphics. Pokopia, Mario Tennis Fever and FAST Fusion are supported; it needs Atmosphere with signature patches and the console's own keys.",
+    "tags": [
+      "switch2",
+      "switch",
+      "homebrew",
+      "nxnative",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/traumzip/Ounce2NX",
+      "https://github.com/traumzip/Ounce2NX/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "zword",
+    "name": "Zword",
+    "category": "tools",
+    "subject": "Native binaries, Apple firmware and console executables (PS1 to PS3, Xbox XBE)",
+    "originalPlatform": "Multi",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "Apache-2.0",
+    "repo": "https://github.com/sai2fast/zword",
+    "website": "https://zword.to/",
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "sai2fast"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.2",
+      "date": "2026-12-13"
+    },
+    "targets": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Rust reverse-engineering engine that finds every function in a binary and decompiles it to typed C pseudocode, driven from a CLI or an MCP server meant for AI coding agents. Alongside ELF, PE and Mach-O it reads PS1 to PS3 executables (including Cell SPU code), original Xbox XBE files and PlayStation disc and package formats, and it trades names and comments with Ghidra and IDA.",
+    "tags": [
+      "decompiler",
+      "agents",
+      "mcp",
+      "reverse-engineering",
+      "rust",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/sai2fast/zword",
+      "https://github.com/sai2fast/zword/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "xbox360-xex-recomp",
+    "name": "Xbox 360 XEX Recomp",
+    "category": "tools",
+    "subject": "Xbox 360 XEX executables",
+    "originalPlatform": "Xbox 360",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/TGP482/Xbox360XEXRecomp",
+    "website": null,
+    "discord": "https://discord.gg/8dAn4ZSsap",
+    "subreddit": null,
+    "team": [
+      "TGP482"
+    ],
+    "started": "2026-10",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompiler and SDK that translates Xbox 360 PowerPC code from a XEX to C++ and reimplements the kernel, XAM and the XDK's Direct3D, XAudio and XAudio2 libraries on Windows, drawing through Direct3D 12, Direct3D 11 or Vulkan.",
+    "tags": [
+      "xbox360",
+      "recomp",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/TGP482/Xbox360XEXRecomp"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "dreamcomp",
+    "name": "dreamcomp",
+    "category": "tools",
+    "subject": "Sega Dreamcast SH-4 games",
+    "originalPlatform": "Dreamcast",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README 'AI use' section says it is developed with Claude Code and reviewed by the maintainer; CLAUDE.md, .claude/skills and Claude co-author trailers on 98 of the last 100 commits (github.com/danielgomesvieira2000/dreamcomp).",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/danielgomesvieira2000/dreamcomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "danielgomesvieira2000"
+    ],
+    "started": "2026-10",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Framework for native PC ports of Dreamcast games built on phobos665's dream-recomp and its SH-4 to C++ translator, adding per-game port repositories, function hooks, settings, widescreen and audit tooling. A port's setup checks the player's disc and translates only its boot executable at build time; a Soulcalibur port is listed as playable.",
+    "tags": [
+      "dreamcast",
+      "sh4",
+      "static-recomp",
+      "framework",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/danielgomesvieira2000/dreamcomp",
+      "https://github.com/phobos665/dream-recomp"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "x3kc-rs",
+    "name": "KC",
+    "category": "tools",
+    "subject": "X3 Story bytecode (X3: Terran Conflict, Albion Prelude, Farnham's Legacy)",
+    "originalPlatform": "Windows",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-generated",
+    "provenanceNote": "README states the project was developed almost entirely by AI agents under human direction (github.com/pakompom/x3kc-rs).",
+    "licence": "MIT",
+    "repo": "https://github.com/pakompom/x3kc-rs",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "pakompom"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Rust decompiler, compiler and analysis toolkit for the Story bytecode object (x3story.obj) shared by the three X3 games: it recovers editable source from the player's install, recompiles it with byte-for-byte round-trip checks and builds mods, including checks that existing saves can still resume. An optional VM companion runs scripts against the author's X3 Engine Reconstruction.",
+    "tags": [
+      "x3",
+      "egosoft",
+      "decompiler",
+      "compiler",
+      "modding",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/pakompom/x3kc-rs"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "dream-recomp",
+    "name": "dream-recomp",
+    "category": "tools",
+    "subject": "Sega Dreamcast SH-4 games (Katana SDK titles)",
+    "originalPlatform": "Dreamcast",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude co-author trailers on 59 of the 74 commits, .claude/skills and an autonomous decision log (docs/autonomous-log.md) in the repo (github.com/phobos665/dream-recomp).",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/phobos665/dream-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "phobos665"
+    ],
+    "started": "2026-09",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": false,
+    "playable": null,
+    "summary": "Static recompiler that reads the boot executable from a Dreamcast disc image the player supplies and turns its SH-4 code into C++ at build time, linked against emulated PowerVR2 graphics on Vulkan and AICA sound running the game's own ARM7 driver, while BIOS and GD-ROM filesystem calls are answered natively so no BIOS dump is needed.",
+    "tags": [
+      "dreamcast",
+      "sh4",
+      "static-recomp",
+      "tool"
+    ],
+    "sources": [
+      "https://github.com/phobos665/dream-recomp"
+    ],
+    "checked": "2026-12-15"
   }
 ]

@@ -1621,7 +1621,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2015,
     "method": "rewrite",
-    "status": "wip",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -1649,7 +1649,7 @@
     "sources": [
       "https://github.com/Vint-TX/Vint"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-15"
   },
   {
     "slug": "agelanserver",
@@ -8509,7 +8509,7 @@
     "originalPlatform": "Windows",
     "originalYear": null,
     "method": "rewrite",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-generated",
@@ -8533,7 +8533,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Proof-of-concept private server for the Chinese DJMAX Online client in C#/.NET 8, enabling offline free, course and ranking modes; multiplayer battles are not implemented.",
+    "summary": "Proof-of-concept private server for the Chinese DJMAX Online client in C#/.NET 8, enabling offline free, course and ranking modes; multiplayer battles are not implemented. The GitHub repository has been offline since about 10 December 2026.",
     "tags": [
       "djmax",
       "private-server",
@@ -8543,7 +8543,7 @@
       "https://github.com/MDashK/GrooveServer",
       "https://github.com/MDashK/GrooveServer/releases"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-15"
   },
   {
     "slug": "booma-server",

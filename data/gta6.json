@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-15",
   "answer": "No. Grand Theft Auto VI came out on 19 November 2026 for PS5 and Xbox Series X|S only, and Rockstar has not announced a PC version or a date, although Take-Two's December takedown notices refer to a future \"commercial release\". The one legitimate way to play it on a PC screen is streaming from a PS5 or Xbox you own with Remote Play. No emulator runs it, and the fan \"PC ports\" in the news all run a leaked console build; Take-Two has had nearly 14,000 of their GitHub repositories removed.",
   "status": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "label": "Cloud streaming to a PC",
-      "value": "No, consoles and PS Portal only",
+      "value": "No, consoles, PS Portal and Samsung TVs only",
       "tone": "bad"
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "label": "Fan PC projects",
-      "value": "Leaked build, 10-40 fps claimed, ~14,000 repos DMCA'd",
+      "value": "Leaked build, 10-50 fps claimed, ~14,000 repos DMCA'd",
       "tone": "warn"
     }
   ],
@@ -64,6 +64,36 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-13",
+      "title": "Leaked-build ports carry on under new names",
+      "body": "GitHub has published no new Take-Two notices since 3 December, and the leaked-build projects have regrouped under new names such as LarpCity, Vodka and ReVIctory, the last posted on GitHub. One porting community has moved to the Discord alternative Fluxer, where it has more than 100,000 members. Notebookcheck reported a Reddit user's claim to have finished the story on a mid-range PC (RTX 5060) at 25-40 fps with frame generation, using LarpCity and then Vodka; it has not been verified, and players still report stutter, frame drops and broken shadows.",
+      "sources": [
+        "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
+        "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+        "https://github.com/github/dmca/tree/master/2026/12"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Three more fake-port malware campaigns",
+      "body": "Huntress analysed GitHub repositories offering a GTA VI \"PC installer\", \"PC port\" or PS5 emulator build, two of them posing as KytyPS5. Three unrelated campaigns delivered a password stealer, a backdoor that first switches off parts of Microsoft Defender, and the REVSTEALER stealer, which goes after browser logins, crypto wallets and password managers. GitHub removed the four repositories it looked at, but identical copies keep appearing under other accounts.",
+      "sources": [
+        "https://www.huntress.com/blog/gta-vi-malware",
+        "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Update 01.003.001, and Xbox cloud streaming on Samsung TVs but not PCs",
+      "body": "GTA VI became playable through Xbox Cloud Gaming on Samsung smart TVs from 2021 onward, the first device other than an Xbox console; you need the game on your Xbox account and cloud playtime from Game Pass or bought separately. PCs, browsers, phones and other TV brands are still left out. The same day update 01.003.001 (1.0.3.1 on Xbox Series X|S) fixed three story missions that could stop progress, autosaves and wanted levels, again for PS5 and Xbox only.",
+      "sources": [
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+        "https://www.pocket-lint.com/biggest-game-of-the-year-just-arrived-on-samsung-tvs-but-theres-a-catch/",
+        "https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs",
+        "https://www.pushsquare.com/guides/gta-6-patch-notes"
+      ]
+    },
     {
       "date": "2026-12-04",
       "title": "Fake GTA VI ports spread malware on GitHub",
@@ -124,7 +154,7 @@
     {
       "date": "2026-11-23",
       "title": "First patch notes, and PS Plus cloud streaming for PS5 and Portal only",
-      "body": "Update 01.002.002 (PS5) / 1.0.2.2 (Xbox) fixed crashes, an autosave bug and a wanted level that could not be cleared. The same week Sony let owners stream the game with PS Plus Premium, but only to a PS5 or PlayStation Portal; PCs were left out, and Sony's PS Plus PC app closes on 10 December.",
+      "body": "Update 01.002.002 (PS5) / 1.0.2.2 (Xbox) fixed crashes, an autosave bug and a wanted level that could not be cleared. The same week Sony let owners stream the game with PS Plus Premium, but only to a PS5 or PlayStation Portal; PCs were left out, and Sony closed its PS Plus PC app on 10 December.",
       "sources": [
         "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/",
         "https://www.notebookcheck.net/PlayStation-Portal-can-cloud-stream-GTA-6-without-PS5-console-but-Sony-blocks-PCs.1458173.0.html"
@@ -202,7 +232,7 @@
     {
       "name": "PS Remote Play from your own PS5",
       "verdict": "works",
-      "body": "Sony's free PS Remote Play app streams your PS5 to a Windows PC or Mac on your home network or over the internet. The console does the work, so the picture depends on your connection. Not affected by the PS Plus PC app closing.",
+      "body": "Sony's free PS Remote Play app streams your PS5 to a Windows PC or Mac on your home network or over the internet. The console does the work, so the picture depends on your connection. Unaffected by the closure of the PS Plus PC app.",
       "needs": "a PS5 with the game, the free Remote Play app, good upload speed at home",
       "sources": [
         "https://www.playstation.com/en-us/remote-play/",
@@ -223,18 +253,21 @@
     {
       "name": "Xbox Cloud Gaming (xCloud)",
       "verdict": "no",
-      "body": "GTA VI streams from the cloud only to Xbox One and Xbox Series consoles. The Windows app, browsers, phones and TVs are not supported for it.",
+      "body": "GTA VI streams from the cloud only to Xbox One and Xbox Series consoles and, since 8 December 2026, to Samsung smart TVs from 2021 onward. The Windows app, browsers, phones and other TVs are still not supported for it.",
       "sources": [
-        "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/"
+        "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/",
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+        "https://www.pocket-lint.com/biggest-game-of-the-year-just-arrived-on-samsung-tvs-but-theres-a-catch/"
       ]
     },
     {
       "name": "PS Plus Premium cloud streaming",
       "verdict": "no",
-      "body": "If you own the game you can stream it with PS Plus Premium, but only to a PS5 or a PlayStation Portal. The PS Plus app for PC is being shut down on 10 December 2026.",
+      "body": "If you own the game you can stream it with PS Plus Premium, but only to a PS5 or a PlayStation Portal. Sony retired its PS Plus app for PC on 10 December 2026, so PS Plus no longer streams to computers at all.",
       "sources": [
         "https://www.notebookcheck.net/PlayStation-Portal-can-cloud-stream-GTA-6-without-PS5-console-but-Sony-blocks-PCs.1458173.0.html",
-        "https://www.vice.com/en/article/sony-announces-the-end-of-the-playstation-plus-app-on-pc/"
+        "https://www.vice.com/en/article/sony-announces-the-end-of-the-playstation-plus-app-on-pc/",
+        "https://www.notebookcheck.net/Sony-shuts-down-PlayStation-Plus-PC-app.1473079.0.html"
       ]
     },
     {
@@ -319,14 +352,26 @@
       ]
     },
     {
-      "name": "Forks claiming 20-40 fps",
+      "name": "Forks claiming 20-50 fps",
       "kind": "Tuned forks of the above",
       "status": "Unverified, mostly DMCA'd",
-      "body": "Forks tuned for NVIDIA or AMD cards claimed 20-30 fps, and one YouTube test showed 30-40 fps at 1440p with DLSS on an RTX 5080, ray tracing off; no independent benchmark exists. ScarlettPort, which shipped a prebuilt launcher, and most of the best-known forks were removed on 1 December, while the leaked build itself circulates on piracy sites. Treat any prebuilt download as possible malware.",
+      "body": "Forks tuned for NVIDIA or AMD cards claimed 20-30 fps, and one YouTube test showed 30-40 fps at 1440p with DLSS on an RTX 5080, ray tracing off. A clip of CNF, a VIctory-based build, showed up to 50 fps at 4K with ray tracing on an RTX 5090, dipping to 30; no independent benchmark exists. ScarlettPort, which shipped a prebuilt launcher, and most of the best-known forks were removed on 1 December, while the leaked build itself circulates on piracy sites. Treat any prebuilt download as possible malware.",
       "sources": [
         "https://www.techpowerup.com/355251/gta-6-fan-ports-climb-to-20-fps-on-pc-still-rough-around-the-edges",
         "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Inoffizieller-PC-Port-Geforce-RTX-5080-1561908/",
+        "https://www.notebookcheck.net/GTA-6-PC-port-hits-50-fps-at-4K-with-ray-tracing-in-performance-breakthrough.1469411.0.html",
         "https://gamerant.com/gta-6-unofficial-pc-port-scarlettport-release/"
+      ]
+    },
+    {
+      "name": "LarpCity, Vodka, ReVIctory",
+      "kind": "Newer builds for the leaked Xbox version",
+      "status": "Active, unverified",
+      "body": "Projects that carried the work on under new names after the takedowns. Vodka is said to run better than LarpCity on mid-range PCs, and ReVIctory was posted on GitHub. Like the projects before them they need the leaked game files, none has been independently tested, and none is named in the Take-Two notices GitHub has published so far.",
+      "sources": [
+        "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
+        "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+        "https://github.com/github/dmca/tree/master/2026/12"
       ]
     },
     {
@@ -361,7 +406,7 @@
     },
     {
       "title": "Take-Two is taking projects down quickly",
-      "body": "Between 18 November and 3 December 2026 Take-Two filed 26 GitHub notices: four against GTA V browser and mobile ports, 21 against GTA VI PC projects covering nearly 14,000 repositories (Leonida, VIctory, XCL and their forks), and one against a fan remake of an in-game arcade game. GitHub questioned the notices' anti-circumvention claims but accepted the copyright ones. Earlier it blocked re3 (April 2025) and the browser Vice City (December 2025). The notices cite Rockstar's ban on reverse engineering as well as copyright."
+      "body": "Between 18 November and 3 December 2026 Take-Two filed 26 GitHub notices: four against GTA V browser and mobile ports, 21 against GTA VI PC projects covering nearly 14,000 repositories (Leonida, VIctory, XCL and their forks), and one against a fan remake of an in-game arcade game. GitHub questioned the notices' anti-circumvention claims but accepted the copyright ones. Earlier it blocked re3 (April 2025) and the browser Vice City (December 2025). The notices cite Rockstar's ban on reverse engineering as well as copyright. GitHub had published no further Take-Two notice by mid-December, while successor projects carried on under new names."
     },
     {
       "title": "Why Recomp reports on these projects but doesn't list them",
@@ -405,6 +450,11 @@
       "source": "https://www.windowscentral.com/gaming/pc-gaming/gta-6-windows-pc-recompilation-explained"
     },
     {
+      "title": "Fake installers, ports and emulator builds, three campaigns",
+      "body": "GitHub repositories offering a GTA VI \"PC installer\", \"PC port\" or PS5 emulator build, two of them posing as KytyPS5, delivered a password stealer hidden behind a signed copy of gVim, a backdoor that first turns off parts of Microsoft Defender, and the REVSTEALER stealer, which takes browser logins, crypto wallets and password manager files (Huntress, 10 December 2026).",
+      "source": "https://www.huntress.com/blog/gta-vi-malware"
+    },
+    {
       "title": "Fake \"KytyPS5 for GTA VI\" releases",
       "body": "124 GitHub repositories across 59 accounts offered a zip whose kyty.exe adds Windows Defender exclusions, then installs a Cobalt Strike backdoor and a password stealer (Flare, 4 December 2026).",
       "source": "https://flare.io/learn/resources/blog/fake-gta-vi-cobalt-strike-github"
@@ -424,7 +474,8 @@
     "A PC release in the first quarter of 2027 (GamesBeat, citing four anonymous sources, 13 October 2026, updated 18 November). Rockstar has not confirmed it.",
     "That Take-Two has confirmed a PC version. Its December takedown notices say fans were building a PC version \"prior to Take-Two's commercial release\", which outlets such as GamesRadar read as an acknowledgement; neither Take-Two nor Rockstar has announced one or commented.",
     "KytyPS5 or another PS5 emulator \"already boots\" GTA VI. A short clip said to show a GTA VI cutscene in KytyPS5 circulated in early December, with no gameplay or frame rate, and it has not been verified.",
-    "Fan builds running at 20-40 fps. These figures come from READMEs and YouTube videos on single high-end PCs, usually with ray tracing off; none has been independently benchmarked, and most of those builds have since been taken down.",
+    "Fan builds running at 20-50 fps. These figures come from READMEs, Reddit posts and videos on single PCs, mostly high-end ones, often with ray tracing off or frame generation on; none has been independently benchmarked.",
+    "A player has finished the whole story on a PC fan build. A Reddit user said so in December, using the LarpCity and Vodka builds, and Notebookcheck reported it; nobody has verified it, and it relies on the leaked build.",
     "A FiveM-style multiplayer platform for GTA VI. Neither Rockstar nor Cfx.re has announced one.",
     "Rockstar removed Leonida's Discord server. Claimed by people involved; Rockstar has not commented.",
     "Working multiplayer in a fan build. A developer showed two players with voice chat at 25-30 fps in videos of a private fork; nothing has been released or verified.",
@@ -441,7 +492,7 @@
     },
     {
       "q": "Can I play GTA 6 on PC with Xbox Cloud Gaming, PS Plus or GeForce Now?",
-      "a": "No. Xbox Cloud Gaming streams GTA VI only to Xbox consoles, PS Plus Premium streams it only to a PS5 or PlayStation Portal, and GeForce Now has nothing to stream because there is no PC version. The legitimate option is Remote Play from a PS5 or Xbox Series you own to your PC, which Rockstar says the game fully supports."
+      "a": "No. Xbox Cloud Gaming streams GTA VI only to Xbox consoles and recent Samsung TVs, PS Plus Premium streams it only to a PS5 or PlayStation Portal (Sony retired its PC app on 10 December), and GeForce Now has nothing to stream because there is no PC version. The legitimate option is Remote Play from a PS5 or Xbox Series you own to your PC, which Rockstar says the game fully supports."
     },
     {
       "q": "Is there a GTA 6 emulator for PC?",
@@ -449,7 +500,7 @@
     },
     {
       "q": "What are Leonida, VIctory and XCL?",
-      "a": "Open-source projects that tried to run the leaked Xbox Series build of GTA VI on Windows by reimplementing the console's system software and translating its graphics. Builds based on them claimed 10-40 fps on high-end PCs, unverified. They depend on stolen files, and between 24 November and 3 December Take-Two had all three and nearly 14,000 related repositories removed from GitHub."
+      "a": "Open-source projects that tried to run the leaked Xbox Series build of GTA VI on Windows by reimplementing the console's system software and translating its graphics. Builds based on them claimed 10-50 fps on high-end PCs, unverified. They depend on stolen files, and between 24 November and 3 December Take-Two had all three and nearly 14,000 related repositories removed from GitHub. Successors such as LarpCity, Vodka and ReVIctory have carried on under new names since."
     },
     {
       "q": "Is the \"GTA 6 PC download\" real?",
