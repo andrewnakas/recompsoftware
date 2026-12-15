@@ -77829,5 +77829,98 @@
       "https://github.com/IamWilmar/xenoblade3-recomp/releases"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "fm4-static-recomp-android",
+    "name": "Forza Motorsport 4 Static Recompilation (Android)",
+    "category": "games",
+    "subject": "Forza Motorsport 4",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2011,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "BSD-3-Clause",
+    "repo": "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "davydovdaniil4406-prog"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.6-android",
+      "date": "2026-12-14"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Android (arm64, Vulkan) port of i2kiselev's ReXGlue-based Forza Motorsport 4 recompilation, packaged with the Android shell from Pinyon Shift. It adds a landscape launcher, touch, gyro and manual-shift controls and a GPU driver manager with a bundled Turnip build; the APK holds only the compiled port and reads the player's own extracted Disc 1, with Disc 2 and DLC optional.",
+    "tags": [
+      "xbox360",
+      "forza",
+      "android",
+      "rexglue",
+      "racing"
+    ],
+    "sources": [
+      "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android",
+      "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "longshot",
+    "name": "Longshot",
+    "category": "games",
+    "subject": "The Legend of Zelda: Ocarina of Time (Nintendo Switch 2)",
+    "originalPlatform": "Nintendo Switch 2",
+    "originalYear": 2026,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (notes for AI coding agents) and .claude/skills in the tree; most recent commits carry 'Generated with Claude Code' lines or an AI-assistance trailer checklist (git.magicbean.dev/MagicBeanDev/Longshot commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://git.magicbean.dev/MagicBeanDev/Longshot",
+    "website": "https://longshot.magicbean.dev/",
+    "discord": "https://discord.gg/magicbean",
+    "subreddit": null,
+    "team": [
+      "MagicBeanDev"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v4.1.0",
+      "date": "2026-12-08"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Continuation of Hookshot by its main maintainers, hosted on their own Forgejo: its builder lifts the Switch 2 Ocarina of Time remake's ARM64 code to LLVM IR and compiles a native Windows or Linux (Steam Deck) program from the player's own copy, over a reimplemented system layer and Vulkan renderer. It adds DLSS, FSR 4 and XeSS, experimental ray tracing and a mod API.",
+    "tags": [
+      "switch2",
+      "zelda",
+      "nintendo",
+      "vulkan",
+      "mods"
+    ],
+    "sources": [
+      "https://git.magicbean.dev/MagicBeanDev/Longshot",
+      "https://git.magicbean.dev/MagicBeanDev/Longshot/releases"
+    ],
+    "checked": "2026-12-15"
   }
 ]

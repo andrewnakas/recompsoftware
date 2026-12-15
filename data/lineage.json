@@ -415,14 +415,14 @@
   {
     "slug": "project-relink",
     "parents": [
-      "hookshot"
+      "longshot"
     ],
     "relation": "fork-of"
   },
   {
     "slug": "ps5-longshot",
     "parents": [
-      "hookshot"
+      "longshot"
     ],
     "relation": "fork-of"
   },
@@ -1141,5 +1141,33 @@
       "mhs2-recomp-iamwilmar"
     ],
     "relation": "fork-of"
+  },
+  {
+    "slug": "longshot",
+    "parents": [
+      "hookshot"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "wondershot",
+    "parents": [
+      "longshot"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "fm4-static-recomp-android",
+    "parents": [
+      "pinyon-shift"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "fm4-static-recomp-android",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
   }
 ]
