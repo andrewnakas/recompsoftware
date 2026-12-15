@@ -1089,7 +1089,7 @@
   {
     "slug": "superstarsrecomp",
     "parents": [
-      "super-mario-wonder-recomp"
+      "superwonders"
     ],
     "relation": "built-on"
   },
@@ -1127,5 +1127,19 @@
       "dream-recomp"
     ],
     "relation": "built-on"
+  },
+  {
+    "slug": "superwonders",
+    "parents": [
+      "super-mario-wonder-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "mhs2-recomp",
+    "parents": [
+      "mhs2-recomp-iamwilmar"
+    ],
+    "relation": "fork-of"
   }
 ]

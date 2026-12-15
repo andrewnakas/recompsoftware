@@ -77487,5 +77487,347 @@
       "https://github.com/Okxmir/chibi-robo-zip-lash-recompiled/releases"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "superwonders",
+    "name": "SuperWonders",
+    "category": "games",
+    "subject": "Super Mario Bros. Wonder",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2023,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README 'AI assistance' section: AI tools were used extensively to write and revise the code, build scripts and docs, with the author directing and testing; 32 of the repo's 283 commits carry 'Co-Authored-By: Claude' trailers (github.com/vfjoo888/SuperWonders).",
+    "licence": "MIT",
+    "repo": "https://github.com/vfjoo888/SuperWonders",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "vfjoo888",
+      "BelmanteGu",
+      "devall96"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.2.0",
+      "date": "2026-12-12"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "Steam Deck"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of the Switch Super Mario Bros. Wonder (1.0.0 and update 1.2.1) to native x86-64 for Windows and Linux, carrying on BelmanteGu's now-offline Wonder recomp code with a Vulkan implementation of NVN.",
+    "tags": [
+      "switch",
+      "mario",
+      "nintendo",
+      "vulkan",
+      "platformer",
+      "steam-deck"
+    ],
+    "sources": [
+      "https://github.com/vfjoo888/SuperWonders",
+      "https://github.com/vfjoo888/SuperWonders/releases",
+      "https://github.com/vfjoo888/SuperWonders/blob/main/THIRD_PARTY_NOTICES.md"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "mhs2-recomp-iamwilmar",
+    "name": "MH Stories 2 port",
+    "category": "games",
+    "subject": "Monster Hunter Stories 2: Wings of Ruin (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2021,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "3 of the repo's 3 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/mhs2-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/mhs2-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-11-19"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "IamWilmar's original Android port of the Switch Monster Hunter Stories 2: Wings of Ruin for the Retroid Pocket 5 and Flip 2, which runs the game's ARM64 code natively over his reimplemented NN SDK and NVN-on-Vulkan layer and is the base of klark231's fork.",
+    "tags": [
+      "switch",
+      "android",
+      "monster-hunter",
+      "capcom",
+      "nvn",
+      "vulkan",
+      "rpg"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/mhs2-recomp",
+      "https://github.com/IamWilmar/mhs2-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "nier-recomp-iamwilmar",
+    "name": "NieR:Automata port",
+    "category": "games",
+    "subject": "NieR:Automata The End of YoRHa Edition (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2022,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "13 of the repo's 13 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/nier-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/nier-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.5.0",
+      "date": "2026-11-20"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Android port of the Switch NieR:Automata The End of YoRHa Edition (update 1.0.2) for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code on the device over the author's reimplemented NN SDK and NVN-on-Vulkan layer with Eden's shader recompiler.",
+    "tags": [
+      "switch",
+      "android",
+      "nier",
+      "square-enix",
+      "platinumgames",
+      "nvn",
+      "vulkan",
+      "action"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/nier-recomp",
+      "https://github.com/IamWilmar/nier-recomp/releases",
+      "https://github.com/IamWilmar/nier-recomp/blob/main/THIRD_PARTY_NOTICES.md"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "disco-recomp-iamwilmar",
+    "name": "Disco Elysium port",
+    "category": "games",
+    "subject": "Disco Elysium – The Final Cut (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2021,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "15 of the repo's 15 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/disco-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/disco-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.10.0",
+      "date": "2026-11-19"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Android port of the Switch release of Disco Elysium – The Final Cut (update 1.0.9) for the Retroid Pocket 5 and Flip 2, running the Unity game's ARM64 code natively over the author's reimplemented NN SDK and NVN-on-Vulkan layer.",
+    "tags": [
+      "switch",
+      "android",
+      "disco-elysium",
+      "unity",
+      "nvn",
+      "vulkan",
+      "rpg"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/disco-recomp",
+      "https://github.com/IamWilmar/disco-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "catherine-recomp-iamwilmar",
+    "name": "Catherine port",
+    "category": "games",
+    "subject": "Catherine: Full Body (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2020,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "10 of the repo's 13 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/catherine-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/catherine-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.1.6",
+      "date": "2026-11-25"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Early Android port of the Switch Catherine: Full Body for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code on the device over the author's reimplemented NN SDK and NVN-on-Vulkan layer.",
+    "tags": [
+      "switch",
+      "android",
+      "catherine",
+      "atlus",
+      "nvn",
+      "vulkan",
+      "puzzle"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/catherine-recomp",
+      "https://github.com/IamWilmar/catherine-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "p5r-recomp-iamwilmar",
+    "name": "P5R port",
+    "category": "games",
+    "subject": "Persona 5 Royal (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2022,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "The repo's single commit carries a 'Co-Authored-By: Claude' trailer (github.com/IamWilmar/p5r-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/p5r-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-11-23"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Early Android port of the Switch Persona 5 Royal for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code natively over the author's reimplemented NN SDK and NVN-on-Vulkan layer.",
+    "tags": [
+      "switch",
+      "android",
+      "persona",
+      "atlus",
+      "nvn",
+      "vulkan",
+      "jrpg"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/p5r-recomp",
+      "https://github.com/IamWilmar/p5r-recomp/releases"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "xenoblade3-recomp-iamwilmar",
+    "name": "Xenoblade 3 port",
+    "category": "games",
+    "subject": "Xenoblade Chronicles 3 (Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2022,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "7 of the repo's 7 commits carry 'Co-Authored-By: Claude' trailers (github.com/IamWilmar/xenoblade3-recomp/commits).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/IamWilmar/xenoblade3-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "IamWilmar"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.4.0",
+      "date": "2026-11-19"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Early Android port of the Switch Xenoblade Chronicles 3 (update 2.2.0, with the four DLC including Future Redeemed optional) for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code natively over the author's reimplemented NN SDK and NVN-on-Vulkan layer.",
+    "tags": [
+      "switch",
+      "android",
+      "xenoblade",
+      "monolith-soft",
+      "nvn",
+      "vulkan",
+      "rpg"
+    ],
+    "sources": [
+      "https://github.com/IamWilmar/xenoblade3-recomp",
+      "https://github.com/IamWilmar/xenoblade3-recomp/releases"
+    ],
+    "checked": "2026-12-15"
   }
 ]
