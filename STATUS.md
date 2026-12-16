@@ -225,3 +225,8 @@ Build the most comprehensive public decomp/recomp progress tracker (bytematch/de
   - /recompiled-games-list/ and /decompiled-games-list/ now open with a dated, answer-first summary (counts, biggest platforms, most-starred), then "Out now on PC" (recomps with a released Windows/Linux/macOS build) or "Finished decomps", then "Released in the last 30 days". A 5-question FAQ with FAQPage schema sits at the bottom. Everything is computed in lib/listGuide.ts + components/ListGuide.astro.
   - Titles unchanged. The recomp list description now carries the PC-release count.
   - Home page description test (one page): number-led ("2,821 ... new releases, native PC ports, and 81 you can play in your browser"), aimed at the Bing "recomp" CTR drop (7.6% -> 3.2% at position ~4). Judge it in BWT after 2-3 weeks.
+- 2026-12-16 later: **/state-of-recomps-2026/** year-in-review report (growth plan C6), computed daily from the catalogue (lib/report2026.ts; the year is fixed, not new Date()).
+  - Headline: 983 game projects started in 2026 vs 534 in all of 2020–2025. "Started" = repo creation month, spot-checked against the GitHub API.
+  - Sections: per-year and per-month charts (components/VBars.astro, HBars.astro: HTML/CSS bars, tooltips, data tables; series colours --viz-1..3 in global.css, checked with the dataviz palette validator); consoles; self-described AI use (62%); most-starred new projects; 30-day star gainers; shipping; takedowns and removals; the year's stories; method.
+  - Linked from the footer (Learn), /news/, the sitemap and llms.txt. Article schema.
+  - Outreach (press pitches, Reddit) is the owner's call. Nothing was posted.
