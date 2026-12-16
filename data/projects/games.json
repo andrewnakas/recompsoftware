@@ -3618,7 +3618,9 @@
     "sources": [
       "https://github.com/Zelda64Recomp/Zelda64Recomp"
     ],
-    "checked": "2026-10-13"
+    "checked": "2026-10-13",
+    "about": "Zelda 64: Recompiled is a native PC port of The Legend of Zelda: Majora's Mask built with N64: Recompiled, a tool that translates the N64 game's code into C ahead of time instead of emulating it, with graphics drawn by the RT64 renderer. It runs on Windows, Linux (including the Steam Deck, with a Flatpak) and macOS on Apple silicon or a 7th-generation Intel CPU with macOS 13 or newer. It needs a graphics card with Direct3D 12, Vulkan 1.2 or Metal support; the oldest the project lists include the GeForce GT 630 and Radeon HD 7750.\n\nThe downloads contain no game data. You select your own copy of the US Nintendo 64 version of Majora's Mask in the main menu and the game loads its assets from it, with no extraction or build step. That is the only version accepted, so it cannot run other ROMs.\n\nAdditions include high and unlocked frame rates, widescreen and ultrawide, a dual-analog camera, gyro aiming, autosaving, and mods and texture packs, many of them on the project's Thunderstore page; a randomizer is available as a mod. Version 1.2.0 (May 2025) added mod and texture pack support and the Metal renderer for Macs. The latest release, 1.2.2 from August 2025, only fixes bad frame pacing on some multi-monitor setups. An open issue reports that the macOS build fails Apple's Gatekeeper check. Ocarina of Time support is planned; collaborators said in September and November 2026 that it is in active development, but it has not been released.\n\nThe team says it does not use generative AI. Unlike 2 Ship 2 Harkinian, which compiles the Majora's Mask decompilation into a PC port, this project works from the game's original code and uses the decompilation only for headers and some functions behind its enhancements.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "dinosaur-planet-recomp",
@@ -4258,8 +4260,8 @@
     "status": "released",
     "progress": null,
     "progressSource": null,
-    "provenance": "unknown",
-    "provenanceNote": null,
+    "provenance": "human-led",
+    "provenanceNote": "README \"No AI Stance\": the team has not used and will not use generative AI for the project in any capacity, and bans pull requests made with it.",
     "licence": "GPL-3.0",
     "repo": "https://github.com/hedge-dev/UnleashedRecomp",
     "website": null,
@@ -4289,7 +4291,9 @@
     "sources": [
       "https://github.com/hedge-dev/UnleashedRecomp"
     ],
-    "checked": "2026-10-13"
+    "checked": "2026-12-16",
+    "about": "Unleashed Recompiled is an unofficial PC port of the Xbox 360 version of Sonic Unleashed, made by static recompilation: the XenonRecomp tool turns the game's PowerPC code into C++ and XenosRecomp turns its Xenos shaders into HLSL, so the game runs natively rather than in an emulator. Releases are for Windows and Linux (a Flatpak that runs on the Steam Deck); there is no macOS release. The team says it does not use generative AI and publishes builds only on its GitHub releases page.\n\nYou must supply files from your own US or EU Xbox 360 copy, disc or digital; the Japanese version and the PlayStation 3 version cannot be used. The title update is required. The DLC Adventure Packs are optional but recommended, because they carry the high-quality lighting for the whole game. The built-in installer rejects modified files. You need a CPU with AVX, a Direct3D 12 or Vulkan 1.2 graphics card, 8 GB of RAM and 6 GiB of space, or 10 GiB with the DLC.\n\nThe port adds high resolutions, ultrawide support, 60 FPS by default with higher or unlocked rates, achievements, a new options menu and a mod loader that works with Hedge Mod Manager; code mods are not supported yet. The project says the game can be finished above 60 FPS, though some optional content may need a 60 FPS cap, and some brief stutters from the original game's loading remain. The latest release, 1.0.3 from April 2025, added safeguards against startup crashes, fixed a rare crash on loading screens and fixed slow loading on Intel integrated graphics. In November 2026 the main branch gained Windows and Linux ARM64 support, which is not yet in a release.\n\nUnleashed Recompiled for Android, also listed, is an unofficial Android port of this project.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "marathon-recompiled",
@@ -7760,12 +7764,12 @@
     "subreddit": null,
     "firstRelease": "2026-10",
     "latestRelease": {
-      "version": "beta_3",
-      "date": "2026-10-14"
+      "version": "v0.6.3",
+      "date": "2026-12-12"
     },
     "needsOriginal": true,
     "playable": null,
-    "checked": "2026-10-14",
+    "checked": "2026-12-16",
     "category": "games",
     "repo": "https://github.com/peiikai/LASRecomp",
     "sources": [
@@ -7787,14 +7791,18 @@
     "targets": [
       "Windows",
       "macOS",
-      "Linux"
+      "Linux",
+      "Android",
+      "iOS"
     ],
-    "summary": "Beta static recompilation of the Switch Link's Awakening remake that performs the recompile locally from the user's v1.0.0 game files, adding unlocked aspect ratios, remapping and a built-in randomizer.",
+    "summary": "Beta static recompilation of the Switch Link's Awakening remake that performs the recompile locally from the user's own game files (version 1.0.0, 1.0.1 or 1.1.0), adding unlocked aspect ratios, remapping and a built-in randomizer.",
     "tags": [
       "switch",
       "zelda",
       "randomizer"
-    ]
+    ],
+    "about": "LAS Recomp is a static recompilation of the 2019 Nintendo Switch remake of The Legend of Zelda: Link's Awakening into a native app for Windows, macOS, Linux, Android, iPhone and iPad. It is not an emulator: on first launch the app translates the game's code and compiles it locally from your files. Its README says it was made almost entirely with AI (Claude, through Claude Code), directed, tested and reviewed by a human.\n\nNo game files are included. You need your own extracted files of version 1.0.0, 1.0.1 or 1.1.0 (the exefs and romfs folders). A PC needs a CPU with AVX2 and FMA, a Vulkan 1.3 graphics card, 8 GB of RAM and about 12 GB free; a Mac needs Apple silicon and macOS 15. Android needs version 11 and a Snapdragon 865-class chip or faster. The iPhone and iPad app (iPhone 15 Pro or newer) is made on a computer from your files and then sideloaded.\n\nIt is a beta: the project warns that bugs and crashes are likely, some randomizer seeds may be unsolvable and graphics problems remain, notably in wide aspect ratios. Extras include a built-in randomizer for items, entrances, dungeon rooms and enemies, ultrawide views, dynamic resolution, optional frame generation and touch controls. Beta 6 (November 2026) added the Android and iOS versions. The latest release, Beta 6.3 (v0.6.3, 12 December 2026), fixes several crashes and changes randomizer shops to prevent soft locks. Open issues include random crashes on an AMD card and the game staying at 30 FPS on an Intel Arc integrated GPU under Linux.\n\nIts runtime is also the base for Let's Go Recomp (Pokémon: Let's Go, Eevee!) and SMRPG Recomp (the Super Mario RPG remake). LADX-Disassembly, also listed, covers the Game Boy Color Link's Awakening DX, not this remake.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "progress": null,
@@ -56386,12 +56394,13 @@
     "started": "2026-10",
     "firstRelease": "2026-10",
     "latestRelease": {
-      "version": "v0.3.1-alpha.3",
-      "date": "2026-10-25"
+      "version": "v0.7.1-beta.1",
+      "date": "2026-12-09"
     },
     "targets": [
       "Windows",
-      "Linux"
+      "Linux",
+      "macOS"
     ],
     "needsOriginal": true,
     "playable": null,
@@ -56405,7 +56414,9 @@
     "sources": [
       "https://github.com/Revivedx/SavageWindRecomp"
     ],
-    "checked": "2026-10-26"
+    "checked": "2026-12-16",
+    "about": "Savage Wind Recomp is an unofficial PC version of The Legend of Zelda: Breath of the Wild made by static recompilation: the Switch game's code is translated into a native program on your PC rather than emulated. It builds on LAS Recomp, and the README says nearly all of it was written by AI (Claude Code) under human direction. The project says the whole game can be finished and, since the first beta in November 2026, no known bug blocks progress, though crashes still happen and some mechanics break above 30 fps.\n\nYou need your own Switch copy updated to version 1.9.0 (plus DLC version 3.0 if you want the two DLC packs), extracted into exefs and romfs folders. No other version is accepted, and because Savage Wind decrypts nothing it does not take NSP or XCI files. Setup recompiles the game code once, about 15 minutes on a 12-thread CPU, and needs about 20 GB free. Requirements are Windows 10 or later or x86-64 Linux (Steam Deck included), a Vulkan 1.3 GPU and 8 GB of RAM (16 GB with integrated graphics). Apple Silicon Mac and ARM Linux builds are experimental.\n\nThe latest release, 0.7.1-beta.1 from December 2026, adds ray tracing on AMD cards, wider and taller screens and nightly builds, and drops a Fixed high LOD option that crashed the Final Trial. Beta 1 had brought a mod loader, 85 achievements, Intel XeSS and higher frame rates. Options include 30 to 360 fps, DLSS, FSR and keyboard and mouse. Intel integrated graphics may crash while building shaders; open reports cover crashes and Steam Deck stutter.\n\nAlso on this site: BotW-Native recompiles the Wii U version for Windows, BOTWRecompAndroid brings the Switch version to Android, and the zeldaret decompilation is a source-code project, not a playable port.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "b2recomp",
@@ -58696,8 +58707,8 @@
     "started": "2026-09",
     "firstRelease": "2026-09",
     "latestRelease": {
-      "version": "v0.3.44",
-      "date": "2026-10-26"
+      "version": "0.3.60",
+      "date": "2026-12-12"
     },
     "targets": [
       "Windows",
@@ -58718,7 +58729,9 @@
       "https://github.com/openOMSI-org/openOMSI",
       "https://portedgames.com/new/"
     ],
-    "checked": "2026-10-26"
+    "checked": "2026-12-16",
+    "about": "openOMSI is a recreation of the OMSI 2 bus simulator written from scratch in Rust. It copies nothing from the original program, the project says; instead it reads OMSI 2's own file formats, so your existing maps, buses, AI traffic, scenery, timetables and mods load unchanged, with the goal of behaving as OMSI 2.2.032 does. The engine is 64-bit, removing the old 2 GB memory limit, and renders through Vulkan, DirectX 12 or Metal. Stable builds are out, but the README warns of early development, with things missing or broken.\n\nYou need OMSI 2 installed, from Steam or retail, with its stock content. openOMSI includes no game content, will not start without it and never writes into the OMSI 2 folder. Downloads cover Windows (x64 and ARM64), macOS 11 or later on Apple silicon and Intel, Linux (x64 and ARM64, needing WebKitGTK 4.1 for the launcher) and Android 8.0 or later, where you copy your own OMSI 2 folder onto the device. An iPhone and iPad version is listed as coming to the App Store. A launcher handles setup, mods and updates.\n\nBeyond OMSI 2 it adds LAN multiplayer and a dedicated server, trams, trains and trolleybuses, VR on Windows, Lua and WebAssembly plugins, and graphics modes from Vanilla to ray-traced Enhanced+. The current stable release, 0.3.60 from December 2026 (with Android hotfix 0.3.60.1), reworked tyre grip, braking and articulated bus handling to feel closer to OMSI 2, added a new loading screen and DLSS and FSR 3 frame generation on Windows, and lowered memory use. The 0.3.61 beta fixes textures turning blurry and loads winter maps faster. Open issues report frame-rate drops and rain and snow glitches.\n\nNo other OMSI project is listed on this site.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "smm2recomp",
@@ -59308,8 +59321,8 @@
     "started": "2026-10",
     "firstRelease": "2026-10",
     "latestRelease": {
-      "version": "v0.3.7",
-      "date": "2026-11-03"
+      "version": "v0.5.3",
+      "date": "2026-12-14"
     },
     "targets": [
       "Windows",
@@ -59329,7 +59342,9 @@
       "https://github.com/valentderah/totk-pc-recomp",
       "https://github.com/valentderah/totk-pc-recomp/releases"
     ],
-    "checked": "2026-11-04"
+    "checked": "2026-12-16",
+    "about": "TotK Recomp is an unofficial PC version of The Legend of Zelda: Tears of the Kingdom made by static recompilation. The Switch game's ARM64 code is translated ahead of time into native x86-64 code for Windows and Linux, with a Vulkan renderer, so it is not an emulator. The README calls it early development: the game is playable on both systems, but visual bugs and crashes are still expected. Most of the code is written by AI coding agents (Claude Code), with the maintainer playing every build.\n\nYou need your own copy of the game from your own console: the base game plus update 1.1.0, 1.2.1 or 1.4.3. The setup takes NSP or XCI files, including compressed NSZ and XCZ, and builds the game on your PC for your own use. It needs Windows 10 or later or Linux 6.7 or later (Steam Deck included), a Vulkan 1.3 GPU and about 36 GiB free during setup.\n\nIt runs at 60 fps by default, with up to 144 fps or the monitor's refresh rate as an experimental option, and adds ultrawide, DLSS, FSR 3.1 and 4, HDR10, gyro, emulator-style mods and HD texture packs. The latest release, 0.5.3 from December 2026, is mainly about speed: 9 to 21 percent more fps than 0.5.2 on a GTX 1050 Ti laptop, with each new shortcut switchable off in totk.ini if it causes problems. The Linux build and DLSS are tested only by the community. Open issues include a crash teleporting to a shrine, a black screen and mods reported as unused.\n\nOther Tears of the Kingdom recompilations on this site are UltraTears (for game version 1.4.3, Windows and Linux), Weeping of the Empire (for game version 1.0.0, Windows only), a separate Linux and Steam Deck project also named totk-recomp with no release yet, and the archived SkyboundTOTK.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "skyboundtotk",
@@ -59815,8 +59830,8 @@
     "started": "2026-10",
     "firstRelease": "2026-10",
     "latestRelease": {
-      "version": "v0.6.2",
-      "date": "2026-11-04"
+      "version": "v0.6.9",
+      "date": "2026-11-26"
     },
     "targets": [
       "Windows",
@@ -59838,7 +59853,9 @@
       "https://github.com/OpenIGI/OpenIGI",
       "https://github.com/OpenIGI/OpenIGI/releases"
     ],
-    "checked": "2026-11-04"
+    "checked": "2026-12-16",
+    "about": "OpenIGI is an open-source replacement engine for Innerloop's Project I.G.I.: I'm Going In (2000) and I.G.I. 2: Covert Strike (2003), written in C# on .NET 10. The project calls it a clean-room reimplementation: it holds none of the original code or assets, and runs the original missions, QVM scripts and AI from your own installation. All 14 Project I.G.I. missions are playable; for I.G.I. 2 the README says all 19 missions load and play but are still in development.\n\nYou need a retail copy of either game. The launcher from openigi.com finds your installations, installs OpenIGI and keeps it updated. It runs on 64-bit Windows 10 and 11 (Direct3D 12 or Vulkan), 64-bit Linux (Vulkan) and Apple silicon Macs on macOS 13 or later. A browser version needs WebGPU and reads your game folder locally without uploading it. Hardware ray tracing needs an RTX- or RDNA2-class card and is not offered on Macs or in the browser; DLSS is an optional download for RTX cards on Windows.\n\nThe latest stable build, v0.6.9 from November 2026, made I.G.I. 2 playable from the launcher and in the browser, on the Vanilla graphics preset for now, and added co-op for it, along with a mission editor, community maps, replays and leaderboards. A v0.7.0 beta in December added mission modifiers, a daily challenge, a roguelite run and a one-life hardcore campaign. The README's status table has not caught up and still lists I.G.I. 2 as source-only and multiplayer as missing. Open reports include a bomb bug in mission 14, a marker on the wrong jet in mission 3 and Gatekeeper calling the Mac launcher damaged.\n\nMods can replace files, come as content packs with a load order, or add C# code. No other I.G.I. project is listed on this site.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "gears-of-war-3-recomp",
@@ -62490,8 +62507,8 @@
     "started": "2026-10",
     "firstRelease": "2026-11",
     "latestRelease": {
-      "version": "v0.3.0-alpha.2",
-      "date": "2026-11-04"
+      "version": "v0.6.2",
+      "date": "2026-12-15"
     },
     "targets": [
       "Windows",
@@ -62511,7 +62528,9 @@
       "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate",
       "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate/releases"
     ],
-    "checked": "2026-11-04"
+    "checked": "2026-12-16",
+    "about": "OpenSmash-Ultimate turns the Switch game Super Smash Bros. Ultimate into a native PC program by static recompilation: the game's ARM64 code is converted to C ahead of time, compiled, and linked with a runtime that stands in for the Switch, so no emulator is involved. It merges two earlier projects listed on this site, WindowSmash and ssbu-recomp, and new work now happens here. The README says much of the code was written with AI coding assistants under the maintainers' direction.\n\nNothing from the game is included. You need your own copy with the 13.0.5 update, dumped from your own Switch, plus keys and, optionally, firmware. The main target is 64-bit Windows 10 or 11, with AVX2 recommended; Linux and Apple silicon Macs are experimental. The OpenSmash.exe installer needs a folder with about 60 GB free, checks your files and builds the game on your PC, which the README says takes 30 minutes to a few hours.\n\nThe whole game is recompiled, including every mode and the DLC fighters and stages. Online play runs through the project's own regional lobby servers, with rollback netplay, ranked GSP matches and a leaderboard on its website, and the launcher manages Skyline plugins and ARCropolis mods. Version 0.6.0 (December 2026) brought a self-updating launcher, HewDraw Remix installs from the Windows launcher and rollback netcode on Linux, and the official lobbies now refuse older versions. Version 0.6.1 switched Linux rollback off again after crashes, and 0.6.2 (15 December 2026) aims to fix false disconnect notices in Battle Arenas. Open issues include crashes in certain matches and modes and texture glitches.\n\nSSBU Decomp, also listed, is a matching decompilation of version 13.0.4 rather than a PC port, and SSBU (WindowSmash for PS4) adapts the older WindowSmash code to jailbroken PS4 consoles.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "knack-pc",
@@ -65021,7 +65040,9 @@
       "https://github.com/ItsNotRexed/Hookshot",
       "https://github.com/ItsNotRexed/Hookshot/releases"
     ],
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "about": "Hookshot is a static recompilation of the Nintendo Switch 2 remake of The Legend of Zelda: Ocarina of Time. Its builder translates the game's ARM64 code to C and compiles it into a Windows or Linux program on your PC, over a reimplemented system layer, replaying its graphics on Vulkan. Nothing is emulated or shipped from the game; a build takes 10 to 45 minutes.\n\nYou need your own copy at the one supported version (update v131072, build e0f3ccfa) as a .nup or .nx file or romfs and exefs folders, plus 64-bit Windows 10 or 11 or a recent Linux (or Steam Deck), 16 GB of RAM, about 60 GB free while building and a Vulkan 1.3 graphics card with mesh shaders (NVIDIA RTX 20, AMD RX 6000, Intel Arc or newer); cards without them are not supported.\n\nThe README calls it experimental. Kokiri Forest, sound, controls, saves, upscaling and frame generation work, and players have reached Hyrule Field, Castle Town, Kakariko and the dungeons, with open lighting, shadow, crash and freeze bugs; areas stutter on a first visit. NVIDIA cards are the most tested, AMD cards still see some driver crashes, and Intel cards have few reports, many of crashes or black screens.\n\nThe original repository and the developer's GitHub account went offline on 13 November 2026. It returned on a new account on 20 November with downloads on the developer's own server, and by 21 November had released versions up to 3.0.2, adding mod management and a save editor. The GitHub code was last updated on 22 November, and open issues into mid-December report that the builder cannot reach the download server. Longshot, also listed, continues the code and says Hookshot's top maintainers moved to it. NX2navi and Echora are independent recompilations of the same remake.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "nx2navi",
@@ -66678,8 +66699,8 @@
     "started": "2026-10",
     "firstRelease": "2026-10",
     "latestRelease": {
-      "version": "v0.6.0",
-      "date": "2026-11-04"
+      "version": "v0.9.2",
+      "date": "2026-12-06"
     },
     "targets": [
       "Windows",
@@ -66698,7 +66719,9 @@
       "https://github.com/LootJunkieAzza/NVForever",
       "https://github.com/LootJunkieAzza/NVForever/releases"
     ],
-    "checked": "2026-11-11"
+    "checked": "2026-12-16",
+    "about": "NVForever is an open-source engine for Fallout: New Vegas written in Rust, in the spirit of OpenMW. It is a reimplementation rather than a patch or port: the project says it contains no Bethesda or Gamebryo code and ships no game content, and it plays the game from the data files of your own installation. Builds run the game, but every build so far is labelled a pre-release and the open issue list is long.\n\nYou need Fallout: New Vegas installed. The release notes ask for version 1.4.0.525 with the base game and all DLC, while the README calls the DLC optional. Builds are for 64-bit Windows and Linux; unpack one outside the game folder and point it at your game. It never writes into the game folder, keeping settings, saves and logs in its own folder under Documents. The Windows programs are not code-signed yet, so SmartScreen may warn. A macOS build using Metal can be compiled from source on Apple Silicon, and Android source builds are experimental.\n\nThe latest pre-release, v0.9.2 from December 2026, fixes companions, theft rules and co-op. Before it, v0.9.0, which the project called its biggest release, added online and split-screen co-op, experimental physical lighting and volumetric clouds, and imports of original saves. Started from Mod Organizer 2 it uses MO2's load order; otherwise the launcher has its own mod manager. It builds the script functions of xNVSE, JIP LN, JohnnyGuitar and smaller extenders into the engine instead of loading their DLLs, so mods that need a plugin's engine patches, or an unwritten function, may not work.\n\nThe site also lists nv-rs, a one-developer Rust rewrite that translates the original program's logic piece by piece and checks it against the real game. NVForever is a group effort; v0.9.0 drew pull requests from 17 people.",
+    "aboutChecked": "2026-12-16"
   },
   {
     "slug": "bourne-conspiracy-x360-recomp",
