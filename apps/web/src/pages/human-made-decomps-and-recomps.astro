@@ -1,0 +1,67 @@
+---
+// Hub: every game project labelled human-led (growth plan C2). In 2026 the community started keeping its own
+// "human-made" lists to filter out AI-built ports; this page is that list, from the catalogue's provenance labels,
+// with the label's rule stated up front. Computed at build time like the other list pages.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import ListTable from '../components/ListTable.astro';
+import { projects, statsFor, statsDate, formatDate, fmtNum, METHOD_LABEL, type Project } from '../lib/data';
+
+const games = projects().filter((p) => p.category === 'games');
+// Official source releases (DOOM, C&C Remastered) are publisher code, not community reconstructions: left out.
+const list = games.filter((p) => p.provenance === 'human-led' && p.method !== 'source-release');
+const year = new Date().getFullYear();
+const asOf = statsDate() ? formatDate(statsDate()!) : 'today';
+const n = (v: number) => v.toLocaleString('en-US');
+const stars = (p: Project) => statsFor(p)?.stars ?? 0;
+const releaseOf = (p: Project) => statsFor(p)?.release ?? p.latestRelease;
+const decomps = list.filter((p) => p.method.includes('decomp')).length;
+const recomps = list.filter((p) => p.method === 'static-recomp').length;
+const rebuilds = list.length - decomps - recomps;
+const done = list.filter((p) => p.status === 'complete' || p.progress === 100).length;
+const top = [...list].sort((a, b) => stars(b) - stars(a)).slice(0, 8);
+const cutoff = Date.now() - 30 * 864e5;
+const recent = list.filter((p) => { const d = Date.parse(releaseOf(p)?.date ?? ''); return d && d >= cutoff; })
+  .sort((a, b) => (releaseOf(b)!.date ?? '').localeCompare(releaseOf(a)!.date ?? '')).slice(0, 8);
+const recomps26 = games.filter((p) => p.method === 'static-recomp' && (p.started ?? '').startsWith('2026'));
+const aiRecomps26 = Math.round((recomps26.filter((p) => p.provenance === 'ai-assisted' || p.provenance === 'ai-generated').length / Math.max(1, recomps26.length)) * 100);
+const join = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
+
+const faq = [
+  { q: 'What counts as human-made here?', a: 'Recomp labels a project human-led when its authors say people wrote it, or when it started before AI coding agents existed (we check the repository history). The reason for each label is on the project page, and projects can ask us to correct it.' },
+  { q: 'How many human-made game decomps and recomps are there?', a: `${n(list.length)} as of ${asOf}: ${n(decomps)} decompilations, ${n(rebuilds)} engine rewrites, source ports and clean-room rebuilds, and ${n(recomps)} static recompilations. ${n(done)} of them are complete.` },
+  { q: 'Why are so few recomps on this list?', a: `Most static recompilations in the catalogue started in 2026, after AI coding agents became common, and ${aiRecomps26}% of that year's new recomps say they used them. Older human-made work is mostly decompilations, rewrites and source ports, which often take years.` },
+  { q: 'Does Recomp also list AI-assisted projects?', a: 'Yes. Recomp lists every project it has checked and labels how it was made, so you can choose for yourself. The recompiled and decompiled games lists show the label for every entry.' },
+];
+const schema = { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base title={`Human-made decomps and recomps (${year}): ${list.length} game projects`} description={`Every game decomp, recomp, rewrite and port Recomp labels human-led: ${list.length} projects made by people, by their own account or because they predate AI coding tools. Status, releases and sources, updated daily.`} schema={schema}>
+  <PageHead kicker="List" title="Human-made decomps and recomps" lede={`${n(list.length)} game projects labelled human-led: their authors say people wrote them, or they started before AI coding agents existed. As of ${asOf}, that is ${n(decomps)} decompilations, ${n(rebuilds)} rewrites, ports and clean-room rebuilds, and ${n(recomps)} static recompilations. The most-starred are ${join(top.slice(0, 4).map((p) => p.name))}.`}>
+    <p class="meta"><a href="/about/">How labels work</a> · <a href="/recompiled-games-list/">All recompiled games</a> · <a href="/decompiled-games-list/">All decompiled games</a> · <a href="/state-of-recomps-2026/">AI in the 2026 numbers</a></p>
+  </PageHead>
+  <section class="wrap"><div class="cols">
+    <section>
+      <h2>Most-starred</h2>
+      <ol>{top.map((p) => <li><a href={`/p/${p.slug}/`} data-track="related_click" data-item={`human-made:${p.slug}`}>{p.name}</a> <span class="meta">{METHOD_LABEL[p.method]} · {fmtNum(stars(p))} ★</span></li>)}</ol>
+    </section>
+    {recent.length > 0 && (
+      <section>
+        <h2>Released in the last 30 days</h2>
+        <ol>{recent.map((p) => { const r = releaseOf(p)!; return <li><a href={`/p/${p.slug}/`} data-track="related_click" data-item={`human-made:${p.slug}`}>{p.name}</a> <span class="meta">{r.version}{r.date ? ` · ${formatDate(r.date.slice(0, 10))}` : ''}</span></li>; })}</ol>
+      </section>
+    )}
+  </div>
+  <h2 class="all">All {list.length} human-made game projects by console</h2>
+  <ListTable list={list} /></section>
+  <section class="wrap section faq">{faq.map((f) => <><h2>{f.q}</h2><p>{f.a}</p></>)}</section>
+</Base>
+<style>
+  .cols { display: grid; gap: 1.5rem 3rem; margin-bottom: 1rem; }
+  @media (min-width: 860px) { .cols { grid-template-columns: 1fr 1fr; } }
+  .cols h2 { font-size: 1.15rem; margin: 0 0 0.6rem; border-top: 1px solid var(--ink); padding-top: 0.6rem; }
+  .cols ol { margin: 0; padding-left: 1.4rem; display: grid; gap: 0.3rem; }
+  .cols li a { font-weight: 600; }
+  .all { margin: 2rem 0 0.8rem; }
+  .faq { max-width: 75ch; }
+  .faq h2 { font-size: 1.15rem; margin: 1.4rem 0 0.3rem; }
+</style>
