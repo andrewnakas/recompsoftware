@@ -10,7 +10,7 @@ const pic = (slugs: string[] = []) => slugs.map((s) => all.find((p) => p.slug ==
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 ---
 <Base title="Decomp & recomp news" description="Releases, milestones and announcements from decompilation, recompilation and preservation projects, each linked to its source.">
-  <PageHead kicker="News" title="News" lede="Releases, milestones and announcements from across the scene, checked and linked to where they were announced." />
+  <PageHead kicker="News" title="News" lede="Releases, milestones and announcements from across the scene, checked and linked to where they were announced." ><p class="meta">The year in numbers: <a href="/state-of-recomps-2026/">State of Recomps 2026</a>.</p></PageHead>
   <section class="wrap">
     {items.length === 0 && <p>The first stories are on their way. Meanwhile see <a href="/history/">the history</a>.</p>}
     <ol class="news">

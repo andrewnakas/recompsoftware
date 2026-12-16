@@ -1,0 +1,34 @@
+---
+// Ranked horizontal bars in HTML/CSS, one series in --accent: label, bar (square at the baseline, 4px rounded end),
+// value. Rows can carry a note (e.g. a share) shown after the value. Hover/focus tooltip via title.
+interface Row { label: string; value: number; note?: string; href?: string }
+interface Props { rows: Row[]; caption: string; unit?: string }
+const { rows, caption, unit = 'projects' } = Astro.props;
+const max = Math.max(1, ...rows.map((r) => r.value));
+const n = (v: number) => v.toLocaleString('en-US');
+---
+<figure class="hb">
+  <ol>
+    {rows.map((r) => (
+      <li title={`${r.label}: ${n(r.value)} ${unit}${r.note ? ` (${r.note})` : ''}`}>
+        <span class="lb">{r.href ? <a href={r.href}>{r.label}</a> : r.label}</span>
+        <span class="track"><span class="bar" style={`width:${Math.max(0.6, (r.value / max) * 100)}%`}></span></span>
+        <span class="v">{n(r.value)}{r.note && <span class="nt"> {r.note}</span>}</span>
+      </li>
+    ))}
+  </ol>
+  <figcaption class="meta">{caption}</figcaption>
+</figure>
+<style>
+  .hb { margin: 1rem 0 2rem; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; }
+  li { display: grid; grid-template-columns: minmax(6.5rem, 11rem) minmax(0, 1fr) auto; align-items: center; gap: 0.7rem; font-size: 0.9rem; }
+  .lb { overflow-wrap: anywhere; }
+  .track { height: 0.85rem; border-left: 1px solid var(--line-strong); }
+  .bar { display: block; height: 100%; background: var(--accent); border-radius: 0 4px 4px 0; }
+  li:hover .bar { filter: brightness(1.12); }
+  .v { font: 600 0.8rem/1 var(--font-mono); font-variant-numeric: tabular-nums; text-align: right; min-width: 3ch; }
+  .nt { font-weight: 400; color: var(--ink-faint); }
+  figcaption { margin-top: 0.7rem; }
+  @media (max-width: 480px) { li { grid-template-columns: minmax(0, 1fr) auto; } .track { grid-column: 1 / -1; grid-row: 2; } }
+</style>

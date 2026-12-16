@@ -1,0 +1,110 @@
+---
+// Year-in-review data report. Every number is computed from the catalogue at build time (lib/report2026.ts), so the
+// page refreshes with the daily build; the year is fixed at 2026.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import VBars from '../components/VBars.astro';
+import HBars from '../components/HBars.astro';
+import { report, YEAR, KIND_LABEL, kindOf } from '../lib/report2026';
+import { platforms, statsFor, formatDate, fmtNum, PROVENANCE_LABEL, METHOD_LABEL } from '../lib/data';
+
+const r = report();
+const n = (v: number) => v.toLocaleString('en-US');
+const asOf = r.asOf ? formatDate(r.asOf) : 'today';
+const slugOf = new Map(platforms().map((p) => [p.name, p.slug]));
+const beat = r.born > r.prior6;
+const recompN = r.byKind.find((k) => k.k === 'recomp')!.n;
+const decompN = r.byKind.find((k) => k.k === 'decomp')!.n;
+const peakTotal = r.peak.recomp + r.peak.decomp + r.peak.other;
+const prov = (k: string) => r.provenance.find((p) => p.k === k)!.value;
+const title = `State of Recomps ${YEAR}: the year in game decomps and recomps, by the numbers`;
+const description = `${n(r.born)} game decompilation and recompilation projects started in ${YEAR}${beat ? `, more than in ${r.priorRange} combined` : ''}. Which consoles, how many say they used AI, what shipped and what was taken down. Data as of ${asOf}.`;
+const summary = `In ${YEAR}, people started ${n(r.born)} game decompilation, recompilation and rebuild projects that Recomp tracks${beat ? `: more than in the six years from ${r.priorRange} combined (${n(r.prior6)})` : ''}. Static recompilation drove the jump, with ${n(recompN)} new recomps against ${n(decompN)} new decomps, and ${r.peak.full} was the busiest month with ${n(peakTotal)} new projects. ${r.topRecompPlat ? `${r.topRecompPlat[0]} was the most-recompiled console (${n(r.topRecompPlat[1])} new recomps). ` : ''}${r.aiShare}% of the new projects say they were built with AI coding tools. ${n(r.shipped)} game projects shipped at least one release during the year.`;
+const schema = {
+  '@type': 'Article', headline: title, description, datePublished: '2026-12-16', dateModified: r.asOf ?? '2026-12-16',
+  author: { '@type': 'Organization', name: 'Recomp', url: 'https://recompsoftware.com/' }, about: ['Static recompilation', 'Video game decompilation', 'Game preservation'],
+};
+const kindName = (k: string) => k[0].toUpperCase() + k.slice(1);
+---
+<Base title={title} description={description} schema={schema} type="article">
+  <PageHead kicker={`Report · data as of ${asOf}`} title={`State of Recomps ${YEAR}`} lede={summary} />
+
+  <section class="wrap rp"><div class="in">
+    <dl class="tiles">
+      <div><dt>New game projects in {YEAR}</dt><dd>{n(r.born)}</dd></div>
+      <div><dt>Started in all of {r.priorRange}</dt><dd>{n(r.prior6)}</dd></div>
+      <div><dt>New in {YEAR} with a native PC release</dt><dd>{n(r.onPcNew)}</dd></div>
+      <div><dt>New in {YEAR} that say they used AI</dt><dd>{r.aiShare}%</dd></div>
+    </dl>
+
+    <h2>The boom</h2>
+    <p>Game projects started each year, by the date their code repository was created. {beat ? `${YEAR} alone beat the previous six years put together.` : ''}</p>
+    <VBars rows={r.years.map((y) => ({ label: y.label, v: y.value }))} series={[{ key: 'v', label: 'Projects started' }]} label={[r.years.length - 2, r.years.length - 1]}
+      caption={`Game decomps, recomps, rewrites, source ports and clean-room rebuilds that Recomp lists, by year started. Projects deleted or never made public are missing, so earlier years are undercounted.`} />
+
+    <h2>Month by month</h2>
+    <p>The surge came late in the year: {r.autumnShare}% of {YEAR}'s new projects started between September and December, led by recomps of {r.recompPlats.length === 3 ? `${r.recompPlats[0]}, ${r.recompPlats[1]} and ${r.recompPlats[2]}` : r.recompPlats.join(' and ')} games. {r.peak.full} alone saw {n(peakTotal)} new projects.</p>
+    <VBars rows={r.months} series={(['recomp', 'decomp', 'other'] as const).map((k) => ({ key: k, label: KIND_LABEL[k] }))} label={[r.months.indexOf(r.peak)]}
+      caption={`Game projects started in each month of ${YEAR}, by type. December counts the month so far (data as of ${asOf}).`} />
+
+    <h2>Which consoles</h2>
+    <p>The {n(r.born)} new projects by the platform the game first came out on.</p>
+    <HBars rows={r.platforms.map((p) => ({ label: p.label, value: p.value, href: slugOf.has(p.name) ? `/platforms/${slugOf.get(p.name)}/` : undefined }))} caption={`Top 10 original platforms of game projects started in ${YEAR}. "Windows" means PC games being decompiled or recompiled for other systems or for modern PCs.`} />
+
+    <h2>AI in the open</h2>
+    <p>{YEAR} was the year AI coding agents arrived in the scene. {r.aiShare}% of the new projects describe themselves as AI-assisted or AI-generated; among new static recomps the share is {r.recompAiShare}%. That split the community, and some established developers pushed back on low-effort AI ports they call "slopcomps" (see the stories below). Labels come from each project's own words (<a href="/about/">how we label</a>); "not stated" means the project doesn't say.</p>
+    <HBars rows={r.provenance.map((p) => ({ label: PROVENANCE_LABEL[p.k], value: p.value, note: `${Math.round((p.value / Math.max(1, r.born)) * 100)}%` }))} caption={`How the game projects started in ${YEAR} describe their use of AI.`} />
+
+    <h2>Most-starred new projects</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Project</th><th>Original</th><th>Type</th><th class="num">GitHub stars</th></tr></thead>
+      <tbody>{r.topNew.map((p) => <tr><td><a href={`/p/${p.slug}/`}>{p.name}</a></td><td>{p.originalPlatform}</td><td>{METHOD_LABEL[p.method]}</td><td class="num">{fmtNum(statsFor(p)?.stars ?? 0)}</td></tr>)}</tbody>
+    </table></div>
+
+    {r.grown.length > 0 && <>
+      <h2>Fastest-growing right now</h2>
+      <p>GitHub stars gained in the 30 days to {asOf}, for any game project, old or new.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Project</th><th>Original</th><th class="num">Stars gained</th></tr></thead>
+        <tbody>{r.grown.map((g) => <tr><td><a href={`/p/${g.p.slug}/`}>{g.p.name}</a></td><td>{g.p.originalPlatform}</td><td class="num">+{n(g.delta)}</td></tr>)}</tbody>
+      </table></div>
+    </>}
+
+    <h2>Shipping</h2>
+    <p>{n(r.shipped)} game projects published at least one release in {YEAR}, {n(r.shippedNew)} of them projects that only started this year. {n(r.onPcNew)} of this year's new projects already have a released build for Windows, Linux or macOS. See <a href="/recompiled-games-list/">the recompiled games list</a> and <a href="/this-week/">this week's releases</a>.</p>
+
+    {r.takedowns.length > 0 && <>
+      <h2>Takedowns and removals</h2>
+      <p>Publishers pushed back in the last months of the year with a run of copyright takedowns, and some projects vanished from GitHub without a public notice.</p>
+      <ul class="stories">{r.takedowns.map((s) => <li><time datetime={s.date}>{formatDate(s.date)}</time> <a href={s.source} rel="noopener">{s.title}</a></li>)}</ul>
+    </>}
+
+    <h2>The year's other stories</h2>
+    <ul class="stories">{r.stories.filter((s) => !r.takedowns.includes(s)).map((s) => <li><time datetime={s.date}>{s.date.length > 7 ? formatDate(s.date) : s.date}</time> <span class="k">{kindName(s.kind)}</span> <a href={s.source} rel="noopener">{s.title}</a></li>)}</ul>
+
+    <h2>How we counted</h2>
+    <ul class="method">
+      <li>Recomp lists {n(r.games)} game projects, each checked by hand. This report counts the {n(r.born)} whose code repository was created in {YEAR}.</li>
+      <li>"Recomps" are static recompilations; "decomps" are matching and non-matching decompilations; the rest are engine rewrites, source ports, clean-room rebuilds and similar.</li>
+      <li>AI labels are self-described. Stars and releases come from GitHub, refreshed daily. Earlier years are undercounted because deleted and private projects are missing.</li>
+      <li>Numbers update with every daily build. Cite as: Recomp, "State of Recomps {YEAR}", recompsoftware.com/state-of-recomps-{YEAR}/, data as of {asOf}.</li>
+    </ul>
+  </div></section>
+</Base>
+<style>
+  .rp { padding-bottom: 3rem; }
+  .rp .in { max-width: 52rem; }
+  .rp h2 { font-size: clamp(1.3rem, 2.4vw, 1.6rem); border-top: 1px solid var(--ink); padding-top: 0.6rem; margin: 2.4rem 0 0.6rem; }
+  .rp .in > p, .method { max-width: 70ch; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 0.8rem; margin: 0.5rem 0 1rem; }
+  .tiles div { border: 1px solid var(--line); border-radius: var(--radius); padding: 0.8rem 0.9rem; background: var(--bg-raised); }
+  .tiles dt { font-size: 0.8rem; color: var(--ink-soft); }
+  .tiles dd { margin: 0.25rem 0 0; font: 700 clamp(1.6rem, 4vw, 2.1rem)/1.1 var(--font-mono); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 0.45rem 0.7rem 0.45rem 0; border-bottom: 1px solid var(--line); }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .stories { list-style: none; padding: 0; margin: 0.6rem 0 0; display: grid; gap: 0.45rem; }
+  .stories time { font: 400 0.8rem/1 var(--font-mono); color: var(--ink-faint); margin-right: 0.3rem; }
+  .k { font: 600 0.68rem/1 var(--font-mono); text-transform: uppercase; color: var(--ink-soft); border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 0.1rem 0.3rem; margin-right: 0.2rem; }
+  .method li + li { margin-top: 0.35rem; }
+</style>

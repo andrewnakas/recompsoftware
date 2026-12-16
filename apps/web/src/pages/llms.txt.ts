@@ -12,6 +12,7 @@ export function GET() {
     '- [Project tracker](https://recompsoftware.com/progress/): searchable matched-code % for every decomp, with movers and milestones',
     '- [Platforms](https://recompsoftware.com/platforms/): full lists of decomps, recomps and PC ports per console',
     '- [Play in browser](https://recompsoftware.com/play/): builds that run in a web page',
+    '- [State of Recomps 2026](https://recompsoftware.com/state-of-recomps-2026/): year-in-review data on game decomps and recomps started in 2026: counts by year, month, console and type, self-described AI use, most-starred new projects, releases and takedowns (computed daily from the catalogue)',
     '- [GTA 6 on PC](https://recompsoftware.com/gta-6-pc/): official PC status of Grand Theft Auto VI, ways to play it on a PC today, PS5/Xbox emulation and recomp reality, and fake downloads to avoid (sourced, updated by hand)',
     '- [New releases (RSS)](https://recompsoftware.com/releases.xml)',
     '',

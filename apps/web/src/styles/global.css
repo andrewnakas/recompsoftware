@@ -14,6 +14,8 @@
   --line-strong: #9aa298;
   --accent: #0b7d5f;
   --accent-ink: #ffffff;
+  /* chart series (checked with the dataviz palette validator on --bg, light and dark) */
+  --viz-1: #2a78d6; --viz-2: #eb6834; --viz-3: #1baf7a;
   --link: #141413;
   --link-hover: #0b7d5f;
   --ok: #2c6e3f;
@@ -41,6 +43,7 @@
     --line-strong: #44524c;
     --accent: #3ee0a8;
     --accent-ink: #0d100f;
+    --viz-1: #3987e5; --viz-2: #d95926; --viz-3: #199e70;
     --link: #e3ebe6;
     --link-hover: #3ee0a8;
     --ok: #6cc28a;
@@ -60,6 +63,7 @@
   --line-strong: #44524c;
   --accent: #3ee0a8;
   --accent-ink: #0d100f;
+  --viz-1: #3987e5; --viz-2: #d95926; --viz-3: #199e70;
   --link: #e3ebe6;
   --link-hover: #3ee0a8;
   --ok: #6cc28a;
