@@ -51,6 +51,7 @@ const ago = (d: string) => { const n = Math.floor((Date.parse(statsDate() ?? d) 
     <section class="ticker" aria-label="Just shipped">
       <span class="tk-label">Just shipped</span>
       <a class="tk-since" href="/this-week/" data-track="since_click" hidden></a>
+      <a class="tk-since tk-follow" href="/following/" data-track="following_click" data-item="home" hidden></a>
       <div class="tk-viewport">
         <ul class="tk-track">
           {ticker.map((p) => (
@@ -129,6 +130,7 @@ const ago = (d: string) => { const n = Math.floor((Date.parse(statsDate() ?? d) 
   </section>
 </Base>
 <script>
+  import { readFollows, loadReleases, withNews } from '../lib/follows';
   // The ticker scrolls by half its width, so it needs a second copy of the list to loop seamlessly.
   // The copy is added here rather than in the HTML so the page source lists each release once.
   const track = document.querySelector<HTMLElement>('.tk-track');
@@ -140,6 +142,16 @@ const ago = (d: string) => { const n = Math.floor((Date.parse(statsDate() ?? d) 
       copy.querySelector('a')?.setAttribute('tabindex', '-1');
       track.append(copy);
     }
+  }
+  // Followers: how many followed projects have a release they haven't seen (lib/follows.ts; /follow.json is fetched only for them).
+  const fol = document.querySelector<HTMLAnchorElement>('.tk-follow');
+  const followed = readFollows();
+  if (fol && Object.keys(followed).length) {
+    loadReleases().then((rel) => {
+      if (!rel) return;
+      const n = withNews(followed, rel).length;
+      if (n > 0) { fol.textContent = `★ ${n} followed project${n === 1 ? '' : 's'} released`; fol.hidden = false; }
+    });
   }
   // Returning visitors: count releases since their last visit. The date stays in this browser only.
   const since = document.querySelector<HTMLAnchorElement>('.tk-since');

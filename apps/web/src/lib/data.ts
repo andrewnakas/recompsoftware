@@ -78,8 +78,12 @@ function liveStatus(p: Project): string {
 }
 export const bySlug = (slug: string) => projects().find((p) => p.slug === slug);
 
-export function stats(): Record<string, Stats> { return read('stats/latest.json', { repos: {} } as { repos: Record<string, Stats> }).repos; }
-export function statsDate(): string | null { return read<{ date?: string }>('stats/latest.json', {}).date ?? null; }
+// Read once per build: statsFor() runs tens of thousands of times (the home page sorts by heat()), and re-parsing
+// latest.json on every call made the home page alone take ~8.5 minutes in CI (2026-12-16).
+let latestCache: { date?: string; repos: Record<string, Stats> } | null = null;
+const latest = () => (latestCache ??= read('stats/latest.json', { repos: {} } as { date?: string; repos: Record<string, Stats> }));
+export function stats(): Record<string, Stats> { return latest().repos; }
+export function statsDate(): string | null { return latest().date ?? null; }
 /** Daily snapshots (data/stats/YYYY-MM-DD.json), oldest first: star series and growth before 7 days exist. */
 type Snap = Record<string, { stars: number }>;
 let snapCache: { date: string; repos: Snap }[] | null = null;
