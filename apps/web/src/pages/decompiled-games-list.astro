@@ -3,13 +3,22 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import ListTable from '../components/ListTable.astro';
 import ConsoleStrip from '../components/ConsoleStrip.astro';
+import ListGuide from '../components/ListGuide.astro';
 import { projects, statsDate } from '../lib/data';
+import { listGuide } from '../lib/listGuide';
 const list = projects().filter((p) => p.category === 'games' && p.method.includes('decomp'));
 const done = list.filter((p) => p.status === 'complete' || p.progress === 100).length;
 const year = new Date().getFullYear();
+const g = listGuide(list, 'decomp');
 ---
-<Base title={`Decompiled games list (${year}): every game decomp and its progress`} description={`${list.length} game decompilation projects with their matching progress, ${done} complete, plus the PC ports built on them. Updated daily.`}>
+<Base title={`Decompiled games list (${year}): every game decomp and its progress`} description={`${list.length} game decompilation projects with their matching progress, ${done} complete, plus the PC ports built on them. Updated daily.`} schema={g.schema}>
   <PageHead kicker="List" title="Every decompiled game" lede={`${list.length} decompilations of games, ${done} of them complete. A matching decomp rebuilds C source that compiles back to the exact original binary; ports like Ship of Harkinian are built on top. GitHub data as of ${statsDate() ?? 'the next refresh'}.`} />
-  <section class="wrap"><ListTable list={list} /></section>
+  <section class="wrap"><ListGuide g={g} kind="decomp" /><h2 class="all">All {list.length} decompiled games by console</h2><ListTable list={list} /></section>
   <section class="wrap section"><h2>Full lists by console</h2><p class="meta">Every decomp, recomp and port for each console, ranked by stars.</p><ConsoleStrip limit={18} /></section>
+  <section class="wrap section faq">{g.faq.map((f) => <><h2>{f.q}</h2><p>{f.a}</p></>)}</section>
 </Base>
+<style>
+  .faq { max-width: 75ch; }
+  .faq h2 { font-size: 1.15rem; margin: 1.4rem 0 0.3rem; }
+  .all { margin: 2rem 0 0.8rem; }
+</style>

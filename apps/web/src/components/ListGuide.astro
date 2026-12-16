@@ -1,0 +1,43 @@
+---
+// Top of the big list pages: a dated answer-first summary, two shortlists (play on PC now / finished decomps, and
+// releases in the last 30 days). The page renders the FAQ at the bottom from the same data (lib/listGuide.ts).
+import { formatDate } from '../lib/data';
+import { releaseOf, type listGuide } from '../lib/listGuide';
+interface Props { g: ReturnType<typeof listGuide>; kind: 'recomp' | 'decomp' }
+const { g, kind } = Astro.props;
+const left = kind === 'recomp' ? 'Out now on PC' : 'Finished decomps';
+const leftNote = kind === 'recomp' ? `${g.shortlistTotal} with a released Windows, Linux or macOS build; most-starred first` : `${g.shortlistTotal} complete; most-starred first`;
+---
+<div class="guide">
+  <p class="sum">{g.summary}</p>
+  <div class="cols">
+    {g.shortlist.length > 0 && (
+      <section>
+        <h2>{left}</h2>
+        <p class="meta">{leftNote}</p>
+        <ol>{g.shortlist.map((p) => { const r = releaseOf(p); return (
+          <li><a href={`/p/${p.slug}/`} data-track="related_click" data-item={`list-guide:${p.slug}`}>{p.name}</a> <span class="meta">{p.originalPlatform}{r ? ` · ${r.version}` : ''}</span></li>
+        ); })}</ol>
+      </section>
+    )}
+    {g.recent.length > 0 && (
+      <section>
+        <h2>Released in the last 30 days</h2>
+        <p class="meta">{g.recentTotal} project{g.recentTotal === 1 ? '' : 's'}; newest first · <a href="/releases.xml" data-track="feed_click" data-item="list-guide">RSS</a></p>
+        <ol>{g.recent.map((p) => { const r = releaseOf(p)!; return (
+          <li><a href={`/p/${p.slug}/`} data-track="related_click" data-item={`list-guide:${p.slug}`}>{p.name}</a> <span class="meta">{r.version}{r.date ? ` · ${formatDate(r.date.slice(0, 10))}` : ''}</span></li>
+        ); })}</ol>
+      </section>
+    )}
+  </div>
+</div>
+<style>
+  .guide { margin: 0 0 2rem; }
+  .sum { max-width: 75ch; font-size: 1.02rem; line-height: 1.55; margin: 0 0 1.4rem; }
+  .cols { display: grid; gap: 1.5rem 3rem; }
+  @media (min-width: 860px) { .cols { grid-template-columns: 1fr 1fr; } }
+  h2 { font-size: 1.15rem; margin: 0 0 0.2rem; border-top: 1px solid var(--ink); padding-top: 0.6rem; }
+  .meta { margin: 0 0 0.6rem; }
+  ol { margin: 0; padding-left: 1.4rem; display: grid; gap: 0.3rem; }
+  li a { font-weight: 600; }
+</style>

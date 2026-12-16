@@ -221,3 +221,7 @@ Build the most comprehensive public decomp/recomp progress tracker (bytematch/de
   - Not a site-wide collapse like Google's. Remedies: hubs (win "recompiled games"), same-day pages for breaking projects, and a one-page home title/description CTR test.
 - Header: the nav already clips "News" at ~1440px on live. When the ★ link shows, the nav gap tightens so nothing more is clipped.
 - Next in the plan: hub upgrades on 2-3 hubs, the year-end "State of Recomps 2026" report, then email alerts (check sender pricing first).
+- 2026-12-16 later (branch growth/hubs-2026-12-16):
+  - /recompiled-games-list/ and /decompiled-games-list/ now open with a dated, answer-first summary (counts, biggest platforms, most-starred), then "Out now on PC" (recomps with a released Windows/Linux/macOS build) or "Finished decomps", then "Released in the last 30 days". A 5-question FAQ with FAQPage schema sits at the bottom. Everything is computed in lib/listGuide.ts + components/ListGuide.astro.
+  - Titles unchanged. The recomp list description now carries the PC-release count.
+  - Home page description test (one page): number-led ("2,821 ... new releases, native PC ports, and 81 you can play in your browser"), aimed at the Bing "recomp" CTR drop (7.6% -> 3.2% at position ~4). Judge it in BWT after 2-3 weeks.
