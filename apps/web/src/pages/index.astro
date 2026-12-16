@@ -23,7 +23,7 @@ const mosaic = [...all].filter((p) => mediaFor(p)?.thumb).sort((a, b) => heat(b)
 const ticker = all.filter((p) => releaseOf(p)?.date).sort((a, b) => releaseOf(b)!.date.localeCompare(releaseOf(a)!.date)).slice(0, 24);
 const ago = (d: string) => { const n = Math.floor((Date.parse(statsDate() ?? d) - Date.parse(d)) / 864e5); return n <= 0 ? 'today' : n === 1 ? '1 day ago' : n < 30 ? `${n} days ago` : formatDate(d.slice(0, 10)); };
 ---
-<Base title="Recomp">
+<Base title="Recomp" description={`${all.length.toLocaleString('en-US')} recompiled and decompiled games and apps, checked by hand and updated daily: new releases, native PC ports, and ${playCount} you can play in your browser.`}>
   <section class="hero wrap">
     <div class="htext">
       <p class="meta kicker">Decomp · Recomp · Clean-room · Preservation</p>
