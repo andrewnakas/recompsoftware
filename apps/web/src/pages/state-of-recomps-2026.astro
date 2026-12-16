@@ -52,7 +52,7 @@ const kindName = (k: string) => k[0].toUpperCase() + k.slice(1);
     <HBars rows={r.platforms.map((p) => ({ label: p.label, value: p.value, href: slugOf.has(p.name) ? `/platforms/${slugOf.get(p.name)}/` : undefined }))} caption={`Top 10 original platforms of game projects started in ${YEAR}. "Windows" means PC games being decompiled or recompiled for other systems or for modern PCs.`} />
 
     <h2>AI in the open</h2>
-    <p>{YEAR} was the year AI coding agents arrived in the scene. {r.aiShare}% of the new projects describe themselves as AI-assisted or AI-generated; among new static recomps the share is {r.recompAiShare}%. That split the community, and some established developers pushed back on low-effort AI ports they call "slopcomps" (see the stories below). Labels come from each project's own words (<a href="/about/">how we label</a>); "not stated" means the project doesn't say.</p>
+    <p>{YEAR} was the year AI coding agents arrived in the scene. {r.aiShare}% of the new projects describe themselves as AI-assisted or AI-generated; among new static recomps the share is {r.recompAiShare}%. That split the community, and some established developers pushed back on low-effort AI ports they call "slopcomps" (see the stories below). Labels come from each project's own words (<a href="/about/">how we label</a>); "not stated" means the project doesn't say. For work made by people, see the <a href="/human-made-decomps-and-recomps/">human-made list</a>.</p>
     <HBars rows={r.provenance.map((p) => ({ label: PROVENANCE_LABEL[p.k], value: p.value, note: `${Math.round((p.value / Math.max(1, r.born)) * 100)}%` }))} caption={`How the game projects started in ${YEAR} describe their use of AI.`} />
 
     <h2>Most-starred new projects</h2>

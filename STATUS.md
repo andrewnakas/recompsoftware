@@ -230,3 +230,12 @@ Build the most comprehensive public decomp/recomp progress tracker (bytematch/de
   - Sections: per-year and per-month charts (components/VBars.astro, HBars.astro: HTML/CSS bars, tooltips, data tables; series colours --viz-1..3 in global.css, checked with the dataviz palette validator); consoles; self-described AI use (62%); most-starred new projects; 30-day star gainers; shipping; takedowns and removals; the year's stories; method.
   - Linked from the footer (Learn), /news/, the sitemap and llms.txt. Article schema.
   - Outreach (press pitches, Reddit) is the owner's call. Nothing was posted.
+- 2026-12-16 later: **/human-made-decomps-and-recomps/** hub (growth plan C2).
+  - Lists every game project labelled human-led, excluding official source releases (514 as of 12-16).
+  - Includes most-starred, released-in-30-days and a FAQ with FAQPage schema. The label rule is stated up front.
+  - Why: the community started its own "human-made" lists in Oct 2026 to filter out AI ports.
+  - Linked from the footer, /about/, the 2026 report, the sitemap and llms.txt.
+- 2026-12-16 later: **about texts batch 6+7 (growth plan C4)**: openigi, savage-wind-recomp, openomsi, totk-recomp, nvforever, opensmash-ultimate, zelda64recomp, unleashed-recompiled, hookshot, las-recomp.
+  - Drafted by agents per .cache/seo/BRIEF.md, then reviewed and spot-checked against GitHub.
+  - Entries refreshed: releases; LAS Android/iOS; Savage Wind macOS; Unleashed provenance -> human-led (README "No AI Stance").
+  - **Measure ~01-05 in BWT** (Search Performance by page): clicks/CTR for these 10 vs Dec 2-15 (openigi 851 impressions/0 clicks, open omsi 568/0, savage wind 614/3, nv forever 429/1, totk recomp 561/3). If CTR rises, continue down the Bing impression list 10 at a time.
