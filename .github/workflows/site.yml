@@ -51,6 +51,9 @@ jobs:
           fi
       - run: npm run build
         working-directory: apps/web
+      - name: Save the live sitemap (IndexNow sends only pages that changed against it)
+        if: github.event_name != 'pull_request' && env.CF_TOKEN_SET == 'true'
+        run: mkdir -p .cache && (curl -sf https://recompsoftware.com/sitemap.xml -o .cache/prev-sitemap.xml || echo "could not fetch the live sitemap")
       - name: Deploy
         if: github.event_name != 'pull_request' && env.CF_TOKEN_SET == 'true'
         working-directory: apps/web
@@ -60,4 +63,4 @@ jobs:
         run: npx wrangler@4 deploy
       - name: Ping IndexNow
         if: github.event_name != 'pull_request' && env.CF_TOKEN_SET == 'true'
-        run: node scripts/indexnow.mjs || true
+        run: node scripts/indexnow.mjs --prev .cache/prev-sitemap.xml ${{ github.event.schedule == '23 5 * * *' && '--daily' || '' }} || true

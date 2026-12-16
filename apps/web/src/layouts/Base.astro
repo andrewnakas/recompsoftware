@@ -1,7 +1,7 @@
 ---
 import '../styles/fonts.css';
 import '../styles/global.css';
-import SupportNudge from '../components/SupportNudge.astro';
+import FollowNudge from '../components/FollowNudge.astro';
 
 interface Props {
   title: string;
@@ -80,6 +80,7 @@ const GA = import.meta.env.PUBLIC_GA_ID || 'G-VB7864XCBM';
         </nav>
         <div class="actions">
           <a class="store" href="/store/" data-track="store_cta" data-item="header" aria-label="Store" aria-current={path.startsWith('/store/') ? 'page' : undefined}><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M3 5.5h10l-.8 8.5H3.8z M5.5 5.5V4a2.5 2.5 0 0 1 5 0v1.5"/></svg><span>Store</span></a>
+          <a class="following" href="/following/" hidden data-track="following_click" data-item="header" aria-current={path.startsWith('/following/') ? 'page' : undefined} title="Projects you follow" aria-label="Following">★<span> Following</span></a>
           <a class="play" href="/play/" aria-current={path.startsWith('/play/') ? 'page' : undefined}>▶ Play</a>
                     <button class="theme" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
             <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 1.5v11a5.5 5.5 0 0 1 0-11z"/></svg>
@@ -117,7 +118,15 @@ const GA = import.meta.env.PUBLIC_GA_ID || 'G-VB7864XCBM';
         <p class="support-line">Recomp is free, ad-free and checked by hand. <a href="/store/" data-track="store_cta" data-item="footer">Support it with a tee or stickers →</a></p>
       </div>
     </footer>
-    <SupportNudge />
+    <FollowNudge />
+    <script>
+      // Header "★ Following" link: shown once this browser follows a project (lib/follows.ts).
+      import { readFollows } from '../lib/follows';
+      const fl = document.querySelector<HTMLElement>('.actions .following');
+      const show = () => { if (fl) fl.hidden = Object.keys(readFollows()).length === 0; };
+      document.addEventListener('follows-changed', show);
+      show();
+    </script>
     <script>
       document.querySelector('.theme')?.addEventListener('click', () => {
         const root = document.documentElement;
@@ -193,11 +202,17 @@ const GA = import.meta.env.PUBLIC_GA_ID || 'G-VB7864XCBM';
   .actions a:hover { color: var(--accent); }
   .actions .play { background: var(--accent); color: var(--accent-ink); padding: 0.3rem 0.75rem; border-radius: var(--radius); font-weight: 700; }
   .actions .play:hover { background: var(--ink); color: var(--bg); }
-  .actions .play, .actions .store { white-space: nowrap; }
+  .actions .play, .actions .store, .actions .following { white-space: nowrap; }
+  .actions .following { color: var(--accent); font-weight: 600; }
+  .actions .following[hidden] { display: none; }
+  @media (max-width: 1599px) { .actions .following span { display: none; } }
+  /* the ★ link takes ~30px: tighten the inline nav while it shows so the last item (History) is not clipped */
+  @media (min-width: 1080px) and (max-width: 1599px) { .bar:has(.following:not([hidden])) nav[aria-label='Main'] { gap: 0.75rem; } }
+  .actions .following:hover, .actions .following[aria-current='page'] { text-decoration: underline; }
   .actions .store { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--ink-soft); }
   .actions .store:hover, .actions .store[aria-current='page'] { color: var(--accent); }
   /* the inline nav is tightest at 1080-1279px and on small phones: icon only there */
-  @media (min-width: 1080px) and (max-width: 1159px), (max-width: 520px) { .actions .store span { display: none; } }
+  @media (min-width: 1080px) and (max-width: 1159px), (max-width: 520px) { .actions .store span, .actions .following span { display: none; } }
   @media (min-width: 1080px) and (max-width: 1279px) { .site-header .gsearch { flex: 0 1 180px; } .site-header nav[aria-label='Main'] { gap: 0.8rem; } .site-header .actions { gap: 0.8rem; } }
   .find { font-family: var(--font-mono); font-size: 0.85rem; }
   .gsearch { position: relative; flex: 1 1 200px; max-width: 340px; min-width: 0; }

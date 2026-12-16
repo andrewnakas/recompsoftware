@@ -1,0 +1,30 @@
+---
+// ☆ Follow / ★ Following toggle for one project. Followed projects show their new releases on the home page and /following/.
+// Stored in this browser only (lib/follows.ts). Opening the page of a followed project marks its current release as seen.
+// Event: follow_click { item: slug, value: 1 follow | 0 unfollow, source }.
+import type { Project } from '../lib/data';
+interface Props { p: Project; version: string | null; source?: string; small?: boolean }
+const { p, version, source = 'project', small = false } = Astro.props;
+---
+<button class={`btn follow${small ? ' small' : ''}`} type="button" aria-pressed="false" data-slug={p.slug} data-name={p.name} data-version={version ?? ''} data-source={source} title="Follow: see its new releases on the home page (saved in this browser, no sign-up)">
+  <span class="on">★ Following</span><span class="off">☆ Follow</span>
+</button>
+<script>
+  import { readFollows, setFollow, markSeen, track } from '../lib/follows';
+  const sync = () => {
+    const f = readFollows();
+    document.querySelectorAll<HTMLButtonElement>('button.follow[data-slug]').forEach((b) => b.setAttribute('aria-pressed', String(!!f[b.dataset.slug!])));
+  };
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button.follow[data-slug]');
+    if (!b) return;
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    if (!setFollow(b.dataset.slug!, b.dataset.name!, b.dataset.version || null, on)) { b.title = 'Your browser is blocking site storage, so following cannot be saved.'; return; }
+    track('follow_click', { item: b.dataset.slug, value: on ? 1 : 0, source: b.dataset.source });
+  });
+  document.addEventListener('follows-changed', sync);
+  sync();
+  // Seeing a followed project's page counts as seeing its latest release.
+  const own = document.querySelector<HTMLButtonElement>('button.follow[data-source="project"]');
+  if (own?.dataset.version) markSeen({ [own.dataset.slug!]: own.dataset.version });
+</script>
