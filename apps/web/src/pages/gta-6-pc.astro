@@ -103,7 +103,7 @@ const allSources = [...new Set([g.timeline, g.ways, g.efforts, g.fakes].flat().f
   </section>
 
   <section class="wrap section prose" id="why">
-    <h2>Why there's no GTA 6 recomp or emulator build yet</h2>
+    <h2>Why there's no GTA 6 recomp or playable emulator yet</h2>
     {g.why.map((w) => <><h3>{w.title}</h3><p>{w.body}</p></>)}
     <p>For how recomps work and how they differ from emulators, see <a href="/what-is-a-recomp/">What is a recomp?</a>.</p>
   </section>
@@ -111,7 +111,7 @@ const allSources = [...new Set([g.timeline, g.ways, g.efforts, g.fakes].flat().f
   <section class="wrap section" id="fakes">
     <div class="rule-head"><h2>Fake “GTA 6 PC” downloads and emulators</h2></div>
     <div class="callout warn-box">
-      <p>No PC build of GTA 6 exists outside Rockstar, and no emulator runs it. Any site, video or GitHub repo offering a GTA 6 PC download, a “PS5 emulator” for it, or a crack is a scam, and most of them carry malware. Recomp lists projects only after checking their code and releases by hand.</p>
+      <p>No official PC build of GTA 6 has been released, and no emulator can play it. Any site, video or GitHub repo offering a GTA 6 PC download, a “PS5 emulator” for it, or a crack is a scam, and most of them carry malware. Recomp lists projects only after checking their code and releases by hand.</p>
     </div>
     <ul class="fakes">
       {g.fakes.map((f) => <li><strong>{f.title}.</strong> {f.body}{srcs(f).map((u) => <> <a class="src" href={u} rel="noopener">{host(u)}</a></>)}</li>)}

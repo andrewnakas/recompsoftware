@@ -239,3 +239,10 @@ Build the most comprehensive public decomp/recomp progress tracker (bytematch/de
   - Drafted by agents per .cache/seo/BRIEF.md, then reviewed and spot-checked against GitHub.
   - Entries refreshed: releases; LAS Android/iOS; Savage Wind macOS; Unleashed provenance -> human-led (README "No AI Stance").
   - **Measure ~01-05 in BWT** (Search Performance by page): clicks/CTR for these 10 vs Dec 2-15 (openigi 851 impressions/0 clicks, open omsi 568/0, savage wind 614/3, nv forever 429/1, totk recomp 561/3). If CTR rises, continue down the Bing impression list 10 at a time.
+
+## 2026-12-24 update (issues, history, new projects)
+- 2,821 -> 2,907 entries: 86 added from 229 candidates (site issues #88-#109, GitHub search, sweep, outreach replies). Relisted: nightmare-creatures-2-recomp, lego-marvel-android.
+- 17 entries whose repositories vanished in December are now "archived"; status refresh of about 20 more; drig-race-driver provenance -> ai-assisted (#68).
+- history.json +10 events, news.json +9 items, gta6.json refreshed (24 December), GTA 6 page headline wording.
+- Borderline candidates and a follow-up check of older entries are with the owner; not listed here.
+- New vetting checks that caught things: *.pipelist / *_shaders.bin / shader_seed (translated game shaders), pkg_keys.py / keys.py (console keysets), Beautiful Katamari art in app/icon/app.ico (inherited by reNut forks), recomp-ui assets/consoles, commercial fonts in APKs, antivirus-exclusion lines.

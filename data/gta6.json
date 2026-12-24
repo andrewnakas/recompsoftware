@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "answer": "No. Grand Theft Auto VI came out on 19 November 2026 for PS5 and Xbox Series X|S only, and Rockstar has not announced a PC version or a date, although Take-Two's December takedown notices refer to a future \"commercial release\". The one legitimate way to play it on a PC screen is streaming from a PS5 or Xbox you own with Remote Play. No emulator runs it, and the fan \"PC ports\" in the news all run a leaked console build; Take-Two has had nearly 14,000 of their GitHub repositories removed.",
+  "updated": "2026-12-24",
+  "answer": "No. Grand Theft Auto VI came out on 19 November 2026 for PS5 and Xbox Series X|S only, and Rockstar has not announced a PC version or a date, although Take-Two's December takedown notices refer to a future \"commercial release\". The one legitimate way to play it on a PC screen is streaming from a PS5 or Xbox you own with Remote Play. No emulator can play it at a usable speed, and the fan \"PC ports\" in the news all run a leaked console build; Take-Two has had more than 19,000 of their GitHub repositories removed, and Vodka, one of the best known, shut down on 24 December.",
   "status": [
     {
       "label": "Console release",
@@ -24,12 +24,12 @@
     },
     {
       "label": "PS5 / Xbox emulators",
-      "value": "None run it",
+      "value": "None playable, test builds manage a few fps at best",
       "tone": "bad"
     },
     {
       "label": "Fan PC projects",
-      "value": "Leaked build, 10-50 fps claimed, ~14,000 repos DMCA'd",
+      "value": "Leaked build, 10-50 fps claimed, 19,000+ repos DMCA'd",
       "tone": "warn"
     }
   ],
@@ -65,9 +65,66 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-24",
+      "title": "Vodka is discontinued",
+      "body": "Two days after losing its GitHub repository, the developer of Vodka said the project was over and that they would no longer develop, maintain or distribute it. They gave no reason; players suspect a legal letter from Take-Two, but nobody has confirmed one. The last version, 0.9.2, had come out the day before from a server of its own.",
+      "sources": [
+        "https://beebom.com/gta-6-unofficial-vodka-pc-port-taken-down/",
+        "https://twistedvoxel.com/gta-vi-pc-vodka-project-discontinued/",
+        "https://www.notebookcheck.net/Unofficial-GTA-VI-PC-layer-Vodka-gets-a-0-9-2-launcher-with-mod-profiles-one-day-after-Take-Two-s-takedown.1487744.0.html"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Vodka and the multiplayer mods are taken off GitHub",
+      "body": "A Take-Two notice with eight letters named nine repositories: Vodka, its Radeon version, and seven repositories tied to unofficial GTA VI multiplayer projects, a new target. GitHub blocked a network of 2,441 repositories. The running total since November is above 19,400, forks included, according to Notebookcheck figures quoted by Tech Times. The notice now says the projects came before \"any official, authorized commercial release for the platform\", where the earlier ones said \"prior to Take-Two's commercial release\"; neither wording announces a PC version.",
+      "sources": [
+        "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+        "https://www.techtimes.com/articles/332923/20261223/github-pulls-unofficial-gta-6-pc-port-vodka-developers-move-own-server.htm",
+        "https://www.invenglobal.com/articles/30359/vodkas-unofficial-gta-vi-pc-port-disappears-from-github-after-take-two-dmca-notice"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "PS5 emulators reach GTA VI gameplay, far too slowly to play",
+      "body": "A SharpEmu user reported that a build they had modified shows the Rockstar intro and gets in-game at about 0.7 to 1.6 fps on an RTX 4060 Ti, while other users of the emulator still report crashes. In the AnyPS5 project, contributors using experimental branches had walked the character around in early December at about two seconds per frame on an RTX 4090. The tester who reported the fastest results stopped work on 22 December, putting their best at close to 6 fps. These are the testers' own figures, and nobody else has checked them.",
+      "sources": [
+        "https://github.com/sharpemu/sharpemu/issues/1254",
+        "https://github.com/boykopovar/AnyPS5/discussions/27523#discussioncomment-20203960",
+        "https://github.com/boykopovar/AnyPS5/discussions/27523#discussioncomment-20637368"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Fake Vodka sites, and another backdoor on GitHub",
+      "body": "Vodka's developer warned that copycat sites in search results were bundling malware with the launcher. Gridinsoft, which reported the warning, did not run the files and found no independent analysis of them. Five days earlier Bitdefender took apart Gta6Port.zip, offered through a GitHub page posing as GTA VI port research, and found a Windows backdoor that lets attackers run commands and install more malware.",
+      "sources": [
+        "https://blog.gridinsoft.com/fake-vodka-sites-gta-6/",
+        "https://www.bitdefender.com/en-us/blog/hotforsecurity/gta-vi-pc-port-github-malware"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Legal letters reported for two Whiplash developers",
+      "body": "Two developers left Project Whiplash, another layer for the leaked Xbox build, after reportedly receiving cease-and-desist letters from Take-Two. If confirmed, it would mean Take-Two is now contacting developers directly as well as GitHub. The report rests on posts by people around the project; the letters have not been published and Take-Two has not commented.",
+      "sources": [
+        "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html",
+        "https://gamerant.com/gta-6-pc-port-cease-and-desist-take-two/"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "LarpCity, ReVIctory and Darner removed",
+      "body": "After a gap of almost two weeks, GitHub published a Take-Two notice against nine more projects, among them LarpCity, ReVIctory, Darner, Foxhound and a Mac version of VIctory. Take-Two counted more than 1,600 forks of LarpCity, and its figures for all nine add up to about 3,200. It argued that they build on VIctory, which was removed on 1 December.",
+      "sources": [
+        "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
+        "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "title": "Leaked-build ports carry on under new names",
-      "body": "GitHub has published no new Take-Two notices since 3 December, and the leaked-build projects have regrouped under new names such as LarpCity, Vodka and ReVIctory, the last posted on GitHub. One porting community has moved to the Discord alternative Fluxer, where it has more than 100,000 members. Notebookcheck reported a Reddit user's claim to have finished the story on a mid-range PC (RTX 5060) at 25-40 fps with frame generation, using LarpCity and then Vodka; it has not been verified, and players still report stutter, frame drops and broken shadows.",
+      "body": "GitHub had published no new Take-Two notices since 3 December, and the leaked-build projects had regrouped under new names such as LarpCity, Vodka and ReVIctory. One porting community has moved to the Discord alternative Fluxer, where it has more than 100,000 members. Notebookcheck reported a Reddit user's claim to have finished the story on a mid-range PC (RTX 5060) at 25-40 fps with frame generation, using LarpCity and then Vodka; it has not been verified, and players still report stutter, frame drops and broken shadows.",
       "sources": [
         "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
         "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
@@ -284,10 +341,12 @@
       "name": "KytyPS5",
       "url": "https://github.com/KytyPS5/KytyPS5",
       "kind": "PS5 translation layer",
-      "status": "Does not run GTA VI",
-      "body": "A heavily reworked fork of the Kyty emulator. In September 2026 it ran the PS5 version of GTA V's prologue at 40-60 fps before crashing; community forks report Demon's Souls playable. Its name is being used for fake GTA VI downloads that carry malware.",
+      "status": "Not playable: GTA VI reaches menus, then crashes",
+      "body": "A heavily reworked fork of the Kyty emulator. In September 2026 it ran the PS5 version of GTA V's prologue at 40-60 fps before crashing; community forks report Demon's Souls playable. With GTA VI, users have reported the logo, the first menus and then a black screen or a crash, and the project's team closed several of those reports, saying the game cannot be legally dumped yet. Its name is being used for fake GTA VI downloads that carry malware.",
       "sources": [
         "https://www.notebookcheck.net/PS5-emulator-can-now-run-the-console-version-of-GTA-V-at-up-to-60-FPS-on-PC.1391217.0.html",
+        "https://github.com/KytyPS5/KytyPS5/issues/2601",
+        "https://github.com/KytyPS5/KytyPS5/issues/2647",
         "https://flare.io/learn/resources/blog/fake-gta-vi-cobalt-strike-github"
       ]
     },
@@ -295,18 +354,23 @@
       "name": "SharpEmu",
       "url": "https://github.com/sharpemu/sharpemu",
       "kind": "PS5 emulator",
-      "status": "Does not run GTA VI",
-      "body": "Experimental PS5 emulator written in C#; its tested list covers first-party games such as Demon's Souls and Astro Bot.",
-      "source": "https://www.dsogaming.com/videotrailer-news/ps5-emulator-sharpemu-can-run-demons-souls-remake-all-the-way-to-character-creation/"
+      "status": "Not playable: about 1 fps in one user report",
+      "body": "Experimental PS5 emulator written in C#; its tested list covers first-party games such as Demon's Souls and Astro Bot. On 21 December a user reported GTA VI getting in-game at 0.7 to 1.6 fps with a build they had modified; others reported crashes with version 0.0.10, released the day before. The project itself does not claim GTA VI support.",
+      "sources": [
+        "https://www.dsogaming.com/videotrailer-news/ps5-emulator-sharpemu-can-run-demons-souls-remake-all-the-way-to-character-creation/",
+        "https://github.com/sharpemu/sharpemu/issues/1254",
+        "https://github.com/sharpemu/sharpemu/issues/1257"
+      ]
     },
     {
       "name": "AnyPS5",
       "url": "https://github.com/boykopovar/AnyPS5",
       "kind": "PS5 relinker",
-      "status": "Does not run GTA VI",
-      "body": "Rewrites a PS5 program into a native Windows or Linux one with reimplemented system libraries. Its own contributors say a working GTA VI path is years away. GitHub's official account praised it during launch week, then deleted the post.",
+      "status": "Not playable: seconds per frame in test branches",
+      "body": "Rewrites a PS5 program into a native Windows or Linux one with reimplemented system libraries. Contributors working on experimental branches reached the first scene where the player can move, at about two seconds per frame on an RTX 4090 in early December. The tester with the fastest reported result, close to 6 fps, stopped on 22 December and said playable speed would need changes the project does not allow. GitHub's official account praised it during launch week, then deleted the post.",
       "sources": [
-        "https://github.com/boykopovar/AnyPS5/discussions/1451",
+        "https://github.com/boykopovar/AnyPS5/discussions/27523#discussioncomment-20203960",
+        "https://github.com/boykopovar/AnyPS5/discussions/27523#discussioncomment-20637368",
         "https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it/"
       ]
     },
@@ -364,14 +428,36 @@
       ]
     },
     {
-      "name": "LarpCity, Vodka, ReVIctory",
-      "kind": "Newer builds for the leaked Xbox version",
-      "status": "Active, unverified",
-      "body": "Projects that carried the work on under new names after the takedowns. Vodka is said to run better than LarpCity on mid-range PCs, and ReVIctory was posted on GitHub. Like the projects before them they need the leaked game files, none has been independently tested, and none is named in the Take-Two notices GitHub has published so far.",
+      "name": "Vodka",
+      "kind": "Compatibility layer for the leaked Xbox build",
+      "status": "Removed by DMCA 22 Dec, discontinued 24 Dec",
+      "body": "The most talked-about build of December, run by a developer known as SKUZA and based on the LARP project. GitHub blocked it along with a network of 2,441 repositories. It moved to its own server, put out two more versions, then shut down. A YouTube channel, BenchTests4K, measured version 0.9.1 at an average of 33 fps at 4K with DLSS on an RTX 5080, and the developer claimed 42-46 fps on an RTX 3070. Sites still offering it are not the original project, and copycats were already reported to carry malware.",
       "sources": [
+        "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+        "https://www.notebookcheck.net/Unofficial-GTA-VI-PC-layer-Vodka-gets-a-0-9-2-launcher-with-mod-profiles-one-day-after-Take-Two-s-takedown.1487744.0.html",
+        "https://beebom.com/gta-6-unofficial-vodka-pc-port-taken-down/",
+        "https://blog.gridinsoft.com/fake-vodka-sites-gta-6/"
+      ]
+    },
+    {
+      "name": "LarpCity, ReVIctory, Darner",
+      "kind": "Offshoots of VIctory (leaked Xbox build)",
+      "status": "Removed by DMCA, 15 Dec",
+      "body": "Projects that carried the work on after the early December takedowns, until GitHub blocked them with Foxhound and five others. Take-Two says they are built on VIctory and need the leaked game files. A Reddit user claimed to have finished the story with LarpCity and then Vodka. Notebookcheck still mentioned a rival build, LARP More Better, on 24 December.",
+      "sources": [
+        "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
         "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
-        "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-        "https://github.com/github/dmca/tree/master/2026/12"
+        "https://www.notebookcheck.net/Unofficial-GTA-VI-PC-layer-Vodka-gets-a-0-9-2-launcher-with-mod-profiles-one-day-after-Take-Two-s-takedown.1487744.0.html"
+      ]
+    },
+    {
+      "name": "Whiplash",
+      "kind": "Compatibility layer for the leaked Xbox build",
+      "status": "Two developers left, December",
+      "body": "Two of its developers left after reportedly receiving cease-and-desist letters from Take-Two. Notebookcheck says the project had already been hit by the GitHub takedowns. The letters have not been published, and Take-Two has not commented.",
+      "sources": [
+        "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html",
+        "https://gamerant.com/gta-6-pc-port-cease-and-desist-take-two/"
       ]
     },
     {
@@ -401,12 +487,12 @@
       "body": "The PS5 and Xbox Series both use x86-64 AMD Zen 2 processors and RDNA 2 graphics. That is very different from the Xbox 360, whose PowerPC code projects like GTA V Recomp translate into C++ instruction by instruction. For GTA VI the processor code can mostly run as it is. What has to be rebuilt is the console's operating system libraries, its graphics interface and tens of thousands of GPU shaders, which must be translated to Direct3D 12 or Vulkan. That is why most of these projects describe themselves as compatibility layers, closer to Wine or Proton than to a classic recomp."
     },
     {
-      "title": "Every GTA VI PC project starts from a leaked build",
-      "body": "Each GTA VI project on PC so far runs files from the leaked Xbox Series build (1.0.2.1), not copies that players dumped from their own consoles. Take-Two's notice calls those files stolen and argues that \"bring your own files\" notes are misleading when the only source is a leak. A decrypted PS5 copy has also been reported on piracy sites, and Take-Two says PS5 builds were obtained too, but no PS5 emulator has been shown playing it."
+      "title": "Every GTA VI PC port starts from a leaked build",
+      "body": "Each GTA VI port project on PC so far runs files from the leaked Xbox Series build (1.0.2.1), not copies that players dumped from their own consoles. Take-Two's notice calls those files stolen and argues that \"bring your own files\" notes are misleading when the only source is a leak. A decrypted PS5 copy has also been reported on piracy sites, and Take-Two says PS5 builds were obtained too, and PS5 emulators have so far only crawled through its opening. Some of the people testing those emulators say they use a copy dumped from their own console, which we can't check."
     },
     {
       "title": "Take-Two is taking projects down quickly",
-      "body": "Between 18 November and 3 December 2026 Take-Two filed 26 GitHub notices: four against GTA V browser and mobile ports, 21 against GTA VI PC projects covering nearly 14,000 repositories (Leonida, VIctory, XCL and their forks), and one against a fan remake of an in-game arcade game. GitHub questioned the notices' anti-circumvention claims but accepted the copyright ones. Earlier it blocked re3 (April 2025) and the browser Vice City (December 2025). The notices cite Rockstar's ban on reverse engineering as well as copyright. GitHub had published no further Take-Two notice by mid-December, while successor projects carried on under new names."
+      "body": "Between 18 November and 22 December 2026 GitHub published 28 Take-Two notices: four against GTA V browser and mobile ports, 23 against GTA VI PC projects covering more than 19,000 repositories (Leonida, VIctory, XCL, LarpCity, Vodka and their forks), and one against a fan remake of an in-game arcade game. GitHub questioned the notices' anti-circumvention claims but accepted the copyright ones. Earlier it blocked re3 (April 2025) and the browser Vice City (December 2025). The notices cite Rockstar's ban on reverse engineering as well as copyright. The latest notice also goes after multiplayer mods for the leaked build, and two developers of another project, Whiplash, are reported to have received legal letters."
     },
     {
       "title": "Why Recomp reports on these projects but doesn't list them",
@@ -450,6 +536,19 @@
       "source": "https://www.windowscentral.com/gaming/pc-gaming/gta-6-windows-pc-recompilation-explained"
     },
     {
+      "title": "Copycat Vodka sites",
+      "body": "Sites imitating the Vodka project turned up in search results with malware bundled into the launcher, its developer warned on 20 December 2026. A copycat page can link to the real project while its download button serves another file. Gridinsoft did not run the files, so what they do is unconfirmed. Vodka has since shut down, so treat any site still offering it as suspect.",
+      "sources": [
+        "https://blog.gridinsoft.com/fake-vodka-sites-gta-6/",
+        "https://beebom.com/gta-6-unofficial-vodka-pc-port-taken-down/"
+      ]
+    },
+    {
+      "title": "\"Gta6Port.zip\"",
+      "body": "A GitHub page posing as research into a GTA VI port, with no code in it, sent visitors to a site offering a 4.1 MB password-protected zip. The program inside poses as a Notepad++ updater and installs a Windows backdoor (Bitdefender, 15 December 2026).",
+      "source": "https://www.bitdefender.com/en-us/blog/hotforsecurity/gta-vi-pc-port-github-malware"
+    },
+    {
       "title": "Fake installers, ports and emulator builds, three campaigns",
       "body": "GitHub repositories offering a GTA VI \"PC installer\", \"PC port\" or PS5 emulator build, two of them posing as KytyPS5, delivered a password stealer hidden behind a signed copy of gVim, a backdoor that first turns off parts of Microsoft Defender, and the REVSTEALER stealer, which takes browser logins, crypto wallets and password manager files (Huntress, 10 December 2026).",
       "source": "https://www.huntress.com/blog/gta-vi-malware"
@@ -472,13 +571,15 @@
   ],
   "rumours": [
     "A PC release in the first quarter of 2027 (GamesBeat, citing four anonymous sources, 13 October 2026, updated 18 November). Rockstar has not confirmed it.",
+    "A PC launch around March 2027, based on a PS5 controller. A former GamesRadar editor said his sources expect Sony to market the DualSense to PC players in February or March 2027; the link to GTA VI is a podcast's guess, and the sources did not mention the game (Vice, 20 December 2026).",
+    "New Steam test entries tied to Rockstar North point to a PC version. They showed up on SteamDB in early December; some are linked to GTA IV and GTA V, others are blank, and nothing in them names GTA VI (Notebookcheck, 9 December 2026).",
     "That Take-Two has confirmed a PC version. Its December takedown notices say fans were building a PC version \"prior to Take-Two's commercial release\", which outlets such as GamesRadar read as an acknowledgement; neither Take-Two nor Rockstar has announced one or commented.",
-    "KytyPS5 or another PS5 emulator \"already boots\" GTA VI. A short clip said to show a GTA VI cutscene in KytyPS5 circulated in early December, with no gameplay or frame rate, and it has not been verified.",
-    "Fan builds running at 20-50 fps. These figures come from READMEs, Reddit posts and videos on single PCs, mostly high-end ones, often with ray tracing off or frame generation on; none has been independently benchmarked.",
+    "A PS5 emulator already plays GTA VI. Testers of SharpEmu and AnyPS5 report getting into the game at anything from a frame every few seconds to about 6 fps, which is not playable and has not been independently checked. A clip said to show a cutscene in KytyPS5, from early December, is also unverified.",
+    "Fan builds running at 20-50 fps. Most of these figures come from READMEs, Reddit posts and videos on single PCs, often with ray tracing off or frame generation on. One YouTube channel measured an average of 33 fps for Vodka 0.9.1 at 4K with DLSS on an RTX 5080; we have not found a test by an established hardware lab.",
     "A player has finished the whole story on a PC fan build. A Reddit user said so in December, using the LarpCity and Vodka builds, and Notebookcheck reported it; nobody has verified it, and it relies on the leaked build.",
     "A FiveM-style multiplayer platform for GTA VI. Neither Rockstar nor Cfx.re has announced one.",
     "Rockstar removed Leonida's Discord server. Claimed by people involved; Rockstar has not commented.",
-    "Working multiplayer in a fan build. A developer showed two players with voice chat at 25-30 fps in videos of a private fork; nothing has been released or verified.",
+    "Working multiplayer in a fan build. A developer showed two players with voice chat at 25-30 fps in videos of a private fork. Several multiplayer projects then appeared on GitHub and were removed by Take-Two's 22 December notice; we found no independent confirmation that any of them worked.",
     "The founder of Leonida Legacy was arrested. Only the project's own admins say so; the founder said the dispute was about a claimed exploit of an AI service and had nothing to do with Rockstar. Neither the police nor the company involved has confirmed it."
   ],
   "faq": [
@@ -496,11 +597,11 @@
     },
     {
       "q": "Is there a GTA 6 emulator for PC?",
-      "a": "No. PS5 emulators such as KytyPS5, SharpEmu and AnyPS5 run some other PS5 games but none boots GTA VI, and shadPS4 is a PS4 emulator. Any \"GTA 6 PS5 emulator\" download is fake, and fake KytyPS5 builds on GitHub have been caught installing malware."
+      "a": "Not one that can play it. Testers of the PS5 emulators SharpEmu and AnyPS5 report getting into GTA VI, but at anything from a frame every few seconds to about 6 fps, and KytyPS5 users report menus followed by crashes. shadPS4 is a PS4 emulator. Any download that promises a playable \"GTA 6 PS5 emulator\" is fake, and fake KytyPS5 builds on GitHub have been caught installing malware."
     },
     {
       "q": "What are Leonida, VIctory and XCL?",
-      "a": "Open-source projects that tried to run the leaked Xbox Series build of GTA VI on Windows by reimplementing the console's system software and translating its graphics. Builds based on them claimed 10-50 fps on high-end PCs, unverified. They depend on stolen files, and between 24 November and 3 December Take-Two had all three and nearly 14,000 related repositories removed from GitHub. Successors such as LarpCity, Vodka and ReVIctory have carried on under new names since."
+      "a": "Open-source projects that tried to run the leaked Xbox Series build of GTA VI on Windows by reimplementing the console's system software and translating its graphics. Builds based on them claimed 10-50 fps on high-end PCs, unverified. They depend on stolen files, and between 24 November and 3 December Take-Two had all three and nearly 14,000 related repositories removed from GitHub. Successors met the same end: LarpCity and ReVIctory were removed on 15 December and Vodka on 22 December, and Vodka's developer ended the project two days later."
     },
     {
       "q": "Is the \"GTA 6 PC download\" real?",

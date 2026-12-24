@@ -2266,7 +2266,7 @@
     "originalPlatform": "Web",
     "originalYear": null,
     "method": "clean-room",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -2280,8 +2280,11 @@
       "michaelshimeles"
     ],
     "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-10-21"
+    },
     "targets": [
       "Windows",
       "Linux",
@@ -2299,7 +2302,7 @@
     "sources": [
       "https://github.com/michaelshimeles/sketch"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "open-pocket",

@@ -14812,7 +14812,7 @@
     "originalPlatform": "Nintendo 64",
     "originalYear": 2000,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -14826,8 +14826,11 @@
       "some-scurvy-dog"
     ],
     "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-09",
+    "latestRelease": {
+      "version": "v0.1.0-alpha.5",
+      "date": "2026-11-29"
+    },
     "targets": [
       "Windows"
     ],
@@ -14842,7 +14845,7 @@
     "sources": [
       "https://github.com/some-scurvy-dog/banjo-tooie-scurvy-dog-port"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "eosdecomp",
@@ -26052,7 +26055,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2000,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -26066,10 +26069,15 @@
       "sp00nznet"
     ],
     "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.1.4",
+      "date": "2026-11-21"
+    },
     "targets": [
-      "Windows"
+      "Windows",
+      "Linux",
+      "macOS"
     ],
     "needsOriginal": true,
     "playable": null,
@@ -26083,7 +26091,7 @@
     "sources": [
       "https://github.com/sp00nznet/redalert2-recomp"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "smt1dasm",
@@ -26093,7 +26101,7 @@
     "originalPlatform": "SNES",
     "originalYear": 1992,
     "method": "matching-decomp",
-    "status": "stalled",
+    "status": "wip",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -26122,7 +26130,7 @@
     "sources": [
       "https://github.com/spannerisms/smt1dasm"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "sdlpop",
@@ -27966,7 +27974,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2017,
     "method": "rewrite",
-    "status": "stalled",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -27998,7 +28006,7 @@
       "https://github.com/scemino/engge2",
       "https://github.com/scemino/engge2/releases"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "dxx-retro",
@@ -34509,7 +34517,7 @@
     "originalPlatform": "Apple II",
     "originalYear": 1981,
     "method": "rewrite",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -34523,9 +34531,14 @@
       "davemoore22"
     ],
     "started": "2021-06",
-    "firstRelease": null,
-    "latestRelease": null,
-    "targets": [],
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "Alpha.3",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows"
+    ],
     "needsOriginal": false,
     "playable": null,
     "summary": "Open-source remake and remaster of the classic Wizardry CRPG.",
@@ -34537,7 +34550,7 @@
     "sources": [
       "https://github.com/davemoore22/sorcery"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "openmc2",
@@ -38065,7 +38078,7 @@
     "originalPlatform": "ZX Spectrum",
     "originalYear": 1985,
     "method": "matching-decomp",
-    "status": "stalled",
+    "status": "wip",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -38093,7 +38106,7 @@
     "sources": [
       "https://github.com/pobtastic/wayoftheexplodingfist"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "ace-combat-3-recomp",
@@ -38148,7 +38161,7 @@
     "originalPlatform": "Xbox 360",
     "originalYear": 2008,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -38162,8 +38175,11 @@
       "sp00nznet"
     ],
     "started": "2026-02",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-10-21"
+    },
     "targets": [
       "Windows"
     ],
@@ -38178,7 +38194,7 @@
     "sources": [
       "https://github.com/sp00nznet/vig8"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "konami-viper-recomp",
@@ -38188,7 +38204,7 @@
     "originalPlatform": "Arcade",
     "originalYear": null,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -38202,9 +38218,16 @@
       "spita90"
     ],
     "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": null,
-    "targets": [],
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.24.10",
+      "date": "2026-12-16"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
     "needsOriginal": true,
     "playable": null,
     "summary": "Native ports of the Konami Viper arcade games Thrill Drive 2 and GTI Club 2, recompiling PowerPC code to C with a small runtime that reimplements the board hardware.",
@@ -38217,7 +38240,7 @@
     "sources": [
       "https://github.com/spita90/konami-viper-recomp"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "wiiparty-recomp",
@@ -41896,7 +41919,7 @@
     "originalPlatform": "MS-DOS",
     "originalYear": null,
     "method": "source-port",
-    "status": "stalled",
+    "status": "wip",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -41924,7 +41947,7 @@
     "sources": [
       "https://github.com/janisl/vavoom"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "sma2-disassembly",
@@ -44210,7 +44233,7 @@
     "originalPlatform": "Classic Mac OS",
     "originalYear": 1987,
     "method": "non-matching-decomp",
-    "status": "stalled",
+    "status": "wip",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -44238,7 +44261,7 @@
     "sources": [
       "https://github.com/r41n60w/bdc_disasm"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "sbmi-decomp",
@@ -45950,7 +45973,7 @@
     "originalPlatform": "Xbox 360",
     "originalYear": 2006,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -45964,14 +45987,17 @@
       "sp00nznet"
     ],
     "started": "2026-03",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-11-02"
+    },
     "targets": [
       "Windows"
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Static recompilation of the Xbox 360 Saints Row into a native x86-64 PC executable using XenonRecomp and the ReXGlue SDK; early 3D rendering works.",
+    "summary": "Static recompilation of the Xbox 360 Saints Row into a native x86-64 PC executable using XenonRecomp and the ReXGlue SDK. Version 0.1.0 boots through the menus and character creation into the city, where walking, the HUD and the map work.",
     "tags": [
       "xbox360",
       "saints-row",
@@ -45980,7 +46006,7 @@
     "sources": [
       "https://github.com/sp00nznet/saintsrow"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "dragon-age-origins-recomp",
@@ -48472,7 +48498,7 @@
     "originalPlatform": "Wii",
     "originalYear": 2009,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -48486,8 +48512,11 @@
       "tmcleroy"
     ],
     "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.1.0-beta.5",
+      "date": "2026-10-12"
+    },
     "targets": [
       "Windows",
       "Linux",
@@ -48504,7 +48533,7 @@
     "sources": [
       "https://github.com/tmcleroy/muscle-march-recomp"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "rac3-uya-decomp",
@@ -49352,7 +49381,7 @@
     "originalPlatform": "GameCube",
     "originalYear": 2004,
     "method": "matching-decomp",
-    "status": "stalled",
+    "status": "wip",
     "progress": null,
     "progressSource": null,
     "provenance": "human-led",
@@ -49380,7 +49409,7 @@
     "sources": [
       "https://github.com/seilc/incredibles"
     ],
-    "checked": "2026-10-17"
+    "checked": "2026-12-24"
   },
   {
     "slug": "chips-exe-disasm",
@@ -50144,7 +50173,7 @@
     "originalPlatform": "Xbox",
     "originalYear": 2005,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -50158,11 +50187,15 @@
       "gamboozino"
     ],
     "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v1.2.4",
+      "date": "2026-12-22"
+    },
     "targets": [
       "Windows",
-      "Linux"
+      "Linux",
+      "Android"
     ],
     "needsOriginal": true,
     "playable": null,
@@ -50175,7 +50208,7 @@
     "sources": [
       "https://github.com/gamboozino/ngbrecomp"
     ],
-    "checked": "2026-10-18",
+    "checked": "2026-12-24",
     "about": "Ninja Gaiden Black Recompiled is a PC port of the 2005 original Xbox game Ninja Gaiden Black, with native builds for Linux (as an AppImage, suited to the Steam Deck) and 64-bit Windows, plus an experimental Android version. It is a static recompilation rather than an emulator: the game's own code is translated ahead of time with a modified version of sp00nznet's xboxrecomp, and a dedicated Vulkan renderer takes over the game's Direct3D calls instead of emulating the Xbox GPU. Some parts, such as the GPU model and the audio voice processor, are adapted from xemu.\n\nYou need your own copy of the retail US release (title ID 5443000D), which the program checks for. On first start it asks for your disc image or extracted game folder and installs the game, about 6 GB. A GPU with Vulkan 1.3 support is required; Android needs version 10 or newer and has only been tested on a Pixel 9a. A macOS build exists as an unsupported community contribution.\n\nThe project says the game plays at a steady 60 fps on modest hardware and adds render resolutions up to 10x, widescreen and ultrawide with the HUD moved to the corners, keyboard and mouse with rebindable controls, mods loaded from a folder, skippable cutscenes and 5.1 surround. Releases have come rapidly since v0.9.0 in mid-October 2026; the latest, v0.9.63 from 13 November 2026, adds a HUD aspect option and fixes cave-wall specks at higher resolutions and rebound buttons misfiring after message boxes. Known issues include a faint line on the pause-menu dagger at higher resolutions, and the Windows build has mostly been tested under Proton and a virtual machine.\n\nThe site's other Ninja Gaiden entries, Ninja Gaiden II Recompiled, openNG2 and IzunaRecomp, cover the Xbox 360 sequel rather than this game.",
     "aboutChecked": "2026-11-13"
   },
@@ -51842,7 +51875,7 @@
     "originalPlatform": "PlayStation 3",
     "originalYear": 2013,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -51856,15 +51889,20 @@
       "soyjxck"
     ],
     "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v0.8.12-alpha",
+      "date": "2026-12-23"
+    },
     "targets": [
       "Windows",
-      "macOS"
+      "macOS",
+      "Linux",
+      "Android"
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Native Windows and macOS port of Drakengard 3 built by statically recompiling its PowerPC and SPU code with the ps3recomp toolkit.",
+    "summary": "Native port of Drakengard 3 built by statically recompiling its PowerPC and SPU code with the ps3recomp toolkit; alpha builds are out for Windows, macOS, Linux and Android.",
     "tags": [
       "ps3",
       "ps3recomp",
@@ -51873,7 +51911,7 @@
     "sources": [
       "https://github.com/soyjxck/dod3-recomp"
     ],
-    "checked": "2026-10-19"
+    "checked": "2026-12-24"
   },
   {
     "slug": "eternal-darkness-recomp",
@@ -52425,7 +52463,7 @@
     "originalPlatform": "SNES",
     "originalYear": 1995,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -52439,8 +52477,11 @@
       "sergiomanzur"
     ],
     "started": "2026-09",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-09",
+    "latestRelease": {
+      "version": "v0.8.0-beta.4",
+      "date": "2026-12-15"
+    },
     "targets": [
       "Windows",
       "Linux",
@@ -52457,7 +52498,7 @@
     "sources": [
       "https://github.com/sergiomanzur/issd-native"
     ],
-    "checked": "2026-10-19"
+    "checked": "2026-12-24"
   },
   {
     "slug": "spider-man-3-recomp",
@@ -53076,7 +53117,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2004,
     "method": "matching-decomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -53100,7 +53141,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Modding SDK for the PC version of Thief: Deadly Shadows that fixes display problems, loads mods into an installed copy and adds Godot map editing, alongside a matching decompilation workbench.",
+    "summary": "Modding SDK for the PC version of Thief: Deadly Shadows that fixes display problems, loads mods into an installed copy and adds Godot map editing, alongside a matching decompilation workbench. The GitHub repository has been offline since about 18 December 2026.",
     "tags": [
       "thief",
       "modding",
@@ -53111,7 +53152,7 @@
       "https://github.com/Veradictus/Thief3-Decomp",
       "https://github.com/Veradictus/Thief3-Decomp/releases"
     ],
-    "checked": "2026-10-23"
+    "checked": "2026-12-24"
   },
   {
     "slug": "rugrats-scavenger-hunt-decomp",
@@ -55828,7 +55869,7 @@
     "originalPlatform": "PlayStation Portable",
     "originalYear": 2004,
     "method": "matching-decomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -55843,12 +55884,19 @@
       "Jeffrey Wilbur"
     ],
     "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": null,
-    "targets": [],
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.02",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Byte-exact decompilation of the PSP launch title Ridge Racer, with a per-function grader and a rebuilt boot executable identical to retail.",
+    "summary": "Byte-exact decompilation of the PSP launch title Ridge Racer, with a per-function grader and a rebuilt boot executable identical to retail. A native 64-bit port built on it, with races, menus, World Tours and replays, is put together from your own copy by a builder app.",
     "tags": [
       "psp",
       "ridge-racer",
@@ -55857,7 +55905,7 @@
     "sources": [
       "https://github.com/jeff-strutb/ridgeracerpsp"
     ],
-    "checked": "2026-10-23"
+    "checked": "2026-12-24"
   },
   {
     "slug": "stunt-race-fx-decomp",
@@ -60139,7 +60187,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2012,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -60153,8 +60201,11 @@
       "adrbn"
     ],
     "started": "2026-11",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.4.2",
+      "date": "2026-12-12"
+    },
     "targets": [
       "macOS"
     ],
@@ -60172,7 +60223,7 @@
       "https://github.com/adrbn/bo2-mac",
       "https://github.com/adrbn/bo2-mac/releases"
     ],
-    "checked": "2026-11-04"
+    "checked": "2026-12-24"
   },
   {
     "slug": "izunarecomp",
@@ -62212,7 +62263,7 @@
     "originalPlatform": "Linux",
     "originalYear": 2011,
     "method": "static-recomp",
-    "status": "wip",
+    "status": "released",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-generated",
@@ -62226,15 +62277,18 @@
       "kanapitsas"
     ],
     "started": "2026-10",
-    "firstRelease": null,
-    "latestRelease": null,
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v0.5.2",
+      "date": "2026-12-17"
+    },
     "targets": [
       "macOS",
       "iOS"
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Translates the Linux x86 binaries of Portal 2 into C and compiles them for ARM64, with a small runtime standing in for libc, SDL2, graphics and Steam. A setup script builds a Mac app (and optionally an iPhone app) from the player's Steam copy; no prebuilt releases.",
+    "summary": "Translates the Linux x86 binaries of Portal 2 into C and compiles them for ARM64, with a small runtime standing in for libc, SDL2, graphics and Steam. An installer builds a Mac app, and optionally an iPhone app, from the player's Steam copy; Half-Life 2 also runs.",
     "tags": [
       "linux",
       "source-engine",
@@ -62245,7 +62299,7 @@
     "sources": [
       "https://github.com/kanapitsas/source-recomp"
     ],
-    "checked": "2026-11-04"
+    "checked": "2026-12-24"
   },
   {
     "slug": "gow-ascension-pc",
@@ -64038,7 +64092,7 @@
     "originalPlatform": "PlayStation Portable",
     "originalYear": 2006,
     "method": "non-matching-decomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -64064,7 +64118,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Function-by-function C rewrite of the US PSP Street Fighter Alpha 3 MAX, grown out of the author's static recompilation: untranslated functions are still recompiled at build time and a parity test compares frames. Adds local three-player and widescreen, built from the player's ISO. Renamed a3mx and moved to a new repository in November 2026.",
+    "summary": "Function-by-function C rewrite of the US PSP Street Fighter Alpha 3 MAX, grown out of the author's static recompilation: untranslated functions are still recompiled at build time and a parity test compares frames. Adds local three-player and widescreen, built from the player's ISO. Renamed a3mx and moved to a new repository in November 2026. The GitHub repository has been offline since about 19 December 2026.",
     "tags": [
       "psp",
       "capcom",
@@ -64078,7 +64132,7 @@
       "https://github.com/theweathervane/a3mx",
       "https://github.com/theweathervane/a3mx/releases"
     ],
-    "checked": "2026-12-05"
+    "checked": "2026-12-24"
   },
   {
     "slug": "reuc-recomp",
@@ -66360,7 +66414,7 @@
     "originalPlatform": "PlayStation 4",
     "originalYear": 2015,
     "method": "emulation-hosted",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-generated",
@@ -66386,7 +66440,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Runs the PS4 game's x86-64 code on the PC with reimplemented system libraries and a Vulkan renderer taken from shadPS4, plus a full implementation of Koei Tecmo's KTSL2 audio so sound and music play. It needs a decrypted dump of the player's own copy (CUSA02859) and adds an intro skip and in-game display settings; it stays at 30 FPS.",
+    "summary": "Runs the PS4 game's x86-64 code on the PC with reimplemented system libraries and a Vulkan renderer taken from shadPS4, plus a full implementation of Koei Tecmo's KTSL2 audio so sound and music play. It needs a decrypted dump of the player's own copy (CUSA02859) and adds an intro skip and in-game display settings; it stays at 30 FPS. The GitHub repository has been offline since about 23 December 2026.",
     "tags": [
       "ps4",
       "koei-tecmo",
@@ -66397,7 +66451,7 @@
       "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp",
       "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp/releases"
     ],
-    "checked": "2026-11-11"
+    "checked": "2026-12-24"
   },
   {
     "slug": "ghwor-recomp",
@@ -67925,8 +67979,8 @@
     "progress": null,
     "progressSource": null,
     "progressOptOut": false,
-    "provenance": "ai-generated",
-    "provenanceNote": "README's Disclaimer calls it 100% AI-made (\"I didn't made this by hand at all\"); Contributing says it is written with AI coding agents (AGENTS.md). The maintainer asked for ai-assisted in issue #68; the label follows the README.",
+    "provenance": "ai-assisted",
+    "provenanceNote": "README Disclaimer: the maintainer decides what to build, directs the AI agents that write the code, and tests the builds (updated December 2026, issue #68).",
     "licence": "GPL-3.0",
     "repo": "https://github.com/PipeKnight/drig-race-driver",
     "website": null,
@@ -67963,7 +68017,7 @@
       "https://github.com/andrewnakas/recompsoftware/issues/59",
       "https://github.com/andrewnakas/recompsoftware/issues/68"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "overbright",
@@ -72260,7 +72314,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2014,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -72284,7 +72338,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android app that runs the 64-bit PC release of Watch_Dogs on ARM64 by translating its x86-64 code on the device with a Cranelift-based just-in-time recompiler, over the author's own Win64, Uplay and XAudio2 layer and Direct3D 11 through DXVK on Vulkan.",
+    "summary": "Android app that runs the 64-bit PC release of Watch_Dogs on ARM64 by translating its x86-64 code on the device with a Cranelift-based just-in-time recompiler, over the author's own Win64, Uplay and XAudio2 layer and Direct3D 11 through DXVK on Vulkan. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "watch-dogs",
@@ -72297,7 +72351,7 @@
       "https://github.com/zwaetschge/watch-dogs-android",
       "https://github.com/zwaetschge/watch-dogs-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "assassins-creed-revelations-android",
@@ -72307,7 +72361,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2011,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -72331,7 +72385,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the Steam PC release of Assassin's Creed: Revelations: the downloadable APK compiles ACRSP.exe and the Bink DLL from the player's copy on the device with a Cranelift JIT, and an optional Docker build translates them ahead of time with a patched pcrecomp.",
+    "summary": "Android port of the Steam PC release of Assassin's Creed: Revelations: the downloadable APK compiles ACRSP.exe and the Bink DLL from the player's copy on the device with a Cranelift JIT, and an optional Docker build translates them ahead of time with a patched pcrecomp. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "assassins-creed",
@@ -72345,7 +72399,7 @@
       "https://github.com/zwaetschge/assassins-creed-revelations-android",
       "https://github.com/zwaetschge/assassins-creed-revelations-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "assassins-creed-brotherhood-android",
@@ -72355,7 +72409,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2011,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -72379,7 +72433,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the Steam PC release of Assassin's Creed: Brotherhood, either as an APK that compiles ACBSP.exe on the device with a Cranelift JIT or as a self-built APK in which a patched pcrecomp has translated the whole executable to C from the player's copy.",
+    "summary": "Android port of the Steam PC release of Assassin's Creed: Brotherhood, either as an APK that compiles ACBSP.exe on the device with a Cranelift JIT or as a self-built APK in which a patched pcrecomp has translated the whole executable to C from the player's copy. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "assassins-creed",
@@ -72393,7 +72447,7 @@
       "https://github.com/zwaetschge/assassins-creed-brotherhood-android",
       "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "re3-recomp-retrowave64",
@@ -74698,7 +74752,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2010,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -74722,7 +74776,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the Steam PC release of Assassin's Creed II: the released APK compiles AssassinsCreedIIGame.exe and the Bink DLL from the player's copy on the device with a Cranelift JIT, and a Docker build can instead translate them ahead of time to C with a patched pcrecomp.",
+    "summary": "Android port of the Steam PC release of Assassin's Creed II: the released APK compiles AssassinsCreedIIGame.exe and the Bink DLL from the player's copy on the device with a Cranelift JIT, and a Docker build can instead translate them ahead of time to C with a patched pcrecomp. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "assassins-creed",
@@ -74736,7 +74790,7 @@
       "https://github.com/zwaetschge/assassins-creed-2-android",
       "https://github.com/zwaetschge/assassins-creed-2-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "far-cry-2-android",
@@ -74746,7 +74800,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2008,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -74770,7 +74824,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the PC Fortune's Edition of Far Cry 2 (v1.03): the released APK compiles FarCry2.exe, Dunia.dll and two helper DLLs from the player's install on the device with a Cranelift JIT, while a self-built APK can carry them precompiled ahead of time.",
+    "summary": "Android port of the PC Fortune's Edition of Far Cry 2 (v1.03): the released APK compiles FarCry2.exe, Dunia.dll and two helper DLLs from the player's install on the device with a Cranelift JIT, while a self-built APK can carry them precompiled ahead of time. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "far-cry",
@@ -74783,7 +74837,7 @@
       "https://github.com/zwaetschge/far-cry-2-android",
       "https://github.com/zwaetschge/far-cry-2-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "project-blacklist-360",
@@ -74883,7 +74937,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2008,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -74907,7 +74961,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the GOG PC release of Assassin's Creed: Director's Cut (1.02, DX9 executable): the downloadable APK compiles the game executable and binkw32.dll from the player's copy on the device with a Cranelift JIT, and an optional Docker build lifts all 151,315 functions ahead of time with a patched pcrecomp.",
+    "summary": "Android port of the GOG PC release of Assassin's Creed: Director's Cut (1.02, DX9 executable): the downloadable APK compiles the game executable and binkw32.dll from the player's copy on the device with a Cranelift JIT, and an optional Docker build lifts all 151,315 functions ahead of time with a patched pcrecomp. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "assassins-creed",
@@ -74921,7 +74975,7 @@
       "https://github.com/zwaetschge/assassins-creed-android",
       "https://github.com/zwaetschge/assassins-creed-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "baldurs-gate-3-android",
@@ -74931,7 +74985,7 @@
     "originalPlatform": "Linux",
     "originalYear": 2023,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -74955,7 +75009,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android app that runs the native Linux (Steam Deck) build of Baldur's Gate 3 from the player's own install: its ELF loader and glibc, SDL2, PulseAudio and ALSA bridges host the bg3 executable and its libraries, whose x86-64 code is compiled on the device by an ARM64 dynarec with a Cranelift fallback, or ahead of time on a PC from the player's copy.",
+    "summary": "Android app that runs the native Linux (Steam Deck) build of Baldur's Gate 3 from the player's own install: its ELF loader and glibc, SDL2, PulseAudio and ALSA bridges host the bg3 executable and its libraries, whose x86-64 code is compiled on the device by an ARM64 dynarec with a Cranelift fallback, or ahead of time on a PC from the player's copy. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "linux",
       "baldurs-gate",
@@ -74968,7 +75022,7 @@
       "https://github.com/zwaetschge/baldurs-gate-3-android",
       "https://github.com/zwaetschge/baldurs-gate-3-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "burnout-paradise-android",
@@ -74978,7 +75032,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2009,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -75002,7 +75056,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the Steam PC release of Burnout Paradise: The Ultimate Box (1.1.0.0): the released APK compiles the game's 32-bit code, including code it loads from its sound banks, on the device with a Cranelift JIT and its HLSL shaders with vkd3d-shader, while a Docker build can lift the executable ahead of time with a patched pcrecomp.",
+    "summary": "Android port of the Steam PC release of Burnout Paradise: The Ultimate Box (1.1.0.0): the released APK compiles the game's 32-bit code, including code it loads from its sound banks, on the device with a Cranelift JIT and its HLSL shaders with vkd3d-shader, while a Docker build can lift the executable ahead of time with a patched pcrecomp. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "burnout",
@@ -75016,7 +75070,7 @@
       "https://github.com/zwaetschge/burnout-paradise-android",
       "https://github.com/zwaetschge/burnout-paradise-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "mewgenics-android",
@@ -75026,7 +75080,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2026,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -75050,7 +75104,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the Steam PC version of Mewgenics that runs Mewgenics.exe from the player's copy on a small Win64 runtime of its own, compiling its x86-64 code on the device with a Cranelift JIT, or ahead of time with pcrecomp in a self-built APK.",
+    "summary": "Android port of the Steam PC version of Mewgenics that runs Mewgenics.exe from the player's copy on a small Win64 runtime of its own, compiling its x86-64 code on the device with a Cranelift JIT, or ahead of time with pcrecomp in a self-built APK. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "mewgenics",
@@ -75063,7 +75117,7 @@
       "https://github.com/zwaetschge/mewgenics-android",
       "https://github.com/zwaetschge/mewgenics-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "the-forest-android",
@@ -75073,7 +75127,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2018,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -75097,7 +75151,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the PC version of The Forest (Unity 5.6, Win64): the released APK compiles TheForest.exe and its four native plugins from the player's copy on the device with a Cranelift JIT, next to Unity's Mono 4.8 rebuilt for ARM64 from its open-source code, Direct3D 11 through DXVK and a WASAPI-to-AAudio mixer.",
+    "summary": "Android port of the PC version of The Forest (Unity 5.6, Win64): the released APK compiles TheForest.exe and its four native plugins from the player's copy on the device with a Cranelift JIT, next to Unity's Mono 4.8 rebuilt for ARM64 from its open-source code, Direct3D 11 through DXVK and a WASAPI-to-AAudio mixer. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "the-forest",
@@ -75111,7 +75165,7 @@
       "https://github.com/zwaetschge/theforest-android",
       "https://github.com/zwaetschge/theforest-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "outlast-android",
@@ -75121,7 +75175,7 @@
     "originalPlatform": "Linux",
     "originalYear": 2013,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -75145,7 +75199,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android app that runs the Linux x86-64 edition of Outlast (Unreal Engine 3) from the player's copy: the released APK compiles OLGame.x86_64 on the device with a Cranelift-based JIT, and a self-build mode precompiles its functions on a PC into a personal APK.",
+    "summary": "Android app that runs the Linux x86-64 edition of Outlast (Unreal Engine 3) from the player's copy: the released APK compiles OLGame.x86_64 on the device with a Cranelift-based JIT, and a self-build mode precompiles its functions on a PC into a personal APK. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "linux",
       "outlast",
@@ -75158,7 +75212,7 @@
       "https://github.com/zwaetschge/outlast-android",
       "https://github.com/zwaetschge/outlast-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "far-cry-3-android",
@@ -75168,7 +75222,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2012,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -75192,7 +75246,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the DirectX 9 PC release of Far Cry 3 in which farcry3.exe, FC3.dll and the Bink and system-detection DLLs from the player's copy are compiled on the device by a Cranelift JIT, or ahead of time in a Docker build, over the author's own Win32, MSVC runtime, Uplay-save and XAudio2 replacements and Direct3D 9 through DXVK on Vulkan.",
+    "summary": "Android port of the DirectX 9 PC release of Far Cry 3 in which farcry3.exe, FC3.dll and the Bink and system-detection DLLs from the player's copy are compiled on the device by a Cranelift JIT, or ahead of time in a Docker build, over the author's own Win32, MSVC runtime, Uplay-save and XAudio2 replacements and Direct3D 9 through DXVK on Vulkan. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "far-cry",
@@ -75206,7 +75260,7 @@
       "https://github.com/zwaetschge/far-cry-3-android",
       "https://github.com/zwaetschge/far-cry-3-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "no-im-not-a-human-android",
@@ -75216,7 +75270,7 @@
     "originalPlatform": "Windows",
     "originalYear": 2025,
     "method": "static-recomp",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "ai-assisted",
@@ -75240,7 +75294,7 @@
     ],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Android port of the PC version of No, I'm not a Human (Unity 6, IL2CPP, Win64) that loads the game's executable and its UnityPlayer, GameAssembly and baselib DLLs from the player's copy and compiles their x86-64 code on the device with a Cranelift JIT, or ahead of time with pcrecomp in a self-built APK.",
+    "summary": "Android port of the PC version of No, I'm not a Human (Unity 6, IL2CPP, Win64) that loads the game's executable and its UnityPlayer, GameAssembly and baselib DLLs from the player's copy and compiles their x86-64 code on the device with a Cranelift JIT, or ahead of time with pcrecomp in a self-built APK. The GitHub repository has been offline since about 21 December 2026.",
     "tags": [
       "windows",
       "unity",
@@ -75253,7 +75307,7 @@
       "https://github.com/zwaetschge/no-im-not-a-human-android",
       "https://github.com/zwaetschge/no-im-not-a-human-android/releases"
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-24"
   },
   {
     "slug": "mh3u-native",
@@ -76890,5 +76944,3839 @@
       "https://github.com/i2kiselev/fm4-static-recomp/releases"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "glover-decomp",
+    "name": "Glover decompilation",
+    "category": "games",
+    "subject": "Glover",
+    "originalPlatform": "Nintendo 64",
+    "originalYear": 1998,
+    "method": "matching-decomp",
+    "status": "complete",
+    "progress": 97.17,
+    "progressSource": "https://github.com/0perand9/glover-decomp",
+    "provenance": "ai-generated",
+    "provenanceNote": "README: \"This project is entirely AI-generated\", written by Claude under the owner's direction.",
+    "licence": "CC0-1.0",
+    "repo": "https://github.com/0perand9/glover-decomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "0perand9"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Nintendo 64"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Matching decompilation of the US Nintendo 64 version of Glover that rebuilds a byte-identical ROM. About 97% of the code segment is C and the rest is original assembly or linker filler; assets and boot code are extracted from the player's own ROM at build time.",
+    "tags": [
+      "n64",
+      "glover",
+      "matching",
+      "platformer"
+    ],
+    "sources": [
+      "https://github.com/0perand9/glover-decomp"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "armgt",
+    "name": "armGT",
+    "category": "games",
+    "subject": "Gran Turismo 7",
+    "originalPlatform": "PlayStation 4",
+    "originalYear": 2022,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/0xbiel/armGT",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "0xbiel"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.3.16",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Experimental Apple Silicon port of the PS4 version of Gran Turismo 7 (1.71). A Mac launcher translates the player's own decrypted game files to arm64 ahead of time and draws through Metal using the shadGT renderer; full races have been completed in development builds, with late or dark objects while shaders compile.",
+    "tags": [
+      "ps4",
+      "gran-turismo",
+      "metal",
+      "apple-silicon",
+      "racing"
+    ],
+    "sources": [
+      "https://github.com/0xbiel/armGT",
+      "https://github.com/0xbiel/armGT/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "jet-set-radio-retuned",
+    "name": "Jet Set Radio Retuned",
+    "category": "games",
+    "subject": "Jet Set Radio",
+    "originalPlatform": "Dreamcast",
+    "originalYear": 2000,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on the 1.0.0 and 1.1.0 commits.",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/8bitplusUK/JetSetRadio-Retuned",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "8bitplusUK"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.1.0",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of the European Dreamcast release of Jet Set Radio, built on dreamcomp and dream-recomp. Its installer translates and compiles the game on the player's PC from their own GDI disc image, and it adds widescreen, up to 8x resolution, a right-stick camera and optional 60 fps interpolation.",
+    "tags": [
+      "dreamcast",
+      "jet-set-radio",
+      "sega",
+      "vulkan",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/8bitplusUK/JetSetRadio-Retuned",
+      "https://github.com/8bitplusUK/JetSetRadio-Retuned/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "ultimate-sky-odyssey-recomp",
+    "name": "Ultimate Sky Odyssey Recomp",
+    "category": "games",
+    "subject": "Sky Odyssey",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2000,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 95 of the latest 100 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "CorrieDivitt"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.4.0-beta",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Beta Windows port of the US PS2 flight game Sky Odyssey for flat screens and SteamVR, built on ps2-native-recomp with its own Vulkan renderer. The launcher compiles the game from the player's own disc and adds stereo cockpits, ultrawide, a longer draw distance and joystick support.",
+    "tags": [
+      "ps2",
+      "flight",
+      "vr",
+      "vulkan",
+      "ultrawide"
+    ],
+    "sources": [
+      "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
+      "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "project-spira",
+    "name": "Project Spira",
+    "category": "games",
+    "subject": "Final Fantasy X",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2001,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailer on the initial commit.",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Darmasus/Project-Spira",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Darmasus"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of the US PS2 version of Final Fantasy X, built on PS2Recomp with paraLLEl-GS for Vulkan graphics. A Python script generates and compiles everything from the player's own disc image; it adds 16:9, up to 4x resolution, frame interpolation and cutscene skipping, and the repo includes a map of the game's functions.",
+    "tags": [
+      "ps2",
+      "final-fantasy",
+      "square-enix",
+      "rpg",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/Darmasus/Project-Spira"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "nfs-undercover-mac",
+    "name": "Need for Speed: Undercover for Apple Silicon",
+    "category": "games",
+    "subject": "Need for Speed: Undercover",
+    "originalPlatform": "Windows",
+    "originalYear": 2008,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-generated",
+    "provenanceNote": "Developer calls it \"100% vibe-code\" in the catalogue submission; README credits Claude and every commit has a Claude trailer.",
+    "licence": "MIT",
+    "repo": "https://github.com/DayvuJoness/nfs-undercover-mac",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "DayvuJoness"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.2.3",
+      "date": "2026-12-07"
+    },
+    "targets": [
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Setup app for Apple Silicon Macs that translates the Steam version of Need for Speed: Undercover to C and compiles it locally with a Metal renderer, based on the NFS Carbon Mac port. The player supplies their own Steam install; settings-only community mods can be toggled in the in-game menu.",
+    "tags": [
+      "nfs",
+      "macos",
+      "apple-silicon",
+      "metal",
+      "racing"
+    ],
+    "sources": [
+      "https://github.com/DayvuJoness/nfs-undercover-mac",
+      "https://github.com/DayvuJoness/nfs-undercover-mac/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "ffpr-recomp",
+    "name": "FFPR Recomp",
+    "category": "games",
+    "subject": "Final Fantasy Pixel Remaster series (I to VI)",
+    "originalPlatform": "Windows",
+    "originalYear": 2021,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md in the repo and Claude Co-Authored-By trailers on all 8 commits (github.com/ElKiro1311/ffpr-recompiled/commits).",
+    "licence": "MIT",
+    "repo": "https://github.com/ElKiro1311/ffpr-recompiled",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "ElKiro1311"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "0.4.1-alpha",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Alpha Android app that runs the Steam versions of all six Final Fantasy Pixel Remasters by translating their x86-64 code to ARM64 on the device with Cranelift and drawing Direct3D 11 through DXVK on Vulkan. Players import their own PC game folders; it has been tested only on an AYN Thor, where the games reach 60 fps at 1080p.",
+    "tags": [
+      "windows",
+      "android",
+      "final-fantasy",
+      "unity",
+      "il2cpp",
+      "jit",
+      "dxvk",
+      "jrpg"
+    ],
+    "sources": [
+      "https://github.com/ElKiro1311/ffpr-recompiled",
+      "https://github.com/ElKiro1311/ffpr-recompiled/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "pes13-nx",
+    "name": "pes13-nx",
+    "category": "games",
+    "subject": "Pro Evolution Soccer 2013",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2012,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Erikssen04/pes13-nx",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Erikssen04",
+      "ChanseyIsTheBest",
+      "xamphy"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.2",
+      "date": "2026-12-16"
+    },
+    "targets": [
+      "Nintendo Switch"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Switch homebrew port of the Xbox 360 Pro Evolution Soccer 2013, recompiled with ReXGlue and drawn with a deko3d renderer derived from reNut. Releases are source only: a Docker-based builder makes the NRO from the player's own EU or USA copy, and the author reports 60 fps matches at stock clocks.",
+    "tags": [
+      "xbox360",
+      "switch",
+      "rexglue",
+      "deko3d",
+      "football",
+      "konami"
+    ],
+    "sources": [
+      "https://github.com/Erikssen04/pes13-nx",
+      "https://github.com/Erikssen04/pes13-nx/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "xenogears-decomp-etheraura",
+    "name": "Xenogears decompilation (Project Exodus)",
+    "category": "games",
+    "subject": "Xenogears",
+    "originalPlatform": "PlayStation",
+    "originalYear": 1998,
+    "method": "matching-decomp",
+    "status": "complete",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README, 'Original work': the C was written with AI assistance (Claude) from the retail program's machine code.",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/EtherAura/xenogears",
+    "website": "https://exodus.agartha.digital/",
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "EtherAura"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v2026.12.24.0",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "PlayStation"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Matching C decompilation of the US and Japanese releases of Xenogears from one shared source tree. The project reports that all 25 code modules of each release rebuild byte for byte from the player's own discs, with the routines it identifies as hand-written assembly kept as assembly; the same C feeds a separate native port, xenogears-pc.",
+    "tags": [
+      "ps1",
+      "psx",
+      "matching",
+      "jrpg",
+      "square"
+    ],
+    "sources": [
+      "https://github.com/EtherAura/xenogears",
+      "https://github.com/EtherAura/xenogears/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "tekken-5-native-recomp",
+    "name": "Tekken 5 Native Recomp",
+    "category": "games",
+    "subject": "Tekken 5",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2005,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 32 of 33 commits (github.com/Isaaki87/Tekken5NativeRecomp/commits).",
+    "licence": "Apache-2.0",
+    "repo": "https://github.com/Isaaki87/Tekken5NativeRecomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Isaaki87"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Technical preview of the PAL PlayStation 2 Tekken 5 (SCES-53202) recompiled to x86-64 for Windows with a patched PS2 Web Recomp runtime and the author's IronGS renderer on Vulkan, Direct3D 12 or 11. It reads all game data from the player's own disc image and adds 16:9, up to 8x internal resolution and rebindable controls; Devil Within and Arcade History do not run yet.",
+    "tags": [
+      "ps2",
+      "tekken",
+      "fighting",
+      "namco",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/Isaaki87/Tekken5NativeRecomp",
+      "https://github.com/Isaaki87/Tekken5NativeRecomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "project-boom-boom-boom-recompiled",
+    "name": "Project Boom Boom Boom Recompiled",
+    "category": "games",
+    "subject": "Sonic Boom: Rise of Lyric",
+    "originalPlatform": "Wii U",
+    "originalYear": 2014,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README credits ChatGPT Codex for adapting and debugging the port (github.com/Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled).",
+    "licence": "MPL-2.0",
+    "repo": "https://github.com/Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Kaito-Shirakumo"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-12-22"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Prototype Windows recompilation of Sonic Boom: Rise of Lyric, adapted from the ZeldaWWHDRecomp recompiler, Wii U runtime and Vulkan renderer. It shows the GamePad view in one window, maps the scanner to a controller button, and reads an extracted dump with update 1.1.0 merged in.",
+    "tags": [
+      "wii-u",
+      "sonic",
+      "sega",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled",
+      "https://github.com/Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "arabian-fight-recomp",
+    "name": "Arabian Fight static recompilation",
+    "category": "games",
+    "subject": "Arabian Fight",
+    "originalPlatform": "Arcade",
+    "originalYear": 1992,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "BSD-3-Clause",
+    "repo": "https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "LUCKYnWILD"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.1",
+      "date": "2026-12-20"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of Sega's System 32 beat 'em up that translates the V60 program of the player's own arabfgt.zip into C and builds it locally with Visual Studio. The whole game has been played through with one player; more players are untested.",
+    "tags": [
+      "arcade",
+      "sega",
+      "system-32",
+      "beat-em-up",
+      "v60"
+    ],
+    "sources": [
+      "https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation",
+      "https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "lucky-and-wild-reloaded-hd",
+    "name": "Lucky & Wild Reloaded HD",
+    "category": "games",
+    "subject": "Lucky & Wild",
+    "originalPlatform": "Arcade",
+    "originalYear": 1993,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "BSD-3-Clause",
+    "repo": "https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "LUCKYnWILD"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.1",
+      "date": "2026-12-20"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of Namco's System 2 driving shooter: the 68000 program is translated from the player's own ROM set into C and compiled on their PC. It scales up to 4K and supports mouse, Sinden lightgun, controller and racing wheel; the game has been completed in one-player mode.",
+    "tags": [
+      "arcade",
+      "namco",
+      "system-2",
+      "light-gun",
+      "68000"
+    ],
+    "sources": [
+      "https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD",
+      "https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "zangeki-no-reginleiv-reslashed",
+    "name": "Zangeki no Reginleiv: ReSlashed",
+    "category": "games",
+    "subject": "Zangeki no Reginleiv",
+    "originalPlatform": "Wii",
+    "originalYear": 2010,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "LUCKYnWILD"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.5.0",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of Sandlot's Japan-only Wii action game, built on wii-recomp from the player's own RZNJ01 disc image. It runs at up to 4K and 60 fps with gamepad, keyboard and mouse, or a real Wii Remote through a DolphinBar, and also accepts the English fan translation.",
+    "tags": [
+      "wii",
+      "sandlot",
+      "nintendo",
+      "action",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed",
+      "https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "galaxy-recomp",
+    "name": "Galaxy Recomp",
+    "category": "games",
+    "subject": "Super Mario Galaxy 2",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2025,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-generated",
+    "provenanceNote": "README states most of the code and documentation is written by AI coding agents (Claude Code).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Lucas-blip-png/smg2-pc-recomp",
+    "website": null,
+    "discord": "https://discord.gg/kCkDsqu37y",
+    "subreddit": null,
+    "team": [
+      "Lucas-blip-png"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.4",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of the Switch release of Super Mario Galaxy 2, built on DKB Recomp: the ARM64 code of update 1.3.1 becomes C and the game's Vulkan calls go to the PC's own driver. An installer builds it from the player's ExeFS and RomFS; it is playable into Sky Station Galaxy.",
+    "tags": [
+      "switch",
+      "mario",
+      "nintendo",
+      "platformer",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/Lucas-blip-png/smg2-pc-recomp",
+      "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "linda3-recomp",
+    "name": "Linda3 Recomp",
+    "category": "games",
+    "subject": "Linda Cubed Again",
+    "originalPlatform": "PlayStation",
+    "originalYear": 1997,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Commits carry AI co-author trailers (github.com/Mcm190/Linda3Recomp).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Mcm190/Linda3Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Mcm190"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.0",
+      "date": "2026-12-22"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "PC port of the PlayStation RPG Linda Cubed Again made with PSXRecomp, whose builder translates the game on the player's machine. It expects a disc image with version 0.95.9 of the English fan translation already applied.",
+    "tags": [
+      "ps1",
+      "psxrecomp",
+      "rpg",
+      "fan-translation"
+    ],
+    "sources": [
+      "https://github.com/Mcm190/Linda3Recomp",
+      "https://github.com/Mcm190/Linda3Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "project-justice-recomp",
+    "name": "Project Justice Recomp",
+    "category": "games",
+    "subject": "Project Justice",
+    "originalPlatform": "Dreamcast",
+    "originalYear": 2000,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "CLAUDE.md in the bundled dreamcomp folder; commits carry AI co-author trailers (github.com/Mcm190/ProjectJusticeRecomp).",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/Mcm190/ProjectJusticeRecomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Mcm190"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.1.0",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "PC port of Capcom's Dreamcast team fighter based on dreamcomp, built locally from the player's USA disc (T-1219N). It adds widescreen up to 32:9, up to 8x resolution, 120 fps and four-player support.",
+    "tags": [
+      "dreamcast",
+      "capcom",
+      "fighting",
+      "rival-schools"
+    ],
+    "sources": [
+      "https://github.com/Mcm190/ProjectJusticeRecomp",
+      "https://github.com/Mcm190/ProjectJusticeRecomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "superman-64-recompiled",
+    "name": "Superman 64 Recompiled",
+    "category": "games",
+    "subject": "Superman (Superman 64)",
+    "originalPlatform": "Nintendo 64",
+    "originalYear": 1999,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Commits carry AI co-author trailers (github.com/Mcm190/Superman64Unfortunately).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Mcm190/Superman64Unfortunately",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Mcm190"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.1.3",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "N64Recomp-based PC port of Titus's 1999 Superman game for Windows and Linux. The repository holds symbols, configuration and patches, and the player supplies the European ROM.",
+    "tags": [
+      "n64",
+      "n64recomp",
+      "superman",
+      "titus"
+    ],
+    "sources": [
+      "https://github.com/Mcm190/Superman64Unfortunately",
+      "https://github.com/Mcm190/Superman64Unfortunately/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "wild-arms-3-recomp",
+    "name": "Wild Arms 3 Recomp",
+    "category": "games",
+    "subject": "Wild Arms 3",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2002,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "36 of 38 commits carry AI co-author trailers (github.com/Mcm190/WildArms3Recomp).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Mcm190/WildArms3Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Mcm190"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.3",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "PC port of Wild Arms 3 built on ps2-native-recomp with PCSX2's graphics renderer. The game code, its overlays and the vector unit programs are translated on the player's PC from a USA disc image (SCUS-97203).",
+    "tags": [
+      "ps2",
+      "jrpg",
+      "wild-arms",
+      "sony"
+    ],
+    "sources": [
+      "https://github.com/Mcm190/WildArms3Recomp",
+      "https://github.com/Mcm190/WildArms3Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "miami-stories-recompiled",
+    "name": "Miami Stories Recompiled",
+    "category": "games",
+    "subject": "Grand Theft Auto: Vice City Stories",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2007,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md and CLAUDE.md in the repo root; the last 100 commits all carry AI co-author trailers (github.com/Minty1804/miami-stories-recompiled).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Minty1804/miami-stories-recompiled",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Minty1804"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.5.0",
+      "date": "2026-12-14"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Independent fork of VCS Recomp for the USA disc of Vice City Stories. It adds longer draw distances, a weapon and radio wheel, a PC-style control scheme, a mod loader, PCSX2 texture pack support and a Direct3D 12 renderer beside Direct3D 11 and Vulkan.",
+    "tags": [
+      "ps2",
+      "ps2recomp",
+      "gta",
+      "rockstar",
+      "open-world"
+    ],
+    "sources": [
+      "https://github.com/Minty1804/miami-stories-recompiled",
+      "https://github.com/Minty1804/miami-stories-recompiled/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "xrabbids",
+    "name": "XRabbids",
+    "category": "games",
+    "subject": "Mario + Rabbids Kingdom Battle",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2017,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/MobiusRJ/XRabbids",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "MobiusRJ"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.0",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of Mario + Rabbids Kingdom Battle 1.9.589692, based on TotK Recomp and its Vulkan renderer. A setup program builds it from the player's own game and update files, with optional DLC, the original 30 fps mode and an experimental 60 fps mode.",
+    "tags": [
+      "switch",
+      "mario",
+      "ubisoft",
+      "strategy",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/MobiusRJ/XRabbids",
+      "https://github.com/MobiusRJ/XRabbids/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "phantasy-star-nova-macos",
+    "name": "phantasy-star-nova-macOS-arm64",
+    "category": "games",
+    "subject": "Phantasy Star Nova",
+    "originalPlatform": "PlayStation Vita",
+    "originalYear": 2014,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/Myu-Unix/Myu-Unix-phantasy-star-nova-macOS-arm64",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Myu-Unix"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "source-only-preview-1",
+      "date": "2026-12-19"
+    },
+    "targets": [
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Research project that lifts Phantasy Star Nova's ARMv7 code to C and builds a native Apple silicon executable, using Vita3K's shader translator and Vulkan through MoltenVK. The game boots and plays in game with bugs; there are no binaries, only a build from the player's own 1.05 dump.",
+    "tags": [
+      "ps-vita",
+      "sega",
+      "phantasy-star",
+      "moltenvk",
+      "apple-silicon"
+    ],
+    "sources": [
+      "https://github.com/Myu-Unix/Myu-Unix-phantasy-star-nova-macOS-arm64",
+      "https://github.com/Myu-Unix/Myu-Unix-phantasy-star-nova-macOS-arm64/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "the-godfather-recomp",
+    "name": "The Godfather Recomp",
+    "category": "games",
+    "subject": "The Godfather: The Game",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2006,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "none",
+    "repo": "https://github.com/Neo-Recomp/The-Godfather-Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Neo-Recomp"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.0-alpha.2",
+      "date": "2026-12-14"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Alpha Windows build kit for the USA Limited Edition of The Godfather (SLUS-21406), using a modified copy of ps2-native-recomp with fixes for the game's font textures. Includes an optional 60 fps patch and an experimental cutscene skip key.",
+    "tags": [
+      "ps2",
+      "ea",
+      "open-world",
+      "action"
+    ],
+    "sources": [
+      "https://github.com/Neo-Recomp/The-Godfather-Recomp",
+      "https://github.com/Neo-Recomp/The-Godfather-Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "totk-wiiu-recomp",
+    "name": "totk-wiiu-recomp",
+    "category": "games",
+    "subject": "The Legend of Zelda: Tears of the Kingdom",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2023,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Nikita56792/totk-wiiu-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Nikita56792"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Wii U"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Work-in-progress recompilation of Tears of the Kingdom 1.0.0 for the Wii U, combining recompiled hot code, a bytecode interpreter for the rest and hand-written replacements. The README reports about 5 fps in the opening area under the Cemu emulator, at 640x360.",
+    "tags": [
+      "switch",
+      "wii-u",
+      "zelda",
+      "nintendo",
+      "open-world"
+    ],
+    "sources": [
+      "https://github.com/Nikita56792/totk-wiiu-recomp",
+      "https://github.com/Nikita56792/totk-wiiu-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "ghost-recon-2-xbe-recomp",
+    "name": "Ghost Recon 2 and Summit Strike - XBE Recomp",
+    "category": "games",
+    "subject": "Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike",
+    "originalPlatform": "Xbox",
+    "originalYear": 2004,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on all 10 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/PepperBelly01/GR2-XBERecomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PepperBelly01"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.6",
+      "date": "2026-12-22"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the two original Xbox Ghost Recon 2 games behind one launcher, made with Xbox XBE Recomp and compiled on the player's PC from their own disc image at first start. It adds a Direct3D 12 renderer with ultrawide and higher frame rates, mouse and keyboard play, and wider split-screen views.",
+    "tags": [
+      "xbox",
+      "xbe-recomp",
+      "ubisoft",
+      "tactical-shooter",
+      "direct3d12"
+    ],
+    "sources": [
+      "https://github.com/PepperBelly01/GR2-XBERecomp",
+      "https://github.com/PepperBelly01/GR2-XBERecomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "rainbow-six-3-xbe-recomp",
+    "name": "Rainbow Six 3 and Black Arrow - XBE Recomp",
+    "category": "games",
+    "subject": "Tom Clancy's Rainbow Six 3 and Rainbow Six 3: Black Arrow",
+    "originalPlatform": "Xbox",
+    "originalYear": 2003,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on all 3 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/PepperBelly01/RS3-XBERecomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PepperBelly01"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.1",
+      "date": "2026-12-22"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the original Xbox versions of Rainbow Six 3 and Black Arrow, made with Xbox XBE Recomp; one launcher compiles either game locally from the player's own USA/Europe disc. It adds wide aspect ratios, HDR output, uncapped frame rates, mouse and keyboard controls, and settings inside the game's own Options menu.",
+    "tags": [
+      "xbox",
+      "xbe-recomp",
+      "ubisoft",
+      "tactical-shooter",
+      "direct3d12"
+    ],
+    "sources": [
+      "https://github.com/PepperBelly01/RS3-XBERecomp",
+      "https://github.com/PepperBelly01/RS3-XBERecomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "r-racing-evolution-recomp",
+    "name": "R: Racing Evolution Recomp",
+    "category": "games",
+    "subject": "R: Racing Evolution",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2003,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (rules for AI coding agents) in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/r-racing-evolution",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.20",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Launcher that builds a native version of Namco's PS2 racer on the player's PC from their own disc, using a patched ps2-native-recomp. A race finish and memory card progress have been checked on Windows; the Linux and macOS packages exist, but play on them is little tested.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "namco"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/r-racing-evolution",
+      "https://github.com/PipeKnight/r-racing-evolution/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "sega-rally-2006-recomp",
+    "name": "Sega Rally 2006 Recomp",
+    "category": "games",
+    "subject": "Sega Rally 2006",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2006,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (rules for AI coding agents) in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/sega-rally-2006",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.23",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Recompiles the Japan-only PS2 Sega Rally 2006 locally from the player's own disc with a patched ps2-native-recomp. Races finish and saves persist on Windows with SLPM-66212, though heavy traffic in Arcade mode can still slow the game; Linux and macOS packages are less tested.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "sega",
+      "rally"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/sega-rally-2006",
+      "https://github.com/PipeKnight/sega-rally-2006/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "toca-race-driver-2-recomp",
+    "name": "TOCA Race Driver 2 Recomp",
+    "category": "games",
+    "subject": "TOCA Race Driver 2",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2004,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README: 'I use AI coding tools to help implement and test the project'; AGENTS.md in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/toca-race-driver-2",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.22",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of the PS2 version of TOCA Race Driver 2, tested mainly with the PAL DTM Race Driver 2 disc and built on the player's machine with ps2-native-recomp. A first championship and split-screen races have been completed on Windows; options cover internal resolution, a wide race camera and steering wheels.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "codemasters",
+      "toca"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/toca-race-driver-2",
+      "https://github.com/PipeKnight/toca-race-driver-2/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "toca-race-driver-3-recomp",
+    "name": "TOCA Race Driver 3 Recomp",
+    "category": "games",
+    "subject": "TOCA Race Driver 3",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2006,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README: 'I use AI coding tools to help implement and test the project'; AGENTS.md in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/toca-race-driver-3",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.0.27",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of the PS2 version of TOCA Race Driver 3 that translates the player's own disc locally through ps2-native-recomp. Windows builds reach races and keep championship progress, and the repository includes modding scripts that import circuits and cars from a player's own Race Driver 2 disc.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "codemasters",
+      "toca",
+      "mods"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/toca-race-driver-3",
+      "https://github.com/PipeKnight/toca-race-driver-3/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-3-recomp",
+    "name": "Tokyo Xtreme Racer 3 Recomp",
+    "category": "games",
+    "subject": "Tokyo Xtreme Racer 3",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2003,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (rules for AI coding agents) in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/tokyo-xtreme-racer-3",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.22",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Builds a native version of the PS2 highway racer (Shutokou Battle 01 in Japan) from the player's own disc using a patched ps2-native-recomp. Development checks on Windows use the North American release; it offers a wide camera and up to 8x internal resolution, with long career play still to be tested.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "genki",
+      "tokyo-xtreme-racer"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-3",
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-3/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-drift-recomp",
+    "name": "Tokyo Xtreme Racer Drift Recomp",
+    "category": "games",
+    "subject": "Tokyo Xtreme Racer: Drift",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2003,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (rules for AI coding agents) in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.18",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Local recompilation launcher for the PS2 mountain-pass racer first released in Japan as Kaido Battle, using ps2-native-recomp and the player's own disc. An early version that plays on Windows, with other regions' discs, other GPUs and most career events still to be checked.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "genki",
+      "tokyo-xtreme-racer"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-drift",
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-drift/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-drift-2-recomp",
+    "name": "Tokyo Xtreme Racer Drift 2 Recomp",
+    "category": "games",
+    "subject": "Tokyo Xtreme Racer: Drift 2",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2005,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (rules for AI coding agents) in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.23",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Recompiles the PS2 game known in Japan as Kaido: Touge no Densetsu on the player's PC from their own disc through ps2-native-recomp. Driving was checked on Windows with the North American 1.00 release, and it includes a workaround for the renderer's roadside foliage errors.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "genki",
+      "tokyo-xtreme-racer"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2",
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-zero-recomp",
+    "name": "Tokyo Xtreme Racer Zero Recomp",
+    "category": "games",
+    "subject": "Tokyo Xtreme Racer: Zero",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2001,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (rules for AI coding agents) in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/tokyo-xtreme-racer-zero",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.19",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Launcher that turns the player's own PS2 disc of Tokyo Xtreme Racer: Zero (Shutokou Battle 0) into a native build with ps2-native-recomp. Scripted Windows runs on the European release completed highway battles and reloaded their saves; longer career play is still to be verified.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "genki",
+      "tokyo-xtreme-racer"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-zero",
+      "https://github.com/PipeKnight/tokyo-xtreme-racer-zero/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "wrc-rally-evolved-recomp",
+    "name": "WRC: Rally Evolved Recomp",
+    "category": "games",
+    "subject": "WRC: Rally Evolved",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2005,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "AGENTS.md (rules for AI coding agents) in the tree.",
+    "licence": "MIT",
+    "repo": "https://github.com/PipeKnight/wrc-rally-evolved",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PipeKnight"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.26",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Native build of Evolution Studios' PS2 rally game, recompiled on the player's PC from their own European disc with a patched ps2-native-recomp. It adds graphics API and resolution choices, a wide camera and wheel support; the repository also holds an Android experiment that is not part of the releases.",
+    "tags": [
+      "ps2",
+      "racing",
+      "ps2-native-recomp",
+      "rally",
+      "evolution-studios"
+    ],
+    "sources": [
+      "https://github.com/PipeKnight/wrc-rally-evolved",
+      "https://github.com/PipeKnight/wrc-rally-evolved/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "renight",
+    "name": "ReNight",
+    "category": "games",
+    "subject": "Evil Night",
+    "originalPlatform": "Arcade",
+    "originalYear": 1998,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README credits: 'Made with Claude, Anthropic's AI model'; Claude Co-Authored-By trailers on all 5 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/QuietClubGames/ReNight",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "QuietClubGames"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.3",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows version of Konami's M2-board light-gun shooter: setup translates the arcade PowerPC program and compiles it on the player's PC from their own MAME disc image and ROM set. An early test release that supports up to three players, PC light guns and mice, save states and experimental online co-op.",
+    "tags": [
+      "arcade",
+      "konami",
+      "konami-m2",
+      "light-gun",
+      "powerpc"
+    ],
+    "sources": [
+      "https://github.com/QuietClubGames/ReNight",
+      "https://github.com/QuietClubGames/ReNight/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "yuki-no-hi",
+    "name": "Yuki no Hi",
+    "category": "games",
+    "subject": "D2",
+    "originalPlatform": "Dreamcast",
+    "originalYear": 1999,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-generated",
+    "provenanceNote": "README: 'built with AI doing the translation and the engineering, and a person playing and testing it on PC'; Claude Co-Authored-By trailers.",
+    "licence": "MIT",
+    "repo": "https://github.com/Recompost/Yuki-no-Hi",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Recompost"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.2",
+      "date": "2026-12-20"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of WARP's Dreamcast horror game D2 that translates the SH-4 program to C and compiles it on the player's PC from all four of their USA discs. The developer reports a full playthrough to the ending; optional extras include widescreen, higher resolution, right-stick camera, quick saves and automatic disc swaps.",
+    "tags": [
+      "dreamcast",
+      "warp",
+      "horror",
+      "sh4",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/Recompost/Yuki-no-Hi",
+      "https://github.com/Recompost/Yuki-no-Hi/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "star-road",
+    "name": "Star Road",
+    "category": "games",
+    "subject": "Super Mario RPG: Legend of the Seven Stars",
+    "originalPlatform": "SNES",
+    "originalYear": 1996,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "none",
+    "repo": "https://github.com/SecondaryLifer/StarRoad",
+    "website": null,
+    "discord": "https://discord.gg/TN5K4PmHCT",
+    "subreddit": null,
+    "team": [
+      "SecondaryLifer"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.4",
+      "date": "2026-12-17"
+    },
+    "targets": [
+      "Nintendo 3DS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Nintendo 3DS port of the US Super Mario RPG that runs on a small runtime written for this one cartridge, with much of the SA-1 code translated to C ahead of time and the rest interpreted. It draws on the 3DS GPU with stereoscopic depth and an optional wide view, puts party, item and save-state tabs on the touch screen, and loads the player's own ROM from the SD card.",
+    "tags": [
+      "snes",
+      "mario",
+      "3ds",
+      "homebrew",
+      "rpg"
+    ],
+    "sources": [
+      "https://github.com/SecondaryLifer/StarRoad",
+      "https://github.com/SecondaryLifer/StarRoad/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "four-swords-recomp",
+    "name": "Four Swords Recomp",
+    "category": "games",
+    "subject": "The Legend of Zelda: Four Swords Anniversary Edition",
+    "originalPlatform": "Nintendo DS",
+    "originalYear": 2011,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Shabbypenguin/FSAE-Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Shabbypenguin"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.3",
+      "date": "2026-12-19"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "PS5 (homebrew)"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Recompilation of the DSiWare Four Swords Anniversary Edition: the program translates the ARM9 and ARM7 code of the player's USA or Europe dump to C and compiles it on their machine, with melonDS supplying parts of the hardware model. It adds up to four-player online rooms through a relay, mods, RetroAchievements and a build for homebrew PS5 consoles.",
+    "tags": [
+      "dsiware",
+      "zelda",
+      "nintendo",
+      "netplay",
+      "mods"
+    ],
+    "sources": [
+      "https://github.com/Shabbypenguin/FSAE-Recomp",
+      "https://github.com/Shabbypenguin/FSAE-Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "ffx-recomp",
+    "name": "FFX Recomp",
+    "category": "games",
+    "subject": "Final Fantasy X",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2001,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "The publishing config in the tree (games/SCES-50490/public_source.json) exports from a _claude/ folder and leaves out .claude/ and CLAUDE.local.md; the README does not say.",
+    "licence": "unknown",
+    "repo": "https://github.com/Squall1904/ffx-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Squall1904"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.12",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the European Final Fantasy X, built on the player's PC from any of its five language discs with the PS2 Native Recomp engine. A launcher sets resolution up to 4x, anti-aliasing, 16:9, 50 or 60 Hz and Xbox or PlayStation prompts, and it can load PCSX2 texture packs the player supplies; the source is readable but under a restrictive custom licence.",
+    "tags": [
+      "ps2",
+      "final-fantasy",
+      "square",
+      "rpg"
+    ],
+    "sources": [
+      "https://github.com/Squall1904/ffx-recomp",
+      "https://github.com/Squall1904/ffx-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "call-of-duty-3-xex-recomp",
+    "name": "Call of Duty 3 XEX Recomp",
+    "category": "games",
+    "subject": "Call of Duty 3",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2006,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/TGP482/CallofDuty3-XEXRecomp",
+    "website": null,
+    "discord": "https://discord.gg/8dAn4ZSsap",
+    "subreddit": null,
+    "team": [
+      "TGP482"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "V1",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the Xbox 360 Call of Duty 3 made with its author's Xbox 360 XEX Recomp: the first start compiles the campaign and multiplayer executables from the player's USA or Europe disc. It runs on Direct3D 11, Direct3D 12 or Vulkan with HDR, FSR 3, a field-of-view slider, mouse and keyboard, and System Link play over direct IP.",
+    "tags": [
+      "xbox360",
+      "call-of-duty",
+      "activision",
+      "fps",
+      "multiplayer"
+    ],
+    "sources": [
+      "https://github.com/TGP482/CallofDuty3-XEXRecomp",
+      "https://github.com/TGP482/CallofDuty3-XEXRecomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "shsmre",
+    "name": "SHSMRe",
+    "category": "games",
+    "subject": "Silent Hill: Shattered Memories",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2010,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README 'Use of AI' section: AI coding assistants were used extensively for the runtime code, shaders, memory hooks, launcher and documentation.",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Trejomonster/SHSMRe",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Trejomonster"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.0",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of the US PS2 release of Shattered Memories on a modified PS2Recomp with a Vulkan renderer; the launcher checks the player's disc, translates the game to C++ and builds it locally. It raises the frame cap to 240, adds mouse controls and savestates, and routes the in-game phone calls to a DualSense speaker.",
+    "tags": [
+      "ps2",
+      "silent-hill",
+      "konami",
+      "horror",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/Trejomonster/SHSMRe",
+      "https://github.com/Trejomonster/SHSMRe/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "gracemeria-nx",
+    "name": "gracemeria-nx",
+    "category": "games",
+    "subject": "Ace Combat 6: Fires of Liberation",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2007,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "The developer's listing request says the port is AI-assisted (github.com/andrewnakas/recompsoftware/issues/96); the repo also carries coding-agent prompts from its base (docs/porting-a-360-game-prompt.md).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Wivi2013/gracemeria-nx",
+    "website": "https://wivi2013.github.io/gracemeria-nx/",
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Wivi2013"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "1.2.2",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Nintendo Switch (homebrew)"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Port of the Xbox 360 Ace Combat 6 to homebrew Switch consoles, built inside the player's browser: the installer page recompiles the code and translates the shaders from their own USA or European disc and Title Update 2, with nothing uploaded. It uses ReXGlue and a deko3d version of reNut's renderer, targets 30 fps in missions at stock clocks and loads the player's DLC packages.",
+    "tags": [
+      "xbox360",
+      "ace-combat",
+      "switch-homebrew",
+      "rexglue",
+      "flight"
+    ],
+    "sources": [
+      "https://github.com/Wivi2013/gracemeria-nx",
+      "https://github.com/Wivi2013/gracemeria-nx/releases",
+      "https://github.com/andrewnakas/recompsoftware/issues/96"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "layered",
+    "name": "Layered",
+    "category": "games",
+    "subject": "Armored Core 3 / Silent Line: Armored Core",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2002,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude co-author trailers on 37 of 73 commits (github.com/Zexyen/Layered); the README does not say.",
+    "licence": "MIT",
+    "repo": "https://github.com/Zexyen/Layered",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Zexyen"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.3",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "One program that holds recompiled builds of the US Armored Core 3 and Silent Line and reads all assets from the player's own discs, sharing a memory card folder so saves carry over. Both games are confirmed as far as their first mission, with Vulkan output up to 6x, widescreen, interpolated high frame rates and twin-stick controls.",
+    "tags": [
+      "ps2",
+      "armored-core",
+      "fromsoftware",
+      "mecha",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/Zexyen/Layered",
+      "https://github.com/Zexyen/Layered/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "resident-evil-degeneration-recomp",
+    "name": "Resident Evil: Degeneration (iOS) Recomp",
+    "category": "games",
+    "subject": "Resident Evil: Degeneration",
+    "originalPlatform": "iOS",
+    "originalYear": 2009,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude co-author trailers on every commit (github.com/albertoha94/Rust.Recomp.RED); the README does not say.",
+    "licence": "MIT",
+    "repo": "https://github.com/albertoha94/Rust.Recomp.RED",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "albertoha94"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.3.3",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Rust-based port of the iPhone game Resident Evil: Degeneration that translates the ARM code in the player's own version 1.03.00 .ipa to C and compiles it on their computer, using touchHLE's OpenGL ES layer. It replaces the touch controls with mouse, keyboard and gamepad input and upscales the menu images locally; every chapter loads, but a full playthrough by hand has not been done.",
+    "tags": [
+      "ios",
+      "resident-evil",
+      "capcom",
+      "rust",
+      "horror"
+    ],
+    "sources": [
+      "https://github.com/albertoha94/Rust.Recomp.RED",
+      "https://github.com/albertoha94/Rust.Recomp.RED/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "nightmare-creatures-2-recomp",
+    "name": "Nightmare Creatures II",
+    "category": "games",
+    "subject": "Nightmare Creatures II",
+    "originalPlatform": "PlayStation",
+    "originalYear": 2000,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README 'About this project': developed with AI assistance for code, documentation and investigation; the maintainer tests and decides releases.",
+    "licence": "PolyForm-Noncommercial-1.0.0",
+    "repo": "https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "alexbeavs-ps1-ports"
+    ],
+    "started": "2026-09",
+    "firstRelease": "2026-09",
+    "latestRelease": {
+      "version": "v0.1.4",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of the US Nightmare Creatures II built on psxrecomp and recomp-ui. The setup wizard generates and compiles the game from the player's own disc image and SCPH-1001 BIOS dump, and also produces a diagnostic build; a complete playthrough is not claimed.",
+    "tags": [
+      "ps1",
+      "recomp",
+      "psxrecomp",
+      "horror"
+    ],
+    "sources": [
+      "https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp",
+      "https://github.com/alexbeavs-ps1-ports/nightmare-creatures-ii-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "god-of-war-recompiled",
+    "name": "God of War Recompiled",
+    "category": "games",
+    "subject": "God of War",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2005,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README AI disclosure says Claude Code was used (github.com/almost-drowned-rat/God-of-War-Recompiled).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/almost-drowned-rat/God-of-War-Recompiled",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "almost-drowned-rat"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.4.0",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Open beta of the European God of War on the same Option-P toolkit as the author's God of War II port: the launcher translates and compiles the player's PAL disc on first start, a step of about ten minutes. It renders through Vulkan with widescreen up to 32:9, a 120 Hz mode, optional God of War II controls and settings pages inside the game's own menu.",
+    "tags": [
+      "ps2",
+      "god-of-war",
+      "santa-monica",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/almost-drowned-rat/God-of-War-Recompiled",
+      "https://github.com/almost-drowned-rat/God-of-War-Recompiled/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "berserk-recomp",
+    "name": "Sword of the Berserk: Guts' Rage: Recompiled",
+    "category": "games",
+    "subject": "Sword of the Berserk: Guts' Rage",
+    "originalPlatform": "Dreamcast",
+    "originalYear": 1999,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/artem03r/berserk-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "artem03r"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.3",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of the US Dreamcast version of Sword of the Berserk, built with a fork of dreamcomp and rendered through Vulkan from the player's own disc image. It adds 16:9 widescreen, up to 8x internal resolution, a twin-stick or mouse camera and camera zoom presets.",
+    "tags": [
+      "dreamcast",
+      "dreamcomp",
+      "berserk",
+      "action",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/artem03r/berserk-recomp",
+      "https://github.com/artem03r/berserk-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "radiant-historia-recomp",
+    "name": "Radiant Historia recomp",
+    "category": "games",
+    "subject": "Radiant Historia",
+    "originalPlatform": "Nintendo DS",
+    "originalYear": 2010,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/billymonks/radiant-historia-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "billymonks"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "0.3",
+      "date": "2026-12-22"
+    },
+    "targets": [
+      "Windows",
+      "Dreamcast"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Single-screen ports of the DS role-playing game Radiant Historia for PC and Dreamcast that translate the code of the player's own US ROM to C on first start and rearrange the two-screen menus and HUD for one display. The PC build is tested into Chapter 1; the Dreamcast disc has no download and must be built by the user.",
+    "tags": [
+      "nds",
+      "rpg",
+      "atlus",
+      "dreamcast-homebrew",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/billymonks/radiant-historia-recomp",
+      "https://github.com/billymonks/radiant-historia-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "supra",
+    "name": "Supra",
+    "category": "games",
+    "subject": "Sega Touring Car Championship (Saturn, USA)",
+    "originalPlatform": "Sega Saturn",
+    "originalYear": 1997,
+    "method": "non-matching-decomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README section 'How Supra was made' says it was built with AI coding agents (Anthropic's Claude) under automated checks; the latest commit carries a Claude co-author trailer (github.com/danisandoval/Supra).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/danisandoval/Supra",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "danisandoval"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.0.0",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the Saturn version of Sega Touring Car Championship by the author of Stratos and Kamata, with the SH-2 program decompiled and rewritten function by function in C++. It reads the player's own US disc image and offers the original picture, a widescreen Direct3D 12 renderer, a CRT mode and 60 Hz game logic.",
+    "tags": [
+      "saturn",
+      "sega",
+      "racing",
+      "direct3d12",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/danisandoval/Supra",
+      "https://github.com/danisandoval/Supra/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "cobra-the-arcade-recomp",
+    "name": "Cobra The Arcade Recomp",
+    "category": "games",
+    "subject": "Cobra The Arcade",
+    "originalPlatform": "Arcade",
+    "originalYear": 2005,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/davidptrssvea/Cobra-The-Arcade-Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "davidptrssvea"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.0-rc8",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of Namco's System 256 light gun shooter Cobra The Arcade, compiled on the player's PC with a modified PS2Recomp from their own program card, disk image and BIOS. The release candidate has light gun profiles, saved player cards and up to 4K output, with two-player and LAN link play in beta.",
+    "tags": [
+      "arcade",
+      "system-256",
+      "ps2recomp",
+      "light-gun",
+      "namco"
+    ],
+    "sources": [
+      "https://github.com/davidptrssvea/Cobra-The-Arcade-Recomp",
+      "https://github.com/davidptrssvea/Cobra-The-Arcade-Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "time-crisis-4-recomp",
+    "name": "Time Crisis 4 Recomp",
+    "category": "games",
+    "subject": "Time Crisis 4 (arcade)",
+    "originalPlatform": "Arcade",
+    "originalYear": 2006,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/davidptrssvea/Time-Crisis-4-Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "davidptrssvea"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.27",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of the System 256 arcade version of Time Crisis 4 whose installer translates the game with a modified PS2Recomp from the player's own disk image, memory card and BIOS. It links two virtual cabinets on one PC or over LAN and supports dual light guns, gyro aiming, 16:9 and 4K rendering.",
+    "tags": [
+      "arcade",
+      "system-256",
+      "ps2recomp",
+      "light-gun",
+      "namco"
+    ],
+    "sources": [
+      "https://github.com/davidptrssvea/Time-Crisis-4-Recomp",
+      "https://github.com/davidptrssvea/Time-Crisis-4-Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "unreal-tournament-dc-recomp",
+    "name": "Unreal Tournament DC Recomp",
+    "category": "games",
+    "subject": "Unreal Tournament (Dreamcast)",
+    "originalPlatform": "Dreamcast",
+    "originalYear": 2001,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/djultra64/Unreal-Tournament-DC-Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "djultra64"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.6.0",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows and Linux recompilation of the US Dreamcast release of Unreal Tournament, made with dreamcomp and a Vulkan renderer, that streams maps and music from the player's own disc image. It has 16:9 up to 4K, dual-stick and mouse controls, bot matches and two-player split-screen; there is no online play.",
+    "tags": [
+      "dreamcast",
+      "dreamcomp",
+      "unreal",
+      "fps",
+      "split-screen"
+    ],
+    "sources": [
+      "https://github.com/djultra64/Unreal-Tournament-DC-Recomp",
+      "https://github.com/djultra64/Unreal-Tournament-DC-Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "acfa-recomp",
+    "name": "ACFA-Recomp",
+    "category": "games",
+    "subject": "Armored Core: For Answer",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2008,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README section 'Development & AI-Assisted Workflow' says a human lead directs and tests while Google's Gemini writes the bulk of the code (github.com/fromsoftserve/ACFA-Recomp).",
+    "licence": "BSD-3-Clause",
+    "repo": "https://github.com/fromsoftserve/ACFA-Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "fromsoftserve"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.10",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows recompilation of the Xbox 360 version of Armored Core: For Answer on ReXGlue SDK 0.15, started from the player's own disc image through a separate launcher. Optional Direct3D 12 extras include DLSS, FSR and XeSS upscaling, ambient occlusion, higher-resolution shadows and motion blur switches.",
+    "tags": [
+      "xbox360",
+      "rexglue",
+      "armored-core",
+      "fromsoftware",
+      "mecha"
+    ],
+    "sources": [
+      "https://github.com/fromsoftserve/ACFA-Recomp",
+      "https://github.com/fromsoftserve/ACFA-Recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "the-found-expedition",
+    "name": "The Found Expedition",
+    "category": "games",
+    "subject": "Pitfall: The Lost Expedition",
+    "originalPlatform": "Xbox",
+    "originalYear": 2004,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-generated",
+    "provenanceNote": "README 'AI disclosure' says most of the project was written by Claude in Claude Code, with the maintainer setting goals and testing; CLAUDE.md and .claude/ in the tree (github.com/fthomys/the-found-expedition).",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/fthomys/the-found-expedition",
+    "website": null,
+    "discord": "https://discord.gg/8hA4rgVzBG",
+    "subreddit": null,
+    "team": [
+      "fthomys",
+      "Xarishark"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.2.0",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Recompilation of the Xbox version of Pitfall: The Lost Expedition, based on xboxrecomp, whose launcher translates the German, French, European or US disc image on the player's computer. It runs on Windows, Linux and Apple Silicon Macs with widescreen, up to 8x resolution, keyboard and mouse, and save import from Xbox and PlayStation 2.",
+    "tags": [
+      "xbox",
+      "xboxrecomp",
+      "pitfall",
+      "platformer",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/fthomys/the-found-expedition",
+      "https://github.com/fthomys/the-found-expedition/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "ziggurat64",
+    "name": "Ziggurat64",
+    "category": "games",
+    "subject": "Indiana Jones and the Infernal Machine",
+    "originalPlatform": "Nintendo 64",
+    "originalYear": 2000,
+    "method": "matching-decomp",
+    "status": "released",
+    "progress": 100,
+    "progressSource": "https://github.com/fzurita/n64-ijim-decomp",
+    "provenance": "ai-assisted",
+    "provenanceNote": "docs/AGENT_WORKFLOW.md says AI coding agents completed the decompilation and both PC ports under its verification rules (github.com/fzurita/n64-ijim-decomp).",
+    "licence": "MIT",
+    "repo": "https://github.com/fzurita/n64-ijim-decomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "fzurita"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.2",
+      "date": "2026-12-18"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Decompilation of the N64 version of Indiana Jones and the Infernal Machine that the project reports as byte-exact for all 2,439 C functions, with a PC port compiled from that source. The port loads the player's own US ROM and adds RT64 rendering, widescreen, 60 fps physics, up to 120 fps output and save states; a separate N64Recomp build is in the same repo.",
+    "tags": [
+      "n64",
+      "indiana-jones",
+      "factor-5",
+      "rt64",
+      "n64recomp",
+      "decomp"
+    ],
+    "sources": [
+      "https://github.com/fzurita/n64-ijim-decomp",
+      "https://github.com/fzurita/n64-ijim-decomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "3dnewland",
+    "name": "3DNewLand",
+    "category": "games",
+    "subject": "Super Mario 3D Land",
+    "originalPlatform": "Nintendo 3DS",
+    "originalYear": 2011,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 85 of the last 100 commits.",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/gminustwo/3DNewLand",
+    "website": null,
+    "discord": "https://discord.gg/AxmxK2dmRR",
+    "subreddit": null,
+    "team": [
+      "gminustwo",
+      "rengar-91948",
+      "Xarishark"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.1",
+      "date": "2026-12-19"
+    },
+    "targets": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "Nintendo Switch"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Single-screen native port of Super Mario 3D Land: the launcher recompiles the 3DS ARM code from the player's own decrypted dump and draws the touch-screen menus over the main picture. Adds 16:9 to 32:9 views, interpolation up to 144 FPS and two-player courses locally or online; phones and homebrew Switch consoles use native code built on a PC.",
+    "tags": [
+      "3ds",
+      "mario",
+      "nintendo",
+      "widescreen",
+      "co-op"
+    ],
+    "sources": [
+      "https://github.com/gminustwo/3DNewLand",
+      "https://github.com/gminustwo/3DNewLand/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "a-link-between-screens",
+    "name": "A Link Between Screens",
+    "category": "games",
+    "subject": "The Legend of Zelda: A Link Between Worlds",
+    "originalPlatform": "Nintendo 3DS",
+    "originalYear": 2013,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 92 of the last 100 commits.",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/gminustwo/albs",
+    "website": null,
+    "discord": "https://discord.gg/BYpJfTREwv",
+    "subreddit": null,
+    "team": [
+      "gminustwo",
+      "rengar-91948",
+      "anup-khanal"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.3",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Early native port of A Link Between Worlds on one screen: the launcher recompiles the ARM code from the player's own decrypted dump, and items, gear and the map appear over the main view. Its README says the game plays from the title to Lorule Castle, in 16:9 to 32:9 at up to 144 FPS, with online co-op and randomizer support.",
+    "tags": [
+      "3ds",
+      "zelda",
+      "nintendo",
+      "widescreen",
+      "randomizer"
+    ],
+    "sources": [
+      "https://github.com/gminustwo/albs",
+      "https://github.com/gminustwo/albs/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "supernova1",
+    "name": "SuperNova1",
+    "category": "games",
+    "subject": "Super Mario Galaxy (Nintendo Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2025,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 93 of the last 100 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/gminustwo/SuperNova1",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "gminustwo",
+      "rengar-91948"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.0.3",
+      "date": "2026-12-17"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Native PC version of the 2025 Switch release of Super Mario Galaxy, recompiled on the player's computer from their own extracted game files (1.2.0 or 1.3.1) with graphics on Vulkan. Offers in-between frames up to 144 FPS and beyond, 32:9 and 16:10 views, stick, mouse or gyro pointer control and optional achievements.",
+    "tags": [
+      "switch",
+      "mario",
+      "nintendo",
+      "vulkan",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/gminustwo/SuperNova1",
+      "https://github.com/gminustwo/SuperNova1/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "supernova2",
+    "name": "SuperNova2",
+    "category": "games",
+    "subject": "Super Mario Galaxy 2 (Nintendo Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2025,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 93 of the last 100 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/gminustwo/SuperNova2",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "gminustwo",
+      "rengar-91948"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.0.3",
+      "date": "2026-12-17"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Companion to SuperNova1 that does the same for the 2025 Switch release of Super Mario Galaxy 2: the code is recompiled locally from the player's own files (1.2.0 or 1.4.0) and rendered with Vulkan. Adds high frame rates, ultrawide views and pointer aiming help for Yoshi and the gliders.",
+    "tags": [
+      "switch",
+      "mario",
+      "nintendo",
+      "vulkan",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/gminustwo/SuperNova2",
+      "https://github.com/gminustwo/SuperNova2/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "reluxe",
+    "name": "Reluxe",
+    "category": "games",
+    "subject": "New Super Mario Bros. U Deluxe",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2019,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 89 of the last 100 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/gminustwo/reluxe",
+    "website": null,
+    "discord": "https://discord.gg/AxmxK2dmRR",
+    "subreddit": null,
+    "team": [
+      "gminustwo",
+      "rengar-91948"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.0.4",
+      "date": "2026-12-22"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Recompiles the 32-bit ARM code of New Super Mario Bros. U Deluxe (1.0.0 or 1.0.2) on the player's PC from their own files and translates its NVN graphics to Vulkan. Covers New Super Luigi U and the challenge modes, with up to 240 frames per second, 8K, ultrawide, HDR and Steam Deck 16:10 output while the game logic stays at its original 60 steps.",
+    "tags": [
+      "switch",
+      "mario",
+      "nintendo",
+      "vulkan",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/gminustwo/reluxe",
+      "https://github.com/gminustwo/reluxe/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "spaceship-pikmin",
+    "name": "Spaceship",
+    "category": "games",
+    "subject": "Pikmin 1 and Pikmin 2 (Nintendo Switch)",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2023,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 95 of the last 97 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/gminustwo/spaceship",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "gminustwo",
+      "rengar-91948"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.0.2",
+      "date": "2026-12-16"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "One launcher for native PC versions of the 2023 Switch releases of Pikmin 1 and Pikmin 2, each recompiled locally from the player's own 1.1.0 files. Both games reach play with sound, movies and saves, and it supports up to 144 fps, 4K, ultrawide screens and Dolphin-format texture packs.",
+    "tags": [
+      "switch",
+      "pikmin",
+      "nintendo",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/gminustwo/spaceship",
+      "https://github.com/gminustwo/spaceship/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "spaceship3-pikmin",
+    "name": "Spaceship 3",
+    "category": "games",
+    "subject": "Pikmin 3 Deluxe",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": 2020,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 96 of the last 99 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/gminustwo/spaceship3",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "gminustwo",
+      "rengar-91948"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.0.2",
+      "date": "2026-12-16"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Native PC version of Pikmin 3 Deluxe (1.1.3), built from the same source tree as Spaceship and recompiled on the player's machine from their own extracted files. The game reaches play with sound, movies and saves, with frame interpolation up to 144 fps and ultrawide or 16:10 views.",
+    "tags": [
+      "switch",
+      "pikmin",
+      "nintendo",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/gminustwo/spaceship3",
+      "https://github.com/gminustwo/spaceship3/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "doomios",
+    "name": "DoomiOS",
+    "category": "games",
+    "subject": "DOOM (2016)",
+    "originalPlatform": "Windows",
+    "originalYear": 2016,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/ibuhs/DoomiOS",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "ibuhs",
+      "NightSightProductions",
+      "yoshisuga"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "iOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "iPhone and iPad port of the Windows DOOM (2016), extending NightSightProductions' DOOM-Recomp: a Mac translates the player's own Steam executable to C and builds an arm64 app that renders through Mesa's Vulkan-on-Metal driver. The README reports the opening mission, checkpoint reloads and controller input seen on hardware, with full completion unverified.",
+    "tags": [
+      "ios",
+      "doom",
+      "fps",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/ibuhs/DoomiOS"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "pes2017nx",
+    "name": "PES2017NX",
+    "category": "games",
+    "subject": "Pro Evolution Soccer 2017",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2016,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/imnotsharingmyname/PES2017NX",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "imnotsharingmyname"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Nintendo Switch"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Source for a homebrew Switch build of the European Xbox 360 Pro Evolution Soccer 2017, translated with XenonRecomp from the user's own disc and drawn through a deko3d renderer. Includes FSR 1 upscaling, dynamic resolution and optional frame generation; there is no prebuilt release.",
+    "tags": [
+      "xbox360",
+      "switch-homebrew",
+      "football",
+      "xenonrecomp"
+    ],
+    "sources": [
+      "https://github.com/imnotsharingmyname/PES2017NX"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "pes-vita-ps2",
+    "name": "pes-vita-ps2",
+    "category": "games",
+    "subject": "Pro Evolution Soccer 6 and Pro Evolution Soccer 5",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2006,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "MIT",
+    "repo": "https://github.com/ismaelmelgar/pes-vita-ps2",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "ismaelmelgar"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "PS Vita"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Build kit that translates the PS2 code of Pro Evolution Soccer 6 and 5 to C from the user's own European discs and packages it as a PS Vita app. The README lists the whole of PES 6 as working at 45 to 50 fps in matches, while PES 5 is experimental at about 44 fps.",
+    "tags": [
+      "ps2",
+      "vita-homebrew",
+      "football",
+      "pes"
+    ],
+    "sources": [
+      "https://github.com/ismaelmelgar/pes-vita-ps2"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "tales-of-hearts-r-recomp",
+    "name": "Tales of Hearts R: Project Nativ Kit",
+    "category": "games",
+    "subject": "Tales of Hearts R",
+    "originalPlatform": "PlayStation Vita",
+    "originalYear": 2013,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README \"AI disclosure\" says the kit was developed with the help of AI.",
+    "licence": "GPL-2.0",
+    "repo": "https://github.com/joao-rab/tales-of-hearts-r-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "joao-rab"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.4.3",
+      "date": "2026-12-20"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Kit that uses Project Nativ to build a PC version of the US PS Vita release of Tales of Hearts R from the player's own game files and firmware. It applies a 60 FPS patch to exploration and battles and adds fast-forward, cheats and Vita3K save import; Linux support is experimental.",
+    "tags": [
+      "vita",
+      "tales-of",
+      "jrpg",
+      "nativ"
+    ],
+    "sources": [
+      "https://github.com/joao-rab/tales-of-hearts-r-recomp",
+      "https://github.com/joao-rab/tales-of-hearts-r-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "pray-for-death-dead-again",
+    "name": "Pray for Death: Dead Again",
+    "category": "games",
+    "subject": "Pray for Death",
+    "originalPlatform": "MS-DOS",
+    "originalYear": 1996,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 47 of the last 49 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/kingpinzero/DEADAGAIN",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "kingpinzero"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "1.0",
+      "date": "2026-12-11"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Static recompilation of Lightshock Software's 1996 DOS fighting game: the setup translates the player's own PRAY.EXE to C, and the runtime compiles it in memory with TinyCC at each start. Adds gamepads, CRT filters, side panels with move lists, a menu for the hidden cheats and experimental widescreen fights.",
+    "tags": [
+      "dos",
+      "fighting",
+      "remaster",
+      "widescreen"
+    ],
+    "sources": [
+      "https://github.com/kingpinzero/DEADAGAIN",
+      "https://github.com/kingpinzero/DEADAGAIN/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "ssf2t-dos-edition-remastered",
+    "name": "SSF2T DOS Edition Remastered",
+    "category": "games",
+    "subject": "Super Street Fighter II Turbo (PC CD-ROM)",
+    "originalPlatform": "MS-DOS",
+    "originalYear": 1995,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 44 of the last 46 commits.",
+    "licence": "MIT",
+    "repo": "https://github.com/kingpinzero/SSF2T-DOS-Edition-Remastered",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "kingpinzero"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v1.4.7",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows loader for the 1995 GameTek/Eurocom CD version of Super Street Fighter II Turbo that runs the original 32-bit DOS executable directly in its own process and supplies the video, sound, CD audio and input it expects. The setup installs from the player's disc image and official patches, and the loader adds gamepads, CRT filters, move panels and Akuma as a regular roster pick.",
+    "tags": [
+      "dos",
+      "street-fighter",
+      "fighting",
+      "remaster"
+    ],
+    "sources": [
+      "https://github.com/kingpinzero/SSF2T-DOS-Edition-Remastered",
+      "https://github.com/kingpinzero/SSF2T-DOS-Edition-Remastered/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "manhunt-pc",
+    "name": "Manhunt PC",
+    "category": "games",
+    "subject": "Manhunt (Xbox)",
+    "originalPlatform": "Xbox",
+    "originalYear": 2004,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README says it was made with Claude Code; the commits carry Claude co-author trailers.",
+    "licence": "MIT",
+    "repo": "https://github.com/meandmydawgcoco-collab/manhunt-pc",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "meandmydawgcoco-collab"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.7",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the European Xbox version of Manhunt, built on XboxXBERecomp; the game code is translated on the player's own PC at first start. Adds 60 fps, ultrawide, a field-of-view setting, keyboard and mouse controls and a tool that converts textures from the player's own PC copy.",
+    "tags": [
+      "xbox",
+      "rockstar",
+      "stealth",
+      "static-recomp"
+    ],
+    "sources": [
+      "https://github.com/meandmydawgcoco-collab/manhunt-pc",
+      "https://github.com/meandmydawgcoco-collab/manhunt-pc/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "sonic-generations-3ds-pc",
+    "name": "Sonic Generations 3DS PC",
+    "category": "games",
+    "subject": "Sonic Generations (3DS)",
+    "originalPlatform": "Nintendo 3DS",
+    "originalYear": 2011,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "All commits carry Claude co-author trailers.",
+    "licence": "MIT",
+    "repo": "https://github.com/meandmydawgcoco-collab/sonic-generations-pc",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "meandmydawgcoco-collab"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.9",
+      "date": "2026-12-19"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the European 3DS version of Sonic Generations, made with 3dsrecomp and a patched Zakuro runtime. It moves the HUD onto a single screen and adds 16:9 output, higher internal resolution and an on-screen timer.",
+    "tags": [
+      "3ds",
+      "sonic",
+      "sega",
+      "platformer"
+    ],
+    "sources": [
+      "https://github.com/meandmydawgcoco-collab/sonic-generations-pc",
+      "https://github.com/meandmydawgcoco-collab/sonic-generations-pc/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "superstar-saga-3ds-pc",
+    "name": "Superstar Saga 3DS PC",
+    "category": "games",
+    "subject": "Mario & Luigi: Superstar Saga + Bowser's Minions",
+    "originalPlatform": "Nintendo 3DS",
+    "originalYear": 2017,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README says Claude wrote the launcher, the runtime patch and the notes; the commits carry Claude co-author trailers.",
+    "licence": "MIT",
+    "repo": "https://github.com/meandmydawgcoco-collab/superstar-saga-pc",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "meandmydawgcoco-collab"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.1.12",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "PC port of the 2017 3DS remake of Mario & Luigi: Superstar Saga, recompiled from the player's own copy with 3dsrecomp and run on a patched Zakuro runtime. Windows is the main build; the Linux one is marked untested.",
+    "tags": [
+      "3ds",
+      "mario",
+      "rpg",
+      "nintendo"
+    ],
+    "sources": [
+      "https://github.com/meandmydawgcoco-collab/superstar-saga-pc",
+      "https://github.com/meandmydawgcoco-collab/superstar-saga-pc/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "wizards-and-warriors-reconstruction",
+    "name": "Wizards & Warriors reconstruction",
+    "category": "games",
+    "subject": "Wizards & Warriors (2000)",
+    "originalPlatform": "Windows",
+    "originalYear": 2000,
+    "method": "matching-decomp",
+    "status": "complete",
+    "progress": 100,
+    "progressSource": "https://github.com/millainen891-commits/wizards-and-warriors-reconstruction",
+    "provenance": "ai-assisted",
+    "provenanceNote": "README says most of the inferred types, names and wording were done with AI tools.",
+    "licence": "CC0-1.0",
+    "repo": "https://github.com/millainen891-commits/wizards-and-warriors-reconstruction",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "millainen891-commits"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Source reconstruction of Heuristic Park's 2000 role-playing game that rebuilds the patch 1.00 deep6.exe byte for byte, covering 4,435 functions. Function names come from debug information left in the original executable, and the build needs the user's own Watcom 10.6a, TASM and DirectX 6 SDK.",
+    "tags": [
+      "windows",
+      "rpg",
+      "watcom",
+      "decomp"
+    ],
+    "sources": [
+      "https://github.com/millainen891-commits/wizards-and-warriors-reconstruction"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "f4-decomp",
+    "name": "Fallout 4 decompilation",
+    "category": "games",
+    "subject": "Fallout 4",
+    "originalPlatform": "Windows",
+    "originalYear": 2015,
+    "method": "matching-decomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "A few commits carry Claude co-author trailers.",
+    "licence": "CC0-1.0",
+    "repo": "https://github.com/momusdigital/f4_decomp",
+    "website": "https://f4decomp.com",
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "momusdigital"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Community matching decompilation of the PC Fallout 4 executable, version 1.10.163, coordinated on f4decomp.com. The README counts 273,058 of 273,101 functions compiling to the original bytes; a companion repository links them into an executable with the player's own copy.",
+    "tags": [
+      "windows",
+      "fallout",
+      "bethesda",
+      "creation-engine",
+      "decomp"
+    ],
+    "sources": [
+      "https://github.com/momusdigital/f4_decomp"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "longshot-oberon",
+    "name": "Longshot Oberon",
+    "category": "games",
+    "subject": "The Legend of Zelda: Ocarina of Time (Nintendo Switch 2)",
+    "originalPlatform": "Nintendo Switch 2",
+    "originalYear": 2026,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README credits say it was developed with the help of Claude and Gemini.",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/rimidalv333/longshot-oberon",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "rimidalv333"
+    ],
+    "started": "2026-11",
+    "firstRelease": "2026-11",
+    "latestRelease": {
+      "version": "v4.0.2",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "PS5 (homebrew)"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Port of Longshot to the base PlayStation 5 rather than the Pro, for game version 1.1.1 and drawing through Vulkan on the RADV driver. It runs at 30 fps with frame generation to 60, and one command on Linux, Windows or macOS builds the title from the player's own copy.",
+    "tags": [
+      "switch2",
+      "zelda",
+      "ps5",
+      "homebrew",
+      "vulkan"
+    ],
+    "sources": [
+      "https://github.com/rimidalv333/longshot-oberon",
+      "https://github.com/rimidalv333/longshot-oberon/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "overedv",
+    "name": "OveredV",
+    "category": "games",
+    "subject": "Armored Core V / Armored Core: Verdict Day",
+    "originalPlatform": "PlayStation 3",
+    "originalYear": 2012,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Some commits carry Claude co-author trailers.",
+    "licence": "MIT",
+    "repo": "https://github.com/shameless-vibecoder/OveredV",
+    "website": "https://overed.link",
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "shameless-vibecoder"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.9.2-beta",
+      "date": "2026-12-22"
+    },
+    "targets": [
+      "Linux",
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Linux and Windows port of the US PS3 releases of Armored Core V and Verdict Day, built on ps3recomp; the setup tool compiles the game module on the player's machine from their own disc files and firmware. It adds keyboard and mouse aiming, a 60 fps option, ultrawide and online play through its own server, including with RPCS3 users.",
+    "tags": [
+      "ps3",
+      "fromsoftware",
+      "mecha",
+      "ps3recomp"
+    ],
+    "sources": [
+      "https://github.com/shameless-vibecoder/OveredV",
+      "https://github.com/shameless-vibecoder/OveredV/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "roadrash-jailbreak-decomp",
+    "name": "Road Rash: Jailbreak decompilation",
+    "category": "games",
+    "subject": "Road Rash: Jailbreak",
+    "originalPlatform": "PlayStation",
+    "originalYear": 2000,
+    "method": "matching-decomp",
+    "status": "released",
+    "progress": 100,
+    "progressSource": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp#decompilation-status",
+    "provenance": "ai-assisted",
+    "provenanceNote": "README credits: made with the help of Claude Opus 5.5 as a coding assistant.",
+    "licence": "MIT",
+    "repo": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "toxicUnicorn"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.6.1-beta",
+      "date": "2026-12-20"
+    },
+    "targets": [
+      "Windows",
+      "Nintendo Switch"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Matching C decompilation of the US PlayStation release: all 1,717 game functions in the executable and its three overlays compile back to identical bytes. Beta Windows and Switch homebrew ports built from the same code on PsyCross read everything from the player's disc image and run races at 60 fps with widescreen and longer draw distance; a full playthrough has not been confirmed yet.",
+    "tags": [
+      "ps1",
+      "road-rash",
+      "racing",
+      "psycross",
+      "switch"
+    ],
+    "sources": [
+      "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
+      "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "fallout-android",
+    "name": "Fallout for Android",
+    "category": "games",
+    "subject": "Fallout 3 and Fallout: New Vegas (PC)",
+    "originalPlatform": "Windows",
+    "originalYear": 2008,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "Other",
+    "repo": "https://github.com/ttom795/Fallout_Android",
+    "website": null,
+    "discord": "http://discord.gg/df3cK2JCqs",
+    "subreddit": null,
+    "team": [
+      "ttom795"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "0.10.9",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "One Android app for the PC versions of Fallout 3 and Fallout: New Vegas, whose 32-bit x86 code is lifted to C and compiled for arm64, with a patched dxvk-native turning Direct3D 9 into Vulkan. Players copy their own install, including a supported executable, to the phone; the README still warns of crashes, and NVSE and Steam features are not supported.",
+    "tags": [
+      "windows",
+      "android",
+      "fallout",
+      "bethesda",
+      "dxvk"
+    ],
+    "sources": [
+      "https://github.com/ttom795/Fallout_Android",
+      "https://github.com/ttom795/Fallout_Android/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "lego-marvel-android",
+    "name": "LEGO Marvel Super Heroes for Android",
+    "category": "games",
+    "subject": "LEGO Marvel Super Heroes (PC)",
+    "originalPlatform": "Windows",
+    "originalYear": 2013,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "Other",
+    "repo": "https://github.com/ttom795/LMS_Android",
+    "website": null,
+    "discord": "http://discord.gg/df3cK2JCqs",
+    "subreddit": null,
+    "team": [
+      "ttom795"
+    ],
+    "started": "2026-10",
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "0.4.8",
+      "date": "2026-12-20"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Lifts the 32-bit PC executable of LEGO Marvel Super Heroes, and the DirectX shader compiler it uses, to C for arm64 Android, with a patched dxvk-native for D3D9-to-Vulkan and SDL2 for input and audio. The player copies their own PC install to the phone; shaders are compiled on the device, so the first launch is slow.",
+    "tags": [
+      "windows",
+      "android",
+      "lego",
+      "tt-games",
+      "dxvk"
+    ],
+    "sources": [
+      "https://github.com/ttom795/LMS_Android",
+      "https://github.com/ttom795/LMS_Android/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "traffic-giant-recomp",
+    "name": "Traffic Giant Recomp",
+    "category": "games",
+    "subject": "Traffic Giant",
+    "originalPlatform": "Windows",
+    "originalYear": 2000,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "none",
+    "repo": "https://github.com/twitchplayskh/TrafficGiantRecomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "twitchplayskh"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "1.0.0",
+      "date": "2026-12-16"
+    },
+    "targets": [
+      "Windows",
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Recompilation of JoWooD's transport sim: a launcher translates the player's own Steam trafficgiant.exe to C and builds it locally with a bundled Clang toolchain in about a minute. The new DirectDraw layer draws the city at up to 4K with a split widescreen control bar, an extra zoom level and separate volume sliders; the Apple Silicon build is still in testing.",
+    "tags": [
+      "windows",
+      "strategy",
+      "simulation",
+      "widescreen",
+      "jowood"
+    ],
+    "sources": [
+      "https://github.com/twitchplayskh/TrafficGiantRecomp",
+      "https://github.com/twitchplayskh/TrafficGiantRecomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "mmdos-duo",
+    "name": "Mega Man DOS Duo",
+    "category": "games",
+    "subject": "Mega Man and Mega Man 3: The Robots are Revolting (DOS)",
+    "originalPlatform": "MS-DOS",
+    "originalYear": 1990,
+    "method": "non-matching-decomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 95 of the last 100 commits, which are authored as \"claude\".",
+    "licence": "MIT",
+    "repo": "https://github.com/wootbeer/mmdos-duo",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "wootbeer"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.2.0",
+      "date": "2026-12-19"
+    },
+    "targets": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Hi-Tech Expressions' two DOS Mega Man games rewritten from 8086 assembly to C, routine by routine, and checked against the originals in a test rig. One beta program plays both from the player's own game files, with gamepad and touch controls, save states, rewind, widescreen and adjustable game speed.",
+    "tags": [
+      "dos",
+      "mega-man",
+      "capcom",
+      "platformer",
+      "android"
+    ],
+    "sources": [
+      "https://github.com/wootbeer/mmdos-duo",
+      "https://github.com/wootbeer/mmdos-duo/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "indiana-jones-great-circle-recomp",
+    "name": "IndianaJonesandtheGreatCircle-Recomp",
+    "category": "games",
+    "subject": "Indiana Jones and the Great Circle",
+    "originalPlatform": "Windows",
+    "originalYear": 2024,
+    "method": "static-recomp",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on all 14 commits.",
+    "licence": "none",
+    "repo": "https://github.com/yoshisuga/IndianaJones-TGC-Recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "yoshisuga"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "macOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Translates the PC version's x86-64 code to C for a native Apple Silicon app on Recomp-Framework, with its own Metal renderer standing in for Vulkan, including ray tracing. Source only: a script builds the app from the player's own copy, and recent commits are still fixing flashing geometry and black faces.",
+    "tags": [
+      "windows",
+      "macos",
+      "metal",
+      "apple-silicon",
+      "indiana-jones"
+    ],
+    "sources": [
+      "https://github.com/yoshisuga/IndianaJones-TGC-Recomp"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "jade-cocoon-bevy",
+    "name": "Jade Cocoon on Bevy",
+    "category": "games",
+    "subject": "Jade Cocoon: Story of the Tamamayu",
+    "originalPlatform": "PlayStation",
+    "originalYear": 1998,
+    "method": "rewrite",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 2 of the 4 commits on the default branch.",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "ufodriverr"
+    ],
+    "started": "2026-10",
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v1.1.2",
+      "date": "2026-10-18"
+    },
+    "targets": [
+      "Windows",
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Rust reimplementation of Jade Cocoon's engine on Bevy that reads content and data tables from the player's European disc image and interprets its scene scripts, without running the PlayStation machine code. The story plays through to the ending, and 1.1 added widescreen, quick saves, a two-player Arena Battle over LAN or the internet and an Android build.",
+    "tags": [
+      "ps1",
+      "rust",
+      "bevy",
+      "rpg",
+      "android"
+    ],
+    "sources": [
+      "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1",
+      "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1/releases"
+    ],
+    "checked": "2026-12-24"
   }
 ]

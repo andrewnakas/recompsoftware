@@ -529,6 +529,104 @@
         "who": "Synamax",
         "source": "https://www.timeextension.com/features/its-insulting-and-hurtful-beetle-adventure-racing-decomp-dev-kicks-back-against-the-rise-of-ai-recomps",
         "projects": []
+      },
+      {
+        "date": "2026-10-13",
+        "title": "Microsoft sets up Xbox Labs",
+        "body": "Xbox CEO Asha Sharma tells staff that a small team under CTO Scott Van Vliet will experiment with decompiling and recompiling games, citing the recent wave of fan ports, and promises to share its tools with other developers.",
+        "who": "Asha Sharma, Microsoft",
+        "source": "https://www.invenglobal.com/articles/27119/microsoft-officially-embraces-ai-game-decompilation-trend-launches-xbox-labs",
+        "projects": []
+      },
+      {
+        "date": "2026-10-15",
+        "title": "decomp.dev closes its public index",
+        "body": "The progress tracker opened in 2024 stops listing projects and taking new ones. Its farewell message says drive-by AI contributions have broken the community side of decompilation, while accepting that AI can speed the work up when people review it.",
+        "who": "decomp.dev",
+        "source": "https://kotaku.com/video-game-decomp-hub-closes-due-to-ai-the-community-aspect-of-decompilation-has-been-broken-2000747302",
+        "projects": [
+          "decomp-dev"
+        ]
+      },
+      {
+        "date": "2026-10-28",
+        "title": "Tears of the Kingdom runs natively on PC",
+        "body": "NotRexed releases SkyboundTOTK, an early native Windows port of the 2023 Switch game. It is distributed as source code and has to be compiled with the player's own copy.",
+        "who": "NotRexed",
+        "source": "https://wccftech.com/zelda-tears-of-the-kingdom-native-pc-port-skybound-beta-fsr-ultrawide/",
+        "projects": [
+          "skyboundtotk"
+        ]
+      },
+      {
+        "date": "2026-11-09",
+        "title": "A new Switch 2 game is recompiled soon after release",
+        "body": "Two separate PC recompilations of the Ocarina of Time remake, Hookshot and NX2navi, are out while the Switch 2 game is still newly released.",
+        "who": "NotRexed, tangerineturtle1",
+        "source": "https://wccftech.com/zelda-ocarina-of-time-remake-pc-recompilation-switch-2-emulator-ps5/",
+        "projects": [
+          "hookshot",
+          "nx2navi"
+        ]
+      },
+      {
+        "date": "2026-11-14",
+        "title": "Marathon Recompiled 1.0",
+        "body": "The Xbox 360 version of Sonic the Hedgehog (2006) gets its first full release as a static recompilation, for Windows, macOS and Linux.",
+        "who": "sonicnext-dev",
+        "source": "https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.0",
+        "projects": [
+          "marathon-recompiled"
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "title": "Leaked GTA VI build sets off a PC port race",
+        "body": "Days after the console-only launch, the leaker known as Cyberleek says the missing executable of an Xbox build is now out too, and fan projects start trying to run it on Windows. The best known, Leonida, says it includes no game files.",
+        "who": "Cyberleek",
+        "source": "https://kotaku.com/gta-6-leaker-cyberleek-claims-to-have-to-released-exe-file-that-could-lead-to-unofficial-pc-port-2000759529",
+        "projects": []
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Take-Two clears GTA VI ports from GitHub",
+        "body": "After a 24 November notice removes Leonida and its forks, 3,007 repositories in all, ten more cover about 7,850. Take-Two argues that asking users to bring their own files is no defence; GitHub acts on the copyright claims but finds too little support for most of the anti-circumvention ones.",
+        "who": "Take-Two Interactive, GitHub",
+        "source": "https://torrentfreak.com/take-two-targets-hundreds-of-gta-v-mobile-ports-on-github-ahead-of-gta-vi-launch/",
+        "projects": []
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Bandai Namco moves against console recomps",
+        "body": "Two DMCA notices have GitHub remove recompilations and ports of Ace Combat 6, Ace Combat X, Rage Racer and Tekken 6. The Tekken notice also objects to a bundled tool that decrypts the game's executable.",
+        "who": "Bandai Namco Entertainment",
+        "source": "https://outsidergaming.com/ace-combat-6-pc-port-dmca/",
+        "projects": [
+          "ac6-recomp",
+          "ace-combat-x-recomp",
+          "rage-racer-decomp"
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Every Diablo II function matched",
+        "body": "Redivivus reports that all 14,887 functions of Diablo II: Lord of Destruction 1.14d compile to the retail program's bytes with the original compiler. Libraries are left out and the full executable is not identical.",
+        "who": "jaenster",
+        "source": "https://github.com/jaenster/redivivus/releases/tag/v0.1.0",
+        "projects": [
+          "redivivus"
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Fallout 4 decompilation published",
+        "body": "A volunteer project reports 273,058 of 273,101 functions matched, one month after opening to contributors and after similar work on New Vegas and Fallout 3. Much of the code still has placeholder names.",
+        "who": "momusdigital and f4decomp.com contributors",
+        "source": "https://github.com/momusdigital/f4_decomp",
+        "projects": [
+          "f4-decomp",
+          "f3-decomp"
+        ]
       }
     ]
   }
