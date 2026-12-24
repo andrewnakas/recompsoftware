@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-24",
+    "kind": "release",
+    "title": "MarioKart 64: Recompiled reaches 1.0 with full local multiplayer",
+    "body": "sonicdcer's port, built with N64: Recompiled and the RT64 renderer for Windows, Linux and macOS, now has working split-screen multiplayer, with the music restored in three- and four-player races and the full train in Kalimari Desert. 1.0.0 also fixes many draw distance problems, shows high-detail models at any distance and supports mods and the MK64 Reloaded HD texture pack. It contains no game assets, so you need your own copy of the game.",
+    "source": "https://github.com/sonicdcer/MarioKart64Recomp/releases/tag/1.0.0",
+    "projects": [
+      "mariokart64recomp",
+      "n64recomp",
+      "rt64"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "release",
+    "title": "OpenMW 0.52 removes the light limit and opens weather and magic schools to modders",
+    "body": "The open-source engine for Morrowind gets a new clustered lighting mode that no longer caps the number of lights per object. It needs OpenGL 4.3, and the original-style lighting stays the default. Lua mods can now add their own weather, skills, attributes and magic schools, shadow settings have moved into the game, water refraction has been rewritten, and gravity, which was 0.01 percent off, has been corrected.",
+    "source": "https://openmw.org/2026/openmw-0-52-0-released/",
+    "projects": [
+      "openmw"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "industry",
+    "title": "Unofficial Alundra remaster on Steam is paused after Matrix denies involvement",
+    "body": "A Steam page for a remaster of the 1997 PlayStation game appeared around 18 December under the name Matrix Software. Matrix Corporation, the original developer, said on 22 December that it had no part in the game's development or sale and that it was raising the matter with Sony, which published the original. The page now names Kaeru Interactive, whose developer claims Sony's trademark has lapsed and has paused the release until Sony responds. Neither Kotaku nor Time Extension established how the port was made.",
+    "source": "https://www.timeextension.com/news/2026/12/i-am-absolutely-willing-to-work-with-sony-alundra-slop-remaster-developer-delays-the-game-indefinitely",
+    "projects": []
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "milestone",
+    "title": "Fallout 4 decompilation goes public with all but 43 functions matched",
+    "body": "The source, on GitHub since 23 December, covers the PC version 1.10.163: the project reports 273,058 of 273,101 functions compiling to the same machine code as the original, with Microsoft's 2012 compiler. Volunteers claimed and matched functions through f4decomp.com from 21 November, following the same group's work on Fallout: New Vegas and Fallout 3. Most of the code still has placeholder names and is not in its original file layout. The repository has no game files, and a separate project builds an executable from your own copy.",
+    "source": "https://github.com/momusdigital/f4_decomp",
+    "projects": [
+      "f4-decomp",
+      "f3-decomp"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "milestone",
+    "title": "Crash Team Racing source now rebuilds the PlayStation game byte for byte",
+    "body": "The first release candidate of CTR Native 1.0 builds two things from one codebase: the native PC port, and all 14 program files of the US PlayStation release, identical to the retail disc. The PC side gets a rewritten renderer that is closer to the original in lighting, particles, water and split screen, a Windows build that needs no extra libraries, and fixes for controllers, the Scrapbook and the camera at the start of a race.",
+    "source": "https://github.com/CTR-tools/ctr-native/releases/tag/1.0.0-rc1",
+    "projects": [
+      "ctr-native",
+      "ctr-modsdk"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "industry",
+    "title": "Take-Two takes down LarpCity and Vodka, the next round of GTA VI ports",
+    "body": "Two more notices went up in GitHub's DMCA archive. The one of 15 December names LarpCity, Foxhound, ReVIctory and other projects, several of them based on the VIctory port removed on 1 December; Take-Two counted more than 1,600 forks of LarpCity alone. The one of 22 December names Vodka and several others, and GitHub removed one network of 2,441 repositories. The later notice also changes the wording: it speaks of a PC build made before \"any official, authorized commercial release for the platform\", and adds that maintainers are liable for encouraging users to run a leaked build.",
+    "source": "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+    "projects": []
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "industry",
+    "title": "Vimm's Lair switches off downloads after an attacker swaps files for malware",
+    "body": "Visitors to the long-running ROM and preservation site were served a Windows program called Installer-setup.exe on 21 December. Its owner, Vimm, removed the injected code, but the files came back that evening and downloads were turned off early on 22 December, with no date for their return. A volunteer moderator called it a targeted attack; the malware may be a variant of the MopsStealer password stealer, which is not confirmed. Anyone who ran the file is advised to reinstall Windows and change their passwords. Another site, Ziperto, was reportedly hit at about the same time.",
+    "source": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
+    "projects": []
+  },
+  {
+    "date": "2026-12-21",
+    "kind": "announcement",
+    "title": "Nintendo PlayStation SDK and source code reported found on old studio backups",
+    "body": "Josh Fairhurst, formerly of Limited Run Games, says hard drive backups from the studio Digital Pictures hold a full development kit, a BIOS, a demo project and the source of two games, Night Trap and Sewer Shark, for the cancelled Nintendo and Sony console. Tyler Hogle of Screaming Villains found them while remastering the studio's games. Experts have not yet verified the files and nothing has been released; Fairhurst says they are talking to an organisation that can preserve them properly.",
+    "source": "https://www.timeextension.com/news/2026/12/a-cache-of-historically-significant-nintendo-playstation-files-has-been-discovered",
+    "projects": []
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "release",
+    "title": "OpenTTD 16 lets trains and ships run in reverse",
+    "body": "The open-source remake of Transport Tycoon Deluxe released version 16.0 on 19 December. Trains with a cab at the rear can now drive backwards at full speed, and double-ended ships from add-ons can sail backwards out of a dock. Depots fit under tall bridges, the limit rises to 10,000 vehicles per type, add-on objects, stations and houses can be sorted into saved collections, and a screensaver mode follows random vehicles.",
+    "source": "https://www.openttd.org/news/2026/12/19/openttd-16-0.html",
+    "projects": [
+      "openttd"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "kind": "release",
     "title": "Ounce2NX runs Switch 2 games natively on the original Switch",

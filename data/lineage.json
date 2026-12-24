@@ -1197,5 +1197,444 @@
       "fm4-static-recomp"
     ],
     "relation": "built-on"
+  },
+  {
+    "slug": "any360",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "ffpr-recomp",
+    "parents": [
+      "no-im-not-a-human-android"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "pes13-nx",
+    "parents": [
+      "renut"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "pes13-nx",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "tekken-5-native-recomp",
+    "parents": [
+      "ps2-web-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "xenogears-decomp-etheraura",
+    "parents": [
+      "noah-xenogears"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "jet-set-radio-retuned",
+    "parents": [
+      "dreamcomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "jet-set-radio-retuned",
+    "parents": [
+      "dream-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "ultimate-sky-odyssey-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "project-spira",
+    "parents": [
+      "ps2recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "nfs-undercover-mac",
+    "parents": [
+      "nfs-carbon-mac"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "ghost-recon-2-xbe-recomp",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "rainbow-six-3-xbe-recomp",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "r-racing-evolution-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "sega-rally-2006-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "toca-race-driver-2-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "toca-race-driver-3-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-3-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-drift-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-drift-2-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "tokyo-xtreme-racer-zero-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "wrc-rally-evolved-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "renight",
+    "parents": [
+      "mame"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "3dnewland",
+    "parents": [
+      "msr2ds"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "a-link-between-screens",
+    "parents": [
+      "3dnewland",
+      "msr2ds"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "supernova1",
+    "parents": [
+      "primerecomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "supernova2",
+    "parents": [
+      "primerecomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "spaceship-pikmin",
+    "parents": [
+      "primerecomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "spaceship3-pikmin",
+    "parents": [
+      "spaceship-pikmin"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "reluxe",
+    "parents": [
+      "spaceship-pikmin"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "tales-of-hearts-r-recomp",
+    "parents": [
+      "project-nativ"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "pes2017nx",
+    "parents": [
+      "xenonrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "pes-vita-ps2",
+    "parents": [
+      "pes6-decomp"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "ffx-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "call-of-duty-3-xex-recomp",
+    "parents": [
+      "xbox360-xex-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "shsmre",
+    "parents": [
+      "ps2recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "gracemeria-nx",
+    "parents": [
+      "renut"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "gracemeria-nx",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "nightmare-creatures-2-recomp",
+    "parents": [
+      "psxrecomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "manhunt-pc",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "sonic-generations-3ds-pc",
+    "parents": [
+      "3dsrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "sonic-generations-3ds-pc",
+    "parents": [
+      "zakuro"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "superstar-saga-3ds-pc",
+    "parents": [
+      "3dsrecomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "superstar-saga-3ds-pc",
+    "parents": [
+      "zakuro"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "longshot-oberon",
+    "parents": [
+      "longshot"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "overedv",
+    "parents": [
+      "ps3recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "galaxy-recomp",
+    "parents": [
+      "dkb-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "linda3-recomp",
+    "parents": [
+      "psxrecomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "project-justice-recomp",
+    "parents": [
+      "dreamcomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "superman-64-recompiled",
+    "parents": [
+      "n64recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "wild-arms-3-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "miami-stories-recompiled",
+    "parents": [
+      "gta-vcs-recomp"
+    ],
+    "relation": "fork-of"
+  },
+  {
+    "slug": "xrabbids",
+    "parents": [
+      "totk-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "the-godfather-recomp",
+    "parents": [
+      "ps2-native-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "totk-wiiu-recomp",
+    "parents": [
+      "switch-wiiu-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "berserk-recomp",
+    "parents": [
+      "dreamcomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "unreal-tournament-dc-recomp",
+    "parents": [
+      "dreamcomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "time-crisis-4-recomp",
+    "parents": [
+      "ps2recomp",
+      "killzone-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "cobra-the-arcade-recomp",
+    "parents": [
+      "ps2recomp",
+      "killzone-recomp"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "supra",
+    "parents": [
+      "stratos",
+      "fukami"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "acfa-recomp",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "ziggurat64",
+    "parents": [
+      "rt64",
+      "n64recomp"
+    ],
+    "relation": "uses-tool"
   }
 ]

@@ -2147,7 +2147,7 @@
     "sources": [
       "https://github.com/agustingianni/retools"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "sentinel-reverse",
@@ -12005,7 +12005,7 @@
     "originalPlatform": "Android",
     "originalYear": null,
     "method": "tool",
-    "status": "released",
+    "status": "archived",
     "progress": null,
     "progressSource": null,
     "provenance": "unknown",
@@ -12027,7 +12027,7 @@
     "targets": [],
     "needsOriginal": true,
     "playable": null,
-    "summary": "Toolkit for analysing AirStrike 3D, extracting and packaging its Android assets and viewing save files, aimed at game preservation.",
+    "summary": "Toolkit for analysing AirStrike 3D, extracting and packaging its Android assets and viewing save files, aimed at game preservation. The GitHub repository has been offline since about 18 December 2026.",
     "tags": [
       "airstrike-3d",
       "assets",
@@ -12037,7 +12037,7 @@
       "https://github.com/e-gleba/airstrike3d-tools",
       "https://github.com/e-gleba/airstrike3d-tools/releases"
     ],
-    "checked": "2026-10-14"
+    "checked": "2026-12-24"
   },
   {
     "slug": "sleigh",
@@ -24521,5 +24521,140 @@
       "https://github.com/phobos665/dream-recomp"
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "any360",
+    "name": "Any360",
+    "category": "tools",
+    "subject": "Xbox 360 executables recompiled with ReXGlue",
+    "originalPlatform": "Xbox 360",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "CLAUDE.md and .claude/skills in the repo; the maintainer's submission says AI tools (Claude Code) are used for code analysis, development, testing and documentation.",
+    "licence": "BSD-3-Clause",
+    "repo": "https://github.com/GaetanVigner/Any360",
+    "website": "https://gaetanvigner.github.io/Any360/",
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "GaetanVigner"
+    ],
+    "started": "2026-10",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Toolkit that starts from a ReXGlue recompilation of an Xbox 360 game and swaps the simulated parts for native ones: its own implementations of the console's system calls, a Vulkan renderer and host versions of common XDK functions, each compared with the original in game. Crackdown is its test bench; the loader, threads and window still come from ReXGlue.",
+    "tags": [
+      "xbox360",
+      "rexglue",
+      "toolkit",
+      "vulkan",
+      "xdk"
+    ],
+    "sources": [
+      "https://github.com/GaetanVigner/Any360",
+      "https://gaetanvigner.github.io/Any360/"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "switch-wiiu-recomp",
+    "name": "switch-wiiu-recomp",
+    "category": "tools",
+    "subject": "Nintendo Switch games on Wii U",
+    "originalPlatform": "Nintendo Switch",
+    "originalYear": null,
+    "method": "tool",
+    "status": "wip",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Nikita56792/switch-wiiu-recomp",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Nikita56792"
+    ],
+    "started": "2026-12",
+    "firstRelease": null,
+    "latestRelease": null,
+    "targets": [
+      "Wii U"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Toolkit for porting Nintendo Switch games to the Wii U: an AArch64 to C recompiler, a runtime that maps Horizon OS and NVN to Cafe OS and GX2, a Maxwell to Latte shader pipeline, and asset and verification tools. It was extracted from the author's Animal Crossing: New Horizons port.",
+    "tags": [
+      "switch",
+      "wii-u",
+      "recompiler",
+      "arm64",
+      "powerpc"
+    ],
+    "sources": [
+      "https://github.com/Nikita56792/switch-wiiu-recomp",
+      "https://github.com/Nikita56792/switch-wiiu-recomp/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "3ds-nx",
+    "name": "3ds-nx",
+    "category": "tools",
+    "subject": "Nintendo 3DS games",
+    "originalPlatform": "Nintendo 3DS",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on all 23 commits.",
+    "licence": "EUPL-1.2",
+    "repo": "https://github.com/Olmectron/3ds-nx",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Olmectron"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.9.1",
+      "date": "2026-12-23"
+    },
+    "targets": [
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "PC tool that translates the ARM code of a player's own 3DS dump into ARM64 and builds a homebrew program for the Switch or Switch 2, with the 3DS graphics, audio and system services reimplemented. Built on nathsou's 3dsrecomp and the 3Dii U Wii U port, it handles updates, DLC, texture packs, amiibo and local multiplayer between consoles.",
+    "tags": [
+      "3ds",
+      "switch",
+      "switch2",
+      "static-recompilation",
+      "homebrew",
+      "deko3d"
+    ],
+    "sources": [
+      "https://github.com/Olmectron/3ds-nx",
+      "https://github.com/Olmectron/3ds-nx/releases"
+    ],
+    "checked": "2026-12-24"
   }
 ]
