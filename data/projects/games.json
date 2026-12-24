@@ -80826,5 +80826,194 @@
       "https://github.com/dodoflump/K2XPC/releases"
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "slug": "replicant-layer-zero",
+    "name": "ReplicantLayerZero",
+    "category": "games",
+    "subject": "RayForce",
+    "originalPlatform": "Arcade",
+    "originalYear": 1994,
+    "method": "emulation-hosted",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailer on one commit.",
+    "licence": "MIT",
+    "repo": "https://github.com/DanimanX/ReplicantLayerZero",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "DanimanX",
+      "KClough"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "0.3.3",
+      "date": "2026-12-21"
+    },
+    "targets": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Desktop and handheld host for Taito's 1994 F3 arcade shooter RayForce (Gunlock), paired with the author's Taitof3Decomp C decompilation. The player's own ROM set currently runs entirely on a 68EC020 interpreter; the decompiled routines are linked in but stay disabled until they are verified against it.",
+    "tags": [
+      "arcade",
+      "taito",
+      "shmup",
+      "taito-f3",
+      "portmaster"
+    ],
+    "sources": [
+      "https://github.com/DanimanX/ReplicantLayerZero",
+      "https://github.com/DanimanX/ReplicantLayerZero/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "project-golden-lion",
+    "name": "Project Golden Lion",
+    "category": "games",
+    "subject": "Medal of Honor: Frontline",
+    "originalPlatform": "Xbox",
+    "originalYear": 2002,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "90 of the last 100 commits carry AI co-author trailers (github.com/MrBaldyMod/project-golden-lion).",
+    "licence": "none",
+    "repo": "https://github.com/MrBaldyMod/project-golden-lion",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "MrBaldyMod"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.6.2",
+      "date": "2026-12-16"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Windows port of the original Xbox version of Medal of Honor: Frontline, built on Xbox XBE Recomp; the game's code is compiled on first start from the player's own disc files. Adds widescreen, keyboard and mouse control, quick saves, a PC options menu and optional dynamic lighting.",
+    "tags": [
+      "xbox",
+      "ea",
+      "fps",
+      "direct3d-12",
+      "world-war-ii"
+    ],
+    "sources": [
+      "https://github.com/MrBaldyMod/project-golden-lion",
+      "https://github.com/MrBaldyMod/project-golden-lion/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "emergence-native",
+    "name": "Emergence Native",
+    "category": "games",
+    "subject": "Gears of War, Gears of War 2, Gears of War 3 and Gears of War: Judgment",
+    "originalPlatform": "Xbox 360",
+    "originalYear": 2006,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "README 'AI disclosure': AI coding tools helped write the Android ports and the launcher; Claude Co-Authored-By trailers in the commits.",
+    "licence": "GPL-3.0",
+    "repo": "https://github.com/Oxide-Shift/EmergenceNative",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "Oxide-Shift"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v0.7.1",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Android"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Android launcher and recompiled builds of the four Xbox 360 Gears of War games, based on ReXGlue with a Turnip graphics driver. The player adds their own discs, title updates and DLC, while the app downloads the compiled game code separately; Gears of War 1 is still marked experimental, and online play and split screen are not supported.",
+    "tags": [
+      "xbox360",
+      "gears-of-war",
+      "rexglue",
+      "android",
+      "shooter"
+    ],
+    "sources": [
+      "https://github.com/Oxide-Shift/EmergenceNative",
+      "https://github.com/Oxide-Shift/EmergenceNative/releases"
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "ace-combat-04-pc-port",
+    "name": "Ace Combat 04: Shattered Skies - PC Port",
+    "category": "games",
+    "subject": "Ace Combat 04: Shattered Skies",
+    "originalPlatform": "PlayStation 2",
+    "originalYear": 2001,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 39 of the last 74 commits.",
+    "licence": "Apache-2.0",
+    "repo": "https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "PresidentRaptor",
+      "sal063"
+    ],
+    "started": "2026-10",
+    "firstRelease": "2026-10",
+    "latestRelease": {
+      "version": "v2.2.5-beta",
+      "date": "2026-12-17"
+    },
+    "targets": [
+      "Windows"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Beta Windows port of the US PS2 release, built on sal063's Ace Combat 5 recompiler and runtime with a Vulkan renderer; the installer needs the player's own ISO. The first mission has been completed in live play and later ones still need full playthroughs. It adds a widescreen camera, up to 8x internal resolution and Lua mods.",
+    "tags": [
+      "ps2",
+      "ace-combat",
+      "namco",
+      "vulkan",
+      "flight",
+      "mods"
+    ],
+    "sources": [
+      "https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port",
+      "https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port/releases"
+    ],
+    "checked": "2026-12-24"
   }
 ]

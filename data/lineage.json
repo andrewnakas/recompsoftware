@@ -1636,5 +1636,40 @@
       "n64recomp"
     ],
     "relation": "uses-tool"
+  },
+  {
+    "slug": "emergence-native",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
+  },
+  {
+    "slug": "emergence-native",
+    "parents": [
+      "cogbox"
+    ],
+    "relation": "inspired-by"
+  },
+  {
+    "slug": "ace-combat-04-pc-port",
+    "parents": [
+      "ace-combat-5-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "project-golden-lion",
+    "parents": [
+      "xbox-xbe-recomp"
+    ],
+    "relation": "built-on"
+  },
+  {
+    "slug": "xenith",
+    "parents": [
+      "rexglue"
+    ],
+    "relation": "uses-tool"
   }
 ]
