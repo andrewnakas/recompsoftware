@@ -24656,5 +24656,50 @@
       "https://github.com/Olmectron/3ds-nx/releases"
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "slug": "xenith",
+    "name": "Xenith",
+    "category": "tools",
+    "subject": "Xbox 360 recompilations on iPhone",
+    "originalPlatform": "Xbox 360",
+    "originalYear": null,
+    "method": "tool",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "unknown",
+    "provenanceNote": null,
+    "licence": "Other",
+    "repo": "https://github.com/ibuhs/Xenith",
+    "website": null,
+    "discord": "https://discord.gg/Y5zKSrMETU",
+    "subreddit": null,
+    "team": [
+      "ibuhs"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "emulators-v0.2.0",
+      "date": "2026-12-17"
+    },
+    "targets": [
+      "iOS"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "iPhone app that keeps the author's native Xbox 360 recompilations, Nintendo Switch games, several emulators and game streaming in one library. The native ports are built from the player's own discs by compiling Xenith themselves; the ready-made downloads contain only the emulators and streaming.",
+    "tags": [
+      "ios",
+      "xbox-360",
+      "launcher",
+      "rexglue"
+    ],
+    "sources": [
+      "https://github.com/ibuhs/Xenith",
+      "https://github.com/ibuhs/Xenith/releases"
+    ],
+    "checked": "2026-12-24"
   }
 ]
