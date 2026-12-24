@@ -80778,5 +80778,53 @@
       "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1/releases"
     ],
     "checked": "2026-12-24"
+  },
+  {
+    "slug": "k2xpc",
+    "name": "K2XPC",
+    "category": "games",
+    "subject": "Killzone 2",
+    "originalPlatform": "PlayStation 3",
+    "originalYear": 2009,
+    "method": "static-recomp",
+    "status": "released",
+    "progress": null,
+    "progressSource": null,
+    "provenance": "ai-assisted",
+    "provenanceNote": "Claude Co-Authored-By trailers on 11 of the 22 commits (github.com/dodoflump/K2XPC/commits).",
+    "licence": "none",
+    "repo": "https://github.com/dodoflump/K2XPC",
+    "website": null,
+    "discord": null,
+    "subreddit": null,
+    "team": [
+      "dodoflump"
+    ],
+    "started": "2026-12",
+    "firstRelease": "2026-12",
+    "latestRelease": {
+      "version": "v1.1.0",
+      "date": "2026-12-24"
+    },
+    "targets": [
+      "Windows",
+      "Linux"
+    ],
+    "needsOriginal": true,
+    "playable": null,
+    "summary": "Killzone 2 port with its own PPU and SPU recompilers and Vulkan renderer that builds the game code on the player's PC or Steam Deck from their disc copy, updates 1.28 and 1.29 and an already decrypted EBOOT. The developer reports the campaign finished from start to end on the European version; bot Skirmish and the map packs work, online play does not.",
+    "tags": [
+      "ps3",
+      "killzone",
+      "guerrilla",
+      "fps",
+      "vulkan",
+      "steam-deck"
+    ],
+    "sources": [
+      "https://github.com/dodoflump/K2XPC",
+      "https://github.com/dodoflump/K2XPC/releases"
+    ],
+    "checked": "2026-12-24"
   }
 ]
