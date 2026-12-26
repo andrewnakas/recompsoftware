@@ -627,6 +627,16 @@
           "f4-decomp",
           "f3-decomp"
         ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Halo 2 decompilation finished",
+        "body": "Every function of the retail Xbox game, 11,326 in all, now matches the original bytes. A native port built from the source already runs on Windows, Mac, Linux and Android as test builds.",
+        "who": "kirklandsig and contributors",
+        "source": "https://github.com/kirklandsig/halo2-decompiled",
+        "projects": [
+          "halo2-decompiled"
+        ]
       }
     ]
   }

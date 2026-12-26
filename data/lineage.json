@@ -1671,5 +1671,12 @@
       "rexglue"
     ],
     "relation": "uses-tool"
+  },
+  {
+    "slug": "gekido-collection",
+    "parents": [
+      "psxrecomp"
+    ],
+    "relation": "built-on"
   }
 ]
