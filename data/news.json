@@ -2,6 +2,16 @@
   {
     "date": "2026-12-24",
     "kind": "release",
+    "title": "Halo 2 is fully decompiled, with test builds for PC, Mac and Android",
+    "body": "The last open function of the retail Xbox game matched on 24 December, so all 11,326 game functions and the 1,436 of its physics library now compile to the original bytes. A native port built from the same source has early test builds for Windows, Apple Silicon Macs and Android. Players need their own disc. This site's owner is one of the contributors.",
+    "source": "https://github.com/kirklandsig/halo2-decompiled",
+    "projects": [
+      "halo2-decompiled"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "release",
     "title": "MarioKart 64: Recompiled reaches 1.0 with full local multiplayer",
     "body": "sonicdcer's port, built with N64: Recompiled and the RT64 renderer for Windows, Linux and macOS, now has working split-screen multiplayer, with the music restored in three- and four-player races and the full train in Kalimari Desert. 1.0.0 also fixes many draw distance problems, shows high-detail models at any distance and supports mods and the MK64 Reloaded HD texture pack. It contains no game assets, so you need your own copy of the game.",
     "source": "https://github.com/sonicdcer/MarioKart64Recomp/releases/tag/1.0.0",

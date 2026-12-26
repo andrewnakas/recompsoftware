@@ -246,3 +246,8 @@ Build the most comprehensive public decomp/recomp progress tracker (bytematch/de
 - history.json +10 events, news.json +9 items, gta6.json refreshed (24 December), GTA 6 page headline wording.
 - Borderline candidates and a follow-up check of older entries are with the owner; not listed here.
 - New vetting checks that caught things: *.pipelist / *_shaders.bin / shader_seed (translated game shaders), pkg_keys.py / keys.py (console keysets), Beautiful Katamari art in app/icon/app.ico (inherited by reNut forks), recomp-ui assets/consoles, commercial fonts in APKs, antivirus-exclusion lines.
+
+## 2026-12-25 update
+- Halo 2 Decompilation (#115): complete, 11,326 of 11,326 functions, GPL-3.0-or-later, test builds; news + history item.
+- Listed after fixes: swords-to-a-gunfight-2 (#92), gekido-collection (#106). Removed at the developer's request: ng2recomp (301 to the game hub).
+- Links to eight clean-room repos or pages that are not public were removed (#113); /play/ pages redirect to the project page.
